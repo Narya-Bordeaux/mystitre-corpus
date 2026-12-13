@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "bookId": "mansfield-park",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "305ab08c70f5f27c7de48db78772b4231b5a642ff11fcddd345b30e600bb134b",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "About thirty years ago, Miss Maria Ward, of Huntingdon, with only seven thousand pounds, had the good luck to captivate Sir Thomas Bertram, of Mansfield Park, in the county of Northampton, and to be thereby raised to the rank of a baronet's lady, with all the comforts and consequences of an handsome house and large income.",
+      "translation": "Il y a une trentaine d'années, Miss Maria Ward, de Huntingdon, avec sept mille livres pour toute fortune, eut la chance de séduire sir Thomas Bertram, de Mansfield Park, dans le comté de Northampton, et de se voir ainsi élevée au rang d'épouse de baronnet, avec tout l'agrément et toute la considération que donnent une belle maison et de grands revenus."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "All Huntingdon exclaimed on the greatness of the match, and her uncle, the lawyer, himself, allowed her to be at least three thousand pounds short of any equitable claim to it.",
+      "translation": "Tout Huntingdon se récria sur l'éclat de ce mariage, et son oncle, l'avoué, reconnut lui-même qu'il lui manquait au moins trois mille livres pour y prétendre en toute équité."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "She had two sisters to be benefited by her elevation, and such of their acquaintance as thought Miss Ward and Miss Frances quite as handsome as Miss Maria, did not scruple to predict their marrying with almost equal advantage.",
+      "translation": "Elle avait deux sœurs qui devaient profiter de son élévation, et ceux de leurs amis qui trouvaient Miss Ward et Miss Frances tout aussi jolies que Miss Maria n'hésitaient pas à leur prédire des mariages presque aussi avantageux."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00055.s1",
+      "original": "With so much true merit and true love, and no want of fortune or friends, the happiness of the married cousins must appear as secure as earthly happiness can be.—Equally formed for domestic life, and attached to country pleasures, their home was the home of affection and comfort; and to complete the picture of good, the acquisition of Mansfield living by the death of Dr. Grant, occurred just after they had been married long enough to begin to want an increase of income, and feel their distance from the paternal abode an inconvenience.",
+      "translation": "Avec tant de vrai mérite et de véritable amour, et sans manquer ni de fortune ni d'amis, le bonheur des cousins mariés doit paraître aussi assuré que peut l'être un bonheur terrestre. Également faits pour la vie de famille, et attachés aux plaisirs de la campagne, ils avaient un foyer plein d'affection et de bien-être ; et, pour achever ce tableau, la cure de Mansfield, libérée par la mort du docteur Grant, leur échut juste au moment où ils étaient mariés depuis assez longtemps pour commencer à souhaiter un revenu plus élevé et à trouver incommode leur éloignement de la maison paternelle."
+    },
+    {
+      "id": "p00056.s1",
+      "original": "On that event they removed to Mansfield, and the parsonage there, which under each of its two former owners, Fanny had never been able to approach but with some painful sensation of restraint or alarm, soon grew as dear to her heart, and as thoroughly perfect in her eyes, as every thing else, within the view and patronage of Mansfield Park had long been.",
+      "translation": "Ils s'installèrent alors à Mansfield, et le presbytère, dont Fanny n'avait jamais pu approcher, sous l'un ou l'autre de ses deux précédents occupants, sans un pénible sentiment de gêne ou d'alarme, lui devint bientôt aussi cher au cœur et aussi parfait à ses yeux que tout ce qui, à portée de regard et sous la protection de Mansfield Park, l'était depuis longtemps."
+    }
+  ]
+}
