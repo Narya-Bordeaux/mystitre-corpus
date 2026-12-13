@@ -1,0 +1,255 @@
+{
+  "formatVersion": 1,
+  "bookId": "northanger-abbey",
+  "sha256": "6d7d249eb0ab886fac871129b100ba6452f68b6a363ec7bfad04e1c0a9603a39",
+  "paragraphs": [
+    {
+      "id": "p00001",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Traduction de M. Félix Fénéon."
+      ]
+    },
+    {
+      "id": "p00002",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "Catherine Morland"
+      ]
+    },
+    {
+      "id": "p00003",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "I"
+      ]
+    },
+    {
+      "id": "p00004",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Personne qui ait jamais vu Catherine Morland dans son enfance ne l’aurait supposée née pour être une héroïne. Sa situation dans le monde, le caractère de ses parents, sa propre personne et ses aptitudes, rien ne l’y prédestinait. Bien que clergyman, son père n’était ni méprisé ni misérable ; c’était un excellent homme, bien qu’il s’appelât Richard et qu’il n’eût jamais été beau. Il avait une fortune personnelle, outre deux bons bénéfices, et il ne prétendait pas le moins du monde tenir ses filles sous clef. Mme Morland était une femme de grand sens, de bon caractère et, ce qui est plus remarquable, de bonne constitution. Elle avait eu trois fils avant la naissance de Catherine ; et, au lieu de trépasser en mettant celle-ci au monde, comme on devait s’y attendre, — elle avait vécu encore, vécu pour avoir six enfants de plus, pour les voir grandir autour d’elle, et pour jouir elle-même d’une florissante santé. Une famille de dix enfants peut toujours être dite une belle famille, quand il y a assez de têtes, de bras et de jambes pour tous ; mais les Morland n’avaient guère d’autre titre à cette épithète, car ils étaient en général fort ordinaires, et Catherine, plusieurs années de sa vie, fut aussi ordinaire qu’aucun d’eux. Elle était maigre et mal équarrie, avait la peau blême, de noirs cheveux plats et de gros traits ; non plus que sa personne, son esprit ne la marquait pour la fonction d’héroïne. Elle raffolait de tous les jeux des garçons, et préférait de beaucoup le cricket, non seulement aux poupées, mais aux plus poétiques jeux de l’enfance, élever une marmotte ou un canari, arroser un rosier. En effet, elle n’avait nul goût pour les jardins, et, si elle cueillait des fleurs, c’était principalement pour le plaisir de méfaire, du moins ainsi conjecturait-on, à la voir toujours choisir celles qu’il lui était interdit de prendre. Tels étaient ses goûts ; ses aptitudes étaient non moins extraordinaires. Elle n’apprenait ou ne comprenait rien avant qu’on le lui eût enseigné, — ni même après, quelquefois, car elle était inattentive souvent et volontiers stupide. Sa mère avait consacré trois mois à lui inculquer « la Prière du Mendiant », après quoi Sally, sa sœur puînée, la récitait mieux qu’elle. Non que Catherine fût toujours stupide ; elle apprit la fable « le Lièvre et les Amis » comme sans y penser, aussi vivement que fillette qui soit en Angleterre. Sa mère désirait qu’on lui enseignât la musique, et Catherine était persuadée qu’elle y prendrait goût, car elle avait grand plaisir à faire sonner les touches de la vieille épinette abandonnée. Elle commença à huit ans. Elle étudia une année et ne voulut pas continuer. Mme Morland, qui ne s’obstinait pas à forcer le talent de ses filles, permit qu’elle en restât là. Le jour où disparut le maître de musique fut de la vie de Catherine l’un des plus heureux. Son goût pour le dessin était médiocre ; toutefois, quand elle mettait la main sur quelque morceau de papier, elle y figurait maisons et arbres, poules et poussins ; elle ne parvenait pas, il est vrai, à différencier ces images. L’écriture et le calcul lui étaient enseignés par son père ; le français, par sa mère. Ses progrès en aucune de ces matières n’étaient remarquables, et elle s’ingéniait à esquiver les leçons. Quelle étrange, inconcevable nature ! car, avec tous ces affligeants symptômes, à dix ans elle n’avait ni mauvais cœur ni mauvais caractère, était rarement entêtée, querelleuse presque jamais, très gentille pour les petits, avec de rares moments de tyrannie. Elle était d’ailleurs turbulente et farouche, détestait la réclusion et le débarbouillage et n’aimait rien tant au monde que rouler du haut en bas de la pente gazonnée, derrière la maison."
+      ]
+    },
+    {
+      "id": "p00005",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Telle était Catherine Morland à dix ans. À quinze, les apparences s’étaient améliorées ; elle commençait à se friser les cheveux et rêvait d’aller au bal ; son teint prenait de l’éclat, ses traits s’adoucissaient de rondeurs et de couleurs, ses yeux gagnaient en animation et son personnage en importance ; comme elle avait aimé se salir, elle aimait s’attifer ; elle avait maintenant le plaisir d’entendre parfois son père et sa mère remarquer ces transformations. « Catherine prend vraiment belle mine ; elle est presque jolie aujourd’hui », étaient mots qui lui frappaient l’oreille de temps en temps ; et qui étaient les bienvenus ! Paraître presque jolie, pour une fille qui a paru assez vilaine pendant ses quinze années premières, est plus délicieux que tout éloge que puisse jamais recevoir une fille jolie dès le berceau."
+      ]
+    },
+    {
+      "id": "p00006",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Mme Morland était une très brave femme, et qui désirait voir ses enfants aussi cultivés que possible ; mais elle employait tout son temps à mettre au monde et à élever ses petits, de sorte que ses filles aînées devaient se tirer d’affaire elles-mêmes ; et il était bien naturel que Catherine, qui n’était point une nature d’héroïne, préférât le cricket, les barres, l’équitation et courir les champs, quand elle avait quatorze ans, aux livres ou du moins aux livres instructifs, car, pourvu qu’aucun enseignement n’y fût inclus, pourvu qu’ils fussent pleins d’histoires et indemnes de dissertations, elle n’avait contre les livres aucune hostilité. Mais, de quinze à dix-sept ans, elle suivit un régime d’héroïne ; elle lut tels livres que doivent lire les héroïnes pour se meubler la mémoire de ces citations qui sont si commodes et si réconfortantes dans les vicissitudes de leur aventureuse vie."
+      ]
+    },
+    {
+      "id": "p00007",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "De Pope, elle apprit à vitupérer ceux qui"
+      ]
+    },
+    {
+      "id": "p00008",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "… vont partout se moquant de l’infortune ;"
+      ]
+    },
+    {
+      "id": "p00009",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "de Gray, que"
+      ]
+    },
+    {
+      "id": "p00010",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Mainte fleur est née pour rosir inaperçue,",
+        "Et répandre sa fragrance dans l’air désert ;"
+      ]
+    },
+    {
+      "id": "p00011",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "de Thomson, que"
+      ]
+    },
+    {
+      "id": "p00012",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "…C’est une tâche exquise",
+        "D’apprendre à la jeune idée comment percer."
+      ]
+    },
+    {
+      "id": "p00013",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Et, de Shakespeare, elle acquit tout un lot d’informations : elle sut que"
+      ]
+    },
+    {
+      "id": "p00014",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "…Des bagatelles légères comme l’air",
+        "Sont, par le jaloux, prises au sérieux",
+        "Comme paroles de l’Écriture ;"
+      ]
+    },
+    {
+      "id": "p00015",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "que"
+      ]
+    },
+    {
+      "id": "p00016",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "La pauvre bestiole sur qui nous marchons",
+        "Éprouve d’aussi dures transes",
+        "Qu’un géant qui meurt ;"
+      ]
+    },
+    {
+      "id": "p00017",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "et qu’une jeune femme qui aime est toujours"
+      ]
+    },
+    {
+      "id": "p00018",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "…semblable à la Résignation sur un piédestal",
+        "Souriant à la Douleur."
+      ]
+    },
+    {
+      "id": "p00019",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Sur ce point sa culture était suffisante ; sur maint autre, elle approchait de la perfection ; car, si Catherine n’écrivait pas de sonnets, s’appliquait-elle à en lire ; et quoiqu’il n’y eût pas apparence qu’elle pût, au piano, jeter en extase un public par un prélude de son crû, elle pouvait écouter sans grande fatigue la musique des gens. Où elle échouait, c’était à manier un crayon : — elle n’avait nulle notion de dessin, — pas même assez pour esquisser le profil de son amoureux. Là les droits qu’elle eût pu avoir à la qualité d’héroïne étaient nuls. Au surplus elle ne connaissait pas sa misère, car elle n’avait pas d’amoureux de qui faire le portrait. Elle avait atteint dix-sept ans sans avoir vu d’aimable jeune homme qui éveillât sa sensibilité, sans avoir inspiré de réelle passion, et sans avoir provoqué d’admirations, que très modérées et bien fugaces. Voilà qui était étrange, en vérité ! Mais on peut généralement se rendre compte des choses étranges quand on en cherche avec soin la cause. Il n’y avait nul lord dans le voisinage ; pas même de baronnet. Nulle famille amie n’avait élevé un garçon inopinément trouvé sur le pas de la porte. Nul jeune homme dont l’origine fût inconnue. Son père n’avait pas de pupille, et le squire de la paroisse pas d’enfants."
+      ]
+    },
+    {
+      "id": "p00020",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Mais quand une jeune lady est destinée à être une héroïne, le caprice de cinquante familles de l’environ ne saurait prévaloir contre elle. Sur sa route, le destin doit susciter et suscitera un héros."
+      ]
+    },
+    {
+      "id": "p00021",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "M. Allen, qui possédait la plupart des terres qui entourent Fullerton, le village du Wiltshire où vivaient les Morland, fut envoyé à Bath, dont le séjour convenait mieux à sa constitution goutteuse ; et sa femme, qui aimait fort Mlle Morland, et qui probablement estimait que, si les aventures ne tombent pas sur une jeune fille dans son propre village, cette jeune fille doit les chercher ailleurs, l’invita à venir avec eux. M. et Mme Morland furent tout bonne volonté, et Catherine tout joie."
+      ]
+    },
+    {
+      "id": "p00022",
+      "page": 1,
+      "kind": "heading",
+      "lines": [
+        "XXXI"
+      ]
+    },
+    {
+      "id": "p00023",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "L’étonnement de M. et Mme Morland, appelés à donner leur consentement au mariage de Catherine avec M. Tilney, fut, quelques minutes, considérable. Il ne leur était pas venu à l’idée que ces jeunes gens pussent s’aimer. Mais comme, après tout, il était bien naturel que Catherine fût aimée, l’étonnement céda bientôt à une fierté émue. En ce qui les concernait, ils n’avaient aucune objection à faire. Les manières charmantes de Henry, le sérieux de son caractère étaient de bonnes cautions, et, n’ayant jamais entendu rien dire de fâcheux sur son compte, ils n’étaient pas gens à supposer qu’il y eût rien à dire. Certes, Catherine serait une jeune ménagère bien étourdie, avait déclaré Mme Morland ; mais, avait-elle ajouté, rien ne valait la pratique."
+      ]
+    },
+    {
+      "id": "p00024",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "En somme, un seul obstacle : mais, jusqu’à ce qu’il fût écarté, les Morland ne pourraient consentir au mariage. S’ils étaient d’humeur douce, leurs principes étaient rigides. Alors que le père de Henry s’opposait si fort à cette union, ils ne pouvaient se permettre de la favoriser. Que le général fît une démarche pour solliciter la main de Catherine, ou même qu’il approuvât chaleureusement le mariage, ils n’en demandaient pas tant ; mais, du moins, ce père devait-il dire oui ; et dans leur cœur, M. et Mme Morland ne pouvaient admettre que ce oui fût longtemps différé ; une fois cet acquiescement obtenu, ils donneraient le leur avec joie. Ils n’en voulaient certes pas à l’argent du général. D’ailleurs, une considérable fortune reviendrait un jour à Henry et il jouissait déjà d’un revenu qui lui assurait l’indépendance. Du point de vue pécuniaire, cette situation était bien meilleure que celle normalement à laquelle eût pu prétendre Catherine. Les jeunes gens ne s’étonnèrent pas, s’ils les déplorèrent, des réserves de M. et Mme Morland. Ils se séparèrent, s’efforçant d’espérer que le général ne s’obstinerait pas ; mais ils connaissaient son entêtement… Henry s’en retourna à Woodston surveiller ses jeunes plants et faire telles innovations qui auraient l’agrément de Catherine. Anxieusement, il aspirait vers le temps où elle serait là. Ne nous préoccupons pas de savoir si les tourments de l’absence furent adoucis par une correspondance clandestine. Ni monsieur ni madame Morland ne s’en occupèrent. Ils avaient eu la gentillesse de ne rien dire à ce sujet, et lorsque Catherine recevait une lettre, comme il arriva assez souvent, ils regardaient d’un autre côté."
+      ]
+    },
+    {
+      "id": "p00025",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Cette inquiétude, lot maintenant de Catherine et de Henry, ne se communique pas, je le crains, à mes lecteurs qui, à la concision éloquente des pages qu’ils ont sous les yeux, voient bien que nous nous hâtons tous vers la félicité parfaite. Les voies par lesquelles nous nous y hâtons restent seules douteuses. Quelles circonstances pourront agir sur la nature rébarbative du général ? La plus efficace fut le mariage d’Éléonore avec un homme opulent et considérable : accroissement de dignité qui provoqua chez le général une crise de bonne humeur dont il ne guérit pas avant que sa fille eût obtenu qu’il pardonnât à Henry et lui permît d’être fol à sa guise."
+      ]
+    },
+    {
+      "id": "p00026",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Le mariage d’Éléonore Tilney avec l’homme qu’elle avait élu, son départ, loin des misères d’un Northanger où n’était plus Henry, pour le foyer de son choix, un tel événement est pour satisfaire tous ceux qui connaissent cette jeune femme. Ma joie à moi est très sincère. Je ne sache personne qui ait plus de droits, par ses mérites sans prétention, et qui soit mieux préparée, par ses tristesses quotidiennes, à jouir du bonheur. Leur direction n’était pas récente, et le gentleman qu’elle épousait avait été longtemps empêché de présenter sa requête par l’infériorité de sa condition ; mais son accès inespéré à un titre et à la fortune venait d’écarter tous obstacles. Jamais le général, aux jours où il avait pour seule compagne Éléonore, aux jours où il mettait à l’épreuve, sans la lasser jamais, sa patience, n’avait aimé autant sa fille que lorsque, pour la première fois, il la salua du titre de vicomtesse. Son mari était réellement digne d’elle. Outre qu’il était pair, riche et qu’il l’aimait, c’était encore le plus charmant jeune homme de la terre. Toute définition supplémentaire de ses mérites est, dès lors, inutile. On se représente instantanément le plus charmant jeune homme de la terre. Il me suffira d’ajouter (les règles de la composition m’interdisant d’introduire ici un personnage qui ne soit pas lié à ma fable) que c’était le même gentleman dont les notes de blanchissage, au cours d’un long séjour à Northanger, avaient été oubliées par un domestique négligent, ces notes qui avaient figuré dans une des plus affreuses aventures de mon héroïne."
+      ]
+    },
+    {
+      "id": "p00027",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "L’influence du vicomte et de la vicomtesse, mise au service de leur frère, eut pour adjuvant les si raisonnables conditions de M. Morland, par eux soumises au général dès que celui-ci consentit à écouter. Il apprit ainsi qu’il avait à peine été plus trompé par la première exagération de Thorpe à propos de la fortune des Morland, que par la malveillante façon dont ce même Thorpe avait ensuite anéanti cette fortune. Les Morland n’étaient nullement besogneux : Catherine aurait trois mille livres. C’était là un appoint matériel si inattendu qu’il contribua fort à aplanir l’orgueil de l’homme de Northanger, et les renseignements qu’il se procura secrètement au sujet des terres de Fullerton lui apprirent que M. Allen en avait la propriété sans restreintes et que, par suite, les plus favorables hypothèses étaient licites."
+      ]
+    },
+    {
+      "id": "p00028",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Sous l’empire de ces considérations, le général, peu après le mariage d’Éléonore, autorisa son fils à rentrer à Northanger ; là, il lui donna solennellement lecture d’une lettre par laquelle il envoyait à M. Morland un consentement très affable enveloppé de déclamations redondantes. L’événement suivit bientôt : Henry et Catherine s’épousèrent, les cloches sonnèrent, tout le monde était souriant, et, comme douze mois ne s’étaient pas écoulés depuis leur première rencontre, il ne semble pas que les délais imposés par la cruauté du général leur eussent porté grand préjudice : entrer dans le bonheur parfait, qui à vingt-six, qui à dix-huit ans, ce n’est pas si mal. Je suis convaincue que les obstacles, loin de nuire à leur félicité, l’assurèrent en les faisant se connaître mieux et en fortifiant leur amour. Je laisse à qui peut s’intéresser à ce genre de spéculations le soin de déterminer si ce livre prône la tyrannie paternelle ou la désobéissance filiale"
+      ]
+    },
+    {
+      "id": "p00029",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Jane Austen"
+      ]
+    },
+    {
+      "id": "p00030",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "FIN"
+      ]
+    }
+  ]
+}

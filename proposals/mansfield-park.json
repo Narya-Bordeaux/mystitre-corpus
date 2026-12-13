@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "mansfield-park",
+  "title": "Mansfield Park",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Mansfield Park (1814), Wikisource anglais, chapitres I et XLVIII",
+    "pages": [
+      {
+        "title": "Mansfield Park/Chapter I",
+        "revisionId": 4547324
+      },
+      {
+        "title": "Mansfield Park/Chapter XLVIII",
+        "revisionId": 4563748
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "305ab08c70f5f27c7de48db78772b4231b5a642ff11fcddd345b30e600bb134b"
+  },
+  "titleMasks": [
+    "Mansfield Park",
+    "Mansfield"
+  ],
+  "createdOn": "2026-12-13",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1"
+    ],
+    "french": "Il y a une trentaine d'années, Miss Maria Ward, de Huntingdon, avec sept mille livres pour toute fortune, eut la chance de séduire sir Thomas Bertram, de [TITRE], dans le comté de Northampton, et de se voir ainsi élevée au rang d'épouse de baronnet, avec tout l'agrément et toute la considération que donnent une belle maison et de grands revenus.",
+    "original": "About thirty years ago, Miss Maria Ward, of Huntingdon, with only seven thousand pounds, had the good luck to captivate Sir Thomas Bertram, of Mansfield Park, in the county of Northampton, and to be thereby raised to the rank of a baronet's lady, with all the comforts and consequences of an handsome house and large income.",
+    "length": 354,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00056.s1"
+    ],
+    "french": "Ils s'installèrent alors à [TITRE], et le presbytère, dont Fanny n'avait jamais pu approcher, sous l'un ou l'autre de ses deux précédents occupants, sans un pénible sentiment de gêne ou d'alarme, lui devint bientôt aussi cher au cœur et aussi parfait à ses yeux que tout ce qui, à portée de regard et sous la protection de [TITRE], l'était depuis longtemps.",
+    "original": "On that event they removed to Mansfield, and the parsonage there, which under each of its two former owners, Fanny had never been able to approach but with some painful sensation of restraint or alarm, soon grew as dear to her heart, and as thoroughly perfect in her eyes, as every thing else, within the view and patronage of Mansfield Park had long been.",
+    "length": 366,
+    "truncated": false
+  }
+}

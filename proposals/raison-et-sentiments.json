@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "bookId": "raison-et-sentiments",
+  "title": "Raison et Sentiments",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Sense and Sensibility (1811), Wikisource anglais d'après le fac-similé de la 1re édition, chapitres 1 et 50",
+    "pages": [
+      {
+        "title": "Sense and Sensibility/Chapter 1",
+        "revisionId": 11608655
+      },
+      {
+        "title": "Sense and Sensibility/Chapter 50",
+        "revisionId": 4444790
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "175ac8bce3e8de67542769582cda07f5907fff26e8a2049ef3d418e45ea6927e"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-13",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2",
+      "p00003.s3"
+    ],
+    "french": "La famille Dashwood était établie depuis longtemps dans le Sussex. Son domaine était vaste, et elle résidait à Norland Park, au centre de ses terres, où, pendant bien des générations, elle avait vécu de façon si respectable qu'elle s'était gagné la bonne opinion de tout son entourage. L'avant-dernier propriétaire de ce domaine était un célibataire, qui vécut jusqu'à un âge très avancé et qui, pendant bien des années, eut en sa sœur une compagne et une gouvernante de tous les instants.",
+    "original": "The family of Dashwood had been long settled in Sussex. Their estate was large, and their residence was at Norland Park, in the centre of their property, where, for many generations, they had lived in so respectable a manner, as to engage the general good opinion of their surrounding acquaintance. The last owner but one, of this estate, was a single man, who lived to a very advanced age, and who, for many years of his life, had a constant companion and housekeeper in his sister.",
+    "length": 489,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00038.s1"
+    ],
+    "french": "Entre Barton et Delaford régnaient ces échanges constants que dicte naturellement une forte affection de famille ; et parmi les mérites et le bonheur d'Elinor et de Marianne, qu'on ne place pas au dernier rang celui-ci : bien que sœurs, et vivant presque en vue l'une de l'autre, elles surent vivre sans désaccord entre elles, et sans jeter de froid entre leurs maris.",
+    "original": "Between Barton and Delaford, there was that constant communication which strong family affection would naturally dictate;—and among the merits and the happiness of Elinor and Marianne, let it not be ranked as the least considerable, that though sisters, and living almost within sight of each other, they could live without disagreement between themselves, or producing coolness between their husbands.",
+    "length": 368,
+    "truncated": false
+  }
+}

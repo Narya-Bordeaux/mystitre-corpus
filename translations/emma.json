@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "bookId": "emma",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "164ba4cb52b556c94e933509801097c1f0e894e5528c73364b0b327cfc39fb79",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence; and had lived nearly twenty-one years in the world with very little to distress or vex her.",
+      "translation": "Emma Woodhouse, belle, intelligente et riche, avec une maison confortable et un heureux caractère, semblait réunir quelques-uns des meilleurs bienfaits de l'existence ; et elle avait vécu près de vingt et un ans en ce monde sans guère connaître de quoi s'affliger ou se tourmenter."
+    },
+    {
+      "id": "p00004.s1",
+      "original": "She was the youngest of the two daughters of a most affectionate, indulgent father, and had, in consequence of her sister's marriage, been mistress of his house from a very early period.",
+      "translation": "Elle était la cadette des deux filles d'un père des plus affectueux et des plus indulgents, et, par suite du mariage de sa sœur, elle était depuis très tôt la maîtresse de sa maison."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Her mother had died too long ago for her to have more than an indistinct remembrance of her caresses, and her place had been supplied by an excellent woman as governess, who had fallen little short of a mother in affection.",
+      "translation": "Sa mère était morte depuis trop longtemps pour qu'elle gardât de ses caresses plus qu'un souvenir confus, et sa place avait été tenue par une femme excellente, sa gouvernante, dont l'affection n'avait guère été moindre que celle d'une mère."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00062.s1",
+      "original": "The result of this distress was, that, with a much more voluntary, cheerful consent than his daughter had ever presumed to hope for at the moment, she was able to fix her wedding-day—and Mr. Elton was called on, within a month from the marriage of Mr. and Mrs. Robert Martin, to join the hands of Mr. Knightley and Miss Woodhouse.",
+      "translation": "Le résultat de cette inquiétude fut qu'avec un consentement bien plus spontané et plus joyeux que sa fille n'avait jamais osé l'espérer à ce moment, elle put fixer le jour de son mariage ; et M. Elton fut appelé, moins d'un mois après le mariage de M. et Mme Robert Martin, à unir les mains de M. Knightley et de Miss Woodhouse."
+    },
+    {
+      "id": "p00063.s1",
+      "original": "The wedding was very much like other weddings, where the parties have no taste for finery or parade; and Mrs. Elton, from the particulars detailed by her husband, thought it all extremely shabby, and very inferior to her own.—\"Very little white satin, very few lace veils; a most pitiful business!—Selina would stare when she heard of it.\"—But, in spite of these deficiencies, the wishes, the hopes, the confidence, the predictions of the small band of true friends who witnessed the ceremony, were fully answered in the perfect happiness of the union.",
+      "translation": "Le mariage ressembla beaucoup à tous les mariages où les intéressés n'ont aucun goût pour la parure ni l'apparat ; et Mme Elton, d'après les détails que lui en donna son mari, le trouva parfaitement mesquin, et très inférieur au sien. « Si peu de satin blanc, si peu de voiles de dentelle ; quelle pitié ! Selina en ouvrira de grands yeux quand elle l'apprendra. » Mais, en dépit de ces manques, les vœux, les espérances, la confiance et les prédictions de la petite troupe d'amis véritables qui assistèrent à la cérémonie furent pleinement comblés par le parfait bonheur de cette union."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "raison-et-sentiments",
+  "title": "Raison et Sentiments",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Sense and Sensibility (1811), Wikisource anglais d'après le fac-similé de la 1re édition, chapitres 1 et 50",
+  "pages": [
+    {
+      "title": "Sense and Sensibility/Chapter 1",
+      "revisionId": 11608655
+    },
+    {
+      "title": "Sense and Sensibility/Chapter 50",
+      "revisionId": 4444790
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "175ac8bce3e8de67542769582cda07f5907fff26e8a2049ef3d418e45ea6927e",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "The family of Dashwood had been long settled in Sussex. Thei"
+  },
+  "bodyEnd": {
+    "id": "p00038",
+    "textPrefix": "Between Barton and Delaford, there was that constant communi"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-13",
+  "notes": [
+    "Titre courant « SENSE & SENSIBILITY. », intitulé « CHAPTER I. » et « FINIS. » exclus."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

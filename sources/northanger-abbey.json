@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "northanger-abbey",
+  "title": "Northanger Abbey",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Catherine Morland, trad. Félix Fénéon, La Revue blanche, t. XVI et XVII, 1898 ; chapitres I et XXXI",
+  "pages": [
+    {
+      "title": "Catherine Morland/I",
+      "revisionId": 7351682
+    },
+    {
+      "title": "Catherine Morland/XXXI",
+      "revisionId": 7085598
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "6d7d249eb0ab886fac871129b100ba6452f68b6a363ec7bfad04e1c0a9603a39",
+  "bodyStart": {
+    "id": "p00004",
+    "textPrefix": "Personne qui ait jamais vu Catherine Morland dans son enfanc"
+  },
+  "bodyEnd": {
+    "id": "p00028",
+    "textPrefix": "Sous l’empire de ces considérations, le général, peu après l"
+  },
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "en",
+    "translator": "Félix Fénéon",
+    "translationYear": 1898,
+    "translatorDeathYear": 1944,
+    "translatorDeathYearSource": "https://fr.wikisource.org/w/index.php?title=Auteur:Félix_Fénéon&oldid=15629564",
+    "publicDomainBasis": "translatorDeathYear"
+  },
+  "registeredOn": "2026-12-13",
+  "notes": [
+    "Mention « Traduction de M. Félix Fénéon. », titre et numéro de chapitre exclus ; signature « Jane Austen » ajoutée par l'édition de la revue et « FIN » exclus."
+  ],
+  "titleMasks": [],
+  "readingOptions": [],
+  "textCorrections": [
+    {
+      "kind": "replace",
+      "paragraphId": "p00028",
+      "find": "la désobéissance filiale",
+      "replace": "la désobéissance filiale.",
+      "reason": "Point final absent de la transcription en fin de roman"
+    }
+  ]
+}

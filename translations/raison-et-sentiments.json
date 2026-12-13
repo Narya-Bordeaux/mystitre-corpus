@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "bookId": "raison-et-sentiments",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "175ac8bce3e8de67542769582cda07f5907fff26e8a2049ef3d418e45ea6927e",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "The family of Dashwood had been long settled in Sussex.",
+      "translation": "La famille Dashwood était établie depuis longtemps dans le Sussex."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "Their estate was large, and their residence was at Norland Park, in the centre of their property, where, for many generations, they had lived in so respectable a manner, as to engage the general good opinion of their surrounding acquaintance.",
+      "translation": "Son domaine était vaste, et elle résidait à Norland Park, au centre de ses terres, où, pendant bien des générations, elle avait vécu de façon si respectable qu'elle s'était gagné la bonne opinion de tout son entourage."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "The last owner but one, of this estate, was a single man, who lived to a very advanced age, and who, for many years of his life, had a constant companion and housekeeper in his sister.",
+      "translation": "L'avant-dernier propriétaire de ce domaine était un célibataire, qui vécut jusqu'à un âge très avancé et qui, pendant bien des années, eut en sa sœur une compagne et une gouvernante de tous les instants."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "But her death, which happened ten years before his own, produced a great alteration in his home; for, to supply her loss, he invited and received into his house the family of his nephew Mr. Henry Dashwood, the legal inheritor of the Norland estate, and the person to whom he intended to bequeath it.",
+      "translation": "Mais la mort de celle-ci, survenue dix ans avant la sienne, apporta un grand changement dans sa maison ; car, pour combler cette perte, il invita et accueillit chez lui la famille de son neveu, M. Henry Dashwood, héritier légitime du domaine de Norland, et à qui il comptait le léguer."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00037.s1",
+      "original": "Mrs. Dashwood was prudent enough to remain at the cottage, without attempting a removal to Delaford; and fortunately for Sir John and Mrs. Jennings, when Marianne was taken from them, Margaret had reached an age highly suitable for dancing, and not very ineligible for being supposed to have a lover.",
+      "translation": "Mme Dashwood eut la sagesse de rester au cottage, sans chercher à s'installer à Delaford ; et, par bonheur pour sir John et Mme Jennings, lorsque Marianne leur fut enlevée, Margaret avait atteint un âge tout à fait propre à la danse, et qui ne rendait pas trop invraisemblable qu'on lui prêtât un amoureux."
+    },
+    {
+      "id": "p00038.s1",
+      "original": "Between Barton and Delaford, there was that constant communication which strong family affection would naturally dictate;—and among the merits and the happiness of Elinor and Marianne, let it not be ranked as the least considerable, that though sisters, and living almost within sight of each other, they could live without disagreement between themselves, or producing coolness between their husbands.",
+      "translation": "Entre Barton et Delaford régnaient ces échanges constants que dicte naturellement une forte affection de famille ; et parmi les mérites et le bonheur d'Elinor et de Marianne, qu'on ne place pas au dernier rang celui-ci : bien que sœurs, et vivant presque en vue l'une de l'autre, elles surent vivre sans désaccord entre elles, et sans jeter de froid entre leurs maris."
+    }
+  ]
+}

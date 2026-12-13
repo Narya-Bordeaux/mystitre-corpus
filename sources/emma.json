@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "emma",
+  "title": "Emma",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Emma (1815), Wikisource anglais, volume 1 chapitre 1 et volume 3 chapitre 19",
+  "pages": [
+    {
+      "title": "Emma (Austen)/Volume 1/Chapter 1",
+      "revisionId": 12192996
+    },
+    {
+      "title": "Emma (Austen)/Volume 3/Chapter 19",
+      "revisionId": 12193043
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "164ba4cb52b556c94e933509801097c1f0e894e5528c73364b0b327cfc39fb79",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Emma Woodhouse, handsome, clever, and rich, with a comfortab"
+  },
+  "bodyEnd": {
+    "id": "p00063",
+    "textPrefix": "The wedding was very much like other weddings, where the par"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-13",
+  "notes": [
+    "Titre courant « EMMA. », intitulé « CHAP. I. », « FINIS. » et adresse de l'imprimeur (J. Moyes) exclus."
+  ],
+  "titleMasks": [
+    "Emma"
+  ],
+  "readingOptions": []
+}

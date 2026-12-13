@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "bookId": "mansfield-park",
+  "title": "Mansfield Park",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Mansfield Park (1814), Wikisource anglais, chapitres I et XLVIII",
+  "pages": [
+    {
+      "title": "Mansfield Park/Chapter I",
+      "revisionId": 4547324
+    },
+    {
+      "title": "Mansfield Park/Chapter XLVIII",
+      "revisionId": 4563748
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "305ab08c70f5f27c7de48db78772b4231b5a642ff11fcddd345b30e600bb134b",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "About thirty years ago, Miss Maria Ward, of Huntingdon, with"
+  },
+  "bodyEnd": {
+    "id": "p00056",
+    "textPrefix": "On that event they removed to Mansfield, and the parsonage t"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-13",
+  "notes": [
+    "Titre courant « MANSFIELD PARK. », intitulé « CHAPTER I. » et « FINIS. » exclus."
+  ],
+  "titleMasks": [
+    "Mansfield Park",
+    "Mansfield"
+  ],
+  "readingOptions": []
+}

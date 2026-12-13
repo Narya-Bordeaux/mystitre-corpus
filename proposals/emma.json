@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "emma",
+  "title": "Emma",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Emma (1815), Wikisource anglais, volume 1 chapitre 1 et volume 3 chapitre 19",
+    "pages": [
+      {
+        "title": "Emma (Austen)/Volume 1/Chapter 1",
+        "revisionId": 12192996
+      },
+      {
+        "title": "Emma (Austen)/Volume 3/Chapter 19",
+        "revisionId": 12193043
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "164ba4cb52b556c94e933509801097c1f0e894e5528c73364b0b327cfc39fb79"
+  },
+  "titleMasks": [
+    "Emma"
+  ],
+  "createdOn": "2026-12-13",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00004.s1"
+    ],
+    "french": "[TITRE] Woodhouse, belle, intelligente et riche, avec une maison confortable et un heureux caractère, semblait réunir quelques-uns des meilleurs bienfaits de l'existence ; et elle avait vécu près de vingt et un ans en ce monde sans guère connaître de quoi s'affliger ou se tourmenter.\nElle était la cadette des deux filles d'un père des plus affectueux et des plus indulgents, et, par suite du mariage de sa sœur, elle était depuis très tôt la maîtresse de sa maison.",
+    "original": "Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence; and had lived nearly twenty-one years in the world with very little to distress or vex her.\nShe was the youngest of the two daughters of a most affectionate, indulgent father, and had, in consequence of her sister's marriage, been mistress of his house from a very early period.",
+    "length": 464,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00063.s1"
+    ],
+    "french": "Le mariage ressembla beaucoup à tous les mariages où les intéressés n'ont aucun goût pour la parure ni l'apparat ; et Mme Elton, d'après les détails que lui en donna son mari, le trouva parfaitement mesquin, et très inférieur au sien. « Si peu de satin blanc, si peu de voiles de dentelle ; quelle pitié ! Selina en ouvrira de grands yeux quand elle l'apprendra. » Mais, en dépit de ces manques, les vœux, les espérances, la confiance et les prédictions de la petite troupe d'amis véritables qui assistèrent à la cérémonie furent pleinement comblés par le parfait bonheur de cette union.",
+    "original": "The wedding was very much like other weddings, where the parties have no taste for finery or parade; and Mrs. Elton, from the particulars detailed by her husband, thought it all extremely shabby, and very inferior to her own.—\"Very little white satin, very few lace veils; a most pitiful business!—Selina would stare when she heard of it.\"—But, in spite of these deficiencies, the wishes, the hopes, the confidence, the predictions of the small band of true friends who witnessed the ceremony, were fully answered in the perfect happiness of the union.",
+    "length": 587,
+    "truncated": false
+  }
+}

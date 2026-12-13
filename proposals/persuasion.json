@@ -1,0 +1,48 @@
+{
+  "formatVersion": 1,
+  "bookId": "persuasion",
+  "title": "Persuasion",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Persuasion (1818), Wikisource anglais, chapitres I et XXIV",
+    "pages": [
+      {
+        "title": "Persuasion/Chapter I",
+        "revisionId": 4547312
+      },
+      {
+        "title": "Persuasion/Chapter XXIV",
+        "revisionId": 4547796
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "00e017ffa518d664724fa40fcf15ab34856005ccbeb7ab009e88817f2649bbe2"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-13",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1"
+    ],
+    "french": "Sir Walter Elliot, de Kellynch Hall, dans le Somersetshire, était un homme qui, pour son plaisir, n'ouvrait jamais d'autre livre que l'Annuaire de la noblesse ; il y trouvait de quoi occuper une heure oisive et se consoler d'une heure chagrine ; là, ses facultés s'éveillaient à l'admiration et au respect devant les rares survivants des plus anciennes lettres de noblesse ; là, tout sentiment importun né des affaires domestiques se changeait tout naturellement en pitié et en mépris.",
+    "original": "Sir Walter Elliot, of Kellynch-hall, in Somersetshire, was a man who, for his own amusement, never took up any book but the Baronetage; there he found occupation for an idle hour, and consolation in a distressed one; there his faculties were roused into admiration and respect, by contemplating the limited remnant of the earliest patents; there any unwelcome sensations, arising from domestic affairs, changed naturally into pity and contempt.",
+    "length": 485,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00038.s5",
+      "p00038.s6"
+    ],
+    "french": "Sa profession était tout ce qui aurait jamais pu faire souhaiter à ses amis que cette tendresse fût moindre ; la crainte d'une guerre future, tout ce qui pouvait voiler son soleil. Elle s'enorgueillissait d'être femme de marin, mais elle devait payer le tribut des alarmes soudaines pour appartenir à cette profession qui se distingue, s'il est possible, plus encore par ses vertus domestiques que par son importance pour la nation.",
+    "original": "His profession was all that could ever make her friends wish that tenderness less; the dread of a future war all that could dim her sunshine. She gloried in being a sailor's wife, but she must pay the tax of quick alarm for belonging to that profession which is, if possible, more distinguished in its domestic virtues than in its national importance.",
+    "length": 432,
+    "truncated": false
+  }
+}
