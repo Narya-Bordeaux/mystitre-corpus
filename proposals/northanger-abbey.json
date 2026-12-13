@@ -1,0 +1,65 @@
+{
+  "formatVersion": 1,
+  "bookId": "northanger-abbey",
+  "title": "Northanger Abbey",
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "en",
+    "translator": "Félix Fénéon",
+    "translationYear": 1898,
+    "translatorDeathYear": 1944,
+    "translatorDeathYearSource": "https://fr.wikisource.org/w/index.php?title=Auteur:Félix_Fénéon&oldid=15629564",
+    "publicDomainBasis": "translatorDeathYear",
+    "label": "Traduction libre de droits (Félix Fénéon, 1898)"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Catherine Morland, trad. Félix Fénéon, La Revue blanche, t. XVI et XVII, 1898 ; chapitres I et XXXI",
+    "pages": [
+      {
+        "title": "Catherine Morland/I",
+        "revisionId": 7351682
+      },
+      {
+        "title": "Catherine Morland/XXXI",
+        "revisionId": 7085598
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "6d7d249eb0ab886fac871129b100ba6452f68b6a363ec7bfad04e1c0a9603a39"
+  },
+  "titleMasks": [],
+  "textCorrections": [
+    {
+      "kind": "replace",
+      "paragraphId": "p00028",
+      "find": "la désobéissance filiale",
+      "replace": "la désobéissance filiale.",
+      "reason": "Point final absent de la transcription en fin de roman"
+    }
+  ],
+  "createdOn": "2026-12-13",
+  "opening": {
+    "sentenceIds": [
+      "p00004.s1",
+      "p00004.s2",
+      "p00004.s3"
+    ],
+    "french": "Personne qui ait jamais vu Catherine Morland dans son enfance ne l’aurait supposée née pour être une héroïne. Sa situation dans le monde, le caractère de ses parents, sa propre personne et ses aptitudes, rien ne l’y prédestinait. Bien que clergyman, son père n’était ni méprisé ni misérable ; c’était un excellent homme, bien qu’il s’appelât Richard et qu’il n’eût jamais été beau.",
+    "original": "Personne qui ait jamais vu Catherine Morland dans son enfance ne l’aurait supposée née pour être une héroïne. Sa situation dans le monde, le caractère de ses parents, sa propre personne et ses aptitudes, rien ne l’y prédestinait. Bien que clergyman, son père n’était ni méprisé ni misérable ; c’était un excellent homme, bien qu’il s’appelât Richard et qu’il n’eût jamais été beau.",
+    "length": 381,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00028.s2",
+      "p00028.s3",
+      "p00028.s4"
+    ],
+    "french": "…tout le monde était souriant, et, comme douze mois ne s’étaient pas écoulés depuis leur première rencontre, il ne semble pas que les délais imposés par la cruauté du général leur eussent porté grand préjudice : entrer dans le bonheur parfait, qui à vingt-six, qui à dix-huit ans, ce n’est pas si mal. Je suis convaincue que les obstacles, loin de nuire à leur félicité, l’assurèrent en les faisant se connaître mieux et en fortifiant leur amour. Je laisse à qui peut s’intéresser à ce genre de spéculations le soin de déterminer si ce livre prône la tyrannie paternelle ou la désobéissance filiale.",
+    "original": "L’événement suivit bientôt : Henry et Catherine s’épousèrent, les cloches sonnèrent, tout le monde était souriant, et, comme douze mois ne s’étaient pas écoulés depuis leur première rencontre, il ne semble pas que les délais imposés par la cruauté du général leur eussent porté grand préjudice : entrer dans le bonheur parfait, qui à vingt-six, qui à dix-huit ans, ce n’est pas si mal. Je suis convaincue que les obstacles, loin de nuire à leur félicité, l’assurèrent en les faisant se connaître mieux et en fortifiant leur amour. Je laisse à qui peut s’intéresser à ce genre de spéculations le soin de déterminer si ce livre prône la tyrannie paternelle ou la désobéissance filiale.",
+    "length": 598,
+    "truncated": true
+  }
+}
