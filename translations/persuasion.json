@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "persuasion",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "00e017ffa518d664724fa40fcf15ab34856005ccbeb7ab009e88817f2649bbe2",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Sir Walter Elliot, of Kellynch-hall, in Somersetshire, was a man who, for his own amusement, never took up any book but the Baronetage; there he found occupation for an idle hour, and consolation in a distressed one; there his faculties were roused into admiration and respect, by contemplating the limited remnant of the earliest patents; there any unwelcome sensations, arising from domestic affairs, changed naturally into pity and contempt.",
+      "translation": "Sir Walter Elliot, de Kellynch Hall, dans le Somersetshire, était un homme qui, pour son plaisir, n'ouvrait jamais d'autre livre que l'Annuaire de la noblesse ; il y trouvait de quoi occuper une heure oisive et se consoler d'une heure chagrine ; là, ses facultés s'éveillaient à l'admiration et au respect devant les rares survivants des plus anciennes lettres de noblesse ; là, tout sentiment importun né des affaires domestiques se changeait tout naturellement en pitié et en mépris."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "As he turned over the almost endless creations of the last century—and there, if every other leaf were powerless, he could read his own history with an interest which never failed—this was the page at which the favourite volume always opened:\n\"ELLIOT OF KELLYNCH-HALL.",
+      "translation": "Tandis qu'il parcourait les créations presque innombrables du siècle dernier (et là, si toutes les autres pages restaient sans effet, il pouvait lire sa propre histoire avec un intérêt qui ne faiblissait jamais), voici la page à laquelle son volume favori s'ouvrait toujours :\n« ELLIOT DE KELLYNCH HALL."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00038.s1",
+      "original": "Mrs. Smith's enjoyments were not spoiled by this improvement of income, with some improvement of health, and the acquisition of such friends to be often with, for her cheerfulness and mental alacrity did not fail her; and while these prime supplies of good remained, she might have bid defiance even to greater accessions of worldly prosperity.",
+      "translation": "Les plaisirs de Mme Smith ne furent pas gâtés par cette augmentation de revenu, jointe à quelque amélioration de sa santé et à l'acquisition de tels amis à fréquenter souvent, car sa gaieté et la vivacité de son esprit ne lui firent pas défaut ; et tant que lui restaient ces biens essentiels, elle aurait pu défier même de plus grands accroissements de prospérité matérielle."
+    },
+    {
+      "id": "p00038.s2",
+      "original": "She might have been absolutely rich and perfectly healthy, and yet be happy.",
+      "translation": "Elle aurait pu être tout à fait riche et en parfaite santé, et être heureuse malgré tout."
+    },
+    {
+      "id": "p00038.s3",
+      "original": "Her spring of felicity was in the glow of her spirits, as her friend Anne's was in the warmth of her heart.",
+      "translation": "La source de sa félicité était dans l'ardeur de son humeur, comme celle de son amie Anne était dans la chaleur de son cœur."
+    },
+    {
+      "id": "p00038.s4",
+      "original": "Anne was tenderness itself, and she had the full worth of it in Captain Wentworth's affection.",
+      "translation": "Anne était la tendresse même, et elle en recevait tout le prix dans l'affection du capitaine Wentworth."
+    },
+    {
+      "id": "p00038.s5",
+      "original": "His profession was all that could ever make her friends wish that tenderness less; the dread of a future war all that could dim her sunshine.",
+      "translation": "Sa profession était tout ce qui aurait jamais pu faire souhaiter à ses amis que cette tendresse fût moindre ; la crainte d'une guerre future, tout ce qui pouvait voiler son soleil."
+    },
+    {
+      "id": "p00038.s6",
+      "original": "She gloried in being a sailor's wife, but she must pay the tax of quick alarm for belonging to that profession which is, if possible, more distinguished in its domestic virtues than in its national importance.",
+      "translation": "Elle s'enorgueillissait d'être femme de marin, mais elle devait payer le tribut des alarmes soudaines pour appartenir à cette profession qui se distingue, s'il est possible, plus encore par ses vertus domestiques que par son importance pour la nation."
+    }
+  ]
+}

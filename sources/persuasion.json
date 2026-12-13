@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "persuasion",
+  "title": "Persuasion",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Persuasion (1818), Wikisource anglais, chapitres I et XXIV",
+  "pages": [
+    {
+      "title": "Persuasion/Chapter I",
+      "revisionId": 4547312
+    },
+    {
+      "title": "Persuasion/Chapter XXIV",
+      "revisionId": 4547796
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "00e017ffa518d664724fa40fcf15ab34856005ccbeb7ab009e88817f2649bbe2",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Sir Walter Elliot, of Kellynch-hall, in Somersetshire, was a"
+  },
+  "bodyEnd": {
+    "id": "p00038",
+    "textPrefix": "Mrs. Smith's enjoyments were not spoiled by this improvement"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-13",
+  "notes": [
+    "Titre courant « PERSUASION. », intitulé « CHAPTER I. » et « THE END. » exclus."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}
