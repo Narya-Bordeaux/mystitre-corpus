@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-chambre-de-jacob",
+  "title": "La Chambre de Jacob",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Jacob's Room, 1922 (édition non indiquée en détail) ; chapitres 1 et 14 enregistrés",
+    "pages": [
+      {
+        "title": "Jacob's Room/Chapter 1",
+        "revisionId": 12701993
+      },
+      {
+        "title": "Jacob's Room/Chapter 14",
+        "revisionId": 12703485
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "4966df7b255a38b8301e4ffb16b1835603e57e1fd5ce18b0bf6712dc4d4352ce"
+  },
+  "titleMasks": [
+    "Jacob"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00004.s1"
+    ],
+    "french": "« Alors, bien sûr, écrivait Betty Flanders en enfonçant un peu plus les talons dans le sable, il n'y avait pas d'autre solution que de partir. »\nLentement jaillie de la pointe de sa plume d'or, l'encre bleu pâle dissolvait le point final ; car sa plume s'y était arrêtée ; ses yeux se fixèrent, et les larmes les emplirent peu à peu.",
+    "original": "\"So of course,\" wrote Betty Flanders, pressing her heels rather deeper in the sand, \"there was nothing for it but to leave.\"\nSlowly welling from the point of her gold nib, pale blue ink dissolved the full stop; for there her pen stuck; her eyes fixed, and tears slowly filled them.",
+    "length": 333,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00072.s2",
+      "p00072.s3",
+      "p00073.s1",
+      "p00074.s1",
+      "p00075.s1",
+      "p00076.s1"
+    ],
+    "french": "[TITRE] ! » cria Bonamy, debout près de la fenêtre. Les feuilles retombèrent.\n« Quel désordre partout ! » s'exclama Betty Flanders en ouvrant brusquement la porte de la chambre.\nBonamy se détourna de la fenêtre.\n« Qu'est-ce que je dois faire de ceci, Mr. Bonamy ? »\nElle tendait une paire de vieux souliers de [TITRE].",
+    "original": "Jacob!\" cried Bonamy, standing by the window. The leaves sank down again.\n\"Such confusion everywhere!\" exclaimed Betty Flanders, bursting open the bedroom door.\nBonamy turned away from the window.\n\"What am I to do with these, Mr. Bonamy?\"\nShe held out a pair of Jacob's old shoes.",
+    "length": 314,
+    "truncated": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-chambre-de-jacob",
+  "title": "La Chambre de Jacob",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Jacob's Room, 1922 (édition non indiquée en détail) ; chapitres 1 et 14 enregistrés",
+  "pages": [
+    {
+      "title": "Jacob's Room/Chapter 1",
+      "revisionId": 12701993
+    },
+    {
+      "title": "Jacob's Room/Chapter 14",
+      "revisionId": 12703485
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "4966df7b255a38b8301e4ffb16b1835603e57e1fd5ce18b0bf6712dc4d4352ce",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "\"So of course,\" wrote Betty Flanders, pressing her heels rat"
+  },
+  "bodyEnd": {
+    "id": "p00076",
+    "textPrefix": "She held out a pair of Jacob's old shoes."
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclus : titre (p00001), numéro de chapitre « I » (p00002), « THE END » (p00077)."
+  ],
+  "titleMasks": [
+    "Jacob"
+  ],
+  "readingOptions": []
+}
