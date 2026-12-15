@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-general-dourakine",
+  "title": "Le Général Dourakine",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Le Général Dourakine, d'après fr.wikisource (chapitres 1 et 23, les deux bouts) ; édition non indiquée",
+  "pages": [
+    {
+      "title": "Le Général Dourakine/1",
+      "revisionId": 3672162
+    },
+    {
+      "title": "Le Général Dourakine/23",
+      "revisionId": 2062919
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "d6e7d47f56b4648612bd36257b18074a697d91988bc71b9a4c7a646ea0add41f",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Le général Dourakine s’était mis en route pour la Russie, ac"
+  },
+  "bodyEnd": {
+    "id": "p00126",
+    "textPrefix": "Cela ne fait rien ! Elle en aura une seconde ! Jacques sera "
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulé « I / DE LOUMIGNY À GROMILINE » et « FIN »."
+  ],
+  "titleMasks": [
+    "Général Dourakine",
+    "Dourakine"
+  ],
+  "readingOptions": []
+}
