@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "bookId": "middlemarch",
+  "title": "Middlemarch",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Middlemarch (1871-1872), édition de 1871 d'après Wikisource : Prelude et Finale (les deux bouts)",
+    "pages": [
+      {
+        "title": "Middlemarch (1871)/Prelude",
+        "revisionId": 12108638
+      },
+      {
+        "title": "Middlemarch (1871)/Finale",
+        "revisionId": 12108637
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "75786cf4a716f53510264a663b3ad968b0b2cfb2e6812d77a62b7be84919601e"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1"
+    ],
+    "french": "Qui, parmi ceux qui souhaitent vivement connaître l'histoire de l'homme et la manière dont ce mystérieux mélange se comporte sous les expériences variées du Temps, ne s'est arrêté, ne fût-ce qu'un instant, sur la vie de sainte Thérèse, et n'a souri avec quelque douceur à l'idée de la petite fille partie un matin, la main dans celle de son frère plus petit encore, chercher le martyre au pays des Maures ?",
+    "original": "Who that cares much to know the history of man, and how that mysterious mixture behaves under the varying experiments of Time, has not dwelt, at least briefly, on the life of Saint Theresa, has not smiled with some gentleness at the thought of the little girl walking forth one morning hand-in-hand with her still smaller brother, to go and seek martyrdom in the country of the Moors?",
+    "length": 406,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00030.s3"
+    ],
+    "french": "Mais l'effet de sa présence sur ceux qui l'entouraient était incalculablement diffus : car l'accroissement du bien dans le monde dépend en partie d'actes non historiques ; et si les choses ne vont pas aussi mal pour vous et pour moi qu'elles auraient pu aller, c'est pour moitié grâce au nombre de ceux qui ont vécu fidèlement une vie cachée et reposent dans des tombes que nul ne visite.",
+    "original": "But the effect of her being on those around her was incalculably diffusive: for the growing good of the world is partly dependent on unhistoric acts; and that things are not so ill with you and me as they might have been, is half owing to the number who lived faithfully a hidden life, and rest in unvisited tombs.",
+    "length": 388,
+    "truncated": false
+  }
+}

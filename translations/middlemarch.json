@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "bookId": "middlemarch",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "75786cf4a716f53510264a663b3ad968b0b2cfb2e6812d77a62b7be84919601e",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00002.s1",
+      "original": "Who that cares much to know the history of man, and how that mysterious mixture behaves under the varying experiments of Time, has not dwelt, at least briefly, on the life of Saint Theresa, has not smiled with some gentleness at the thought of the little girl walking forth one morning hand-in-hand with her still smaller brother, to go and seek martyrdom in the country of the Moors?",
+      "translation": "Qui, parmi ceux qui souhaitent vivement connaître l'histoire de l'homme et la manière dont ce mystérieux mélange se comporte sous les expériences variées du Temps, ne s'est arrêté, ne fût-ce qu'un instant, sur la vie de sainte Thérèse, et n'a souri avec quelque douceur à l'idée de la petite fille partie un matin, la main dans celle de son frère plus petit encore, chercher le martyre au pays des Maures ?"
+    },
+    {
+      "id": "p00002.s2",
+      "original": "Out they toddled from rugged Avila, wide-eyed and helpless-looking as two fawns, but with distinctively human hearts, already beating to a national idea; until domestic reality met them in the shape of uncles, and turned them back from their great resolve.",
+      "translation": "Hors de l'austère Avila, ils s'en allèrent en trottinant, les yeux grands ouverts et l'air sans défense comme deux faons, mais avec des cœurs bien humains, déjà battant pour une idée nationale ; jusqu'à ce que la réalité domestique les rencontrât sous la forme d'oncles et les fît renoncer à leur grande résolution."
+    },
+    {
+      "id": "p00002.s3",
+      "original": "That child-pilgrimage was a fit beginning.",
+      "translation": "Ce pèlerinage d'enfants était un digne commencement."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00029.s7",
+      "original": "But we insignificant people with our daily words and acts are preparing the lives of many Dorotheas, some of which may present a far sadder sacrifice than that of the Dorothea whose story we know.",
+      "translation": "Mais nous autres gens insignifiants, avec nos paroles et nos actes de chaque jour, nous préparons la vie de bien des Dorothée, dont certaines pourront offrir un sacrifice bien plus triste que celui de la Dorothée dont nous connaissons l'histoire."
+    },
+    {
+      "id": "p00030.s1",
+      "original": "Her finely touched spirit had still its fine issues, though they were not widely visible.",
+      "translation": "Son esprit finement trempé avait encore ses belles issues, bien qu'elles ne fussent pas largement visibles."
+    },
+    {
+      "id": "p00030.s2",
+      "original": "Her full nature, like that river of which Alexander broke the strength, spent itself in channels which had no great name on the earth.",
+      "translation": "Sa nature entière, comme ce fleuve dont Alexandre brisa la force, se dépensait en canaux qui n'avaient aucun grand nom sur la terre."
+    },
+    {
+      "id": "p00030.s3",
+      "original": "But the effect of her being on those around her was incalculably diffusive: for the growing good of the world is partly dependent on unhistoric acts; and that things are not so ill with you and me as they might have been, is half owing to the number who lived faithfully a hidden life, and rest in unvisited tombs.",
+      "translation": "Mais l'effet de sa présence sur ceux qui l'entouraient était incalculablement diffus : car l'accroissement du bien dans le monde dépend en partie d'actes non historiques ; et si les choses ne vont pas aussi mal pour vous et pour moi qu'elles auraient pu aller, c'est pour moitié grâce au nombre de ceux qui ont vécu fidèlement une vie cachée et reposent dans des tombes que nul ne visite."
+    }
+  ]
+}
