@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "bookId": "villette",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "b3643b5745d9f32eb2a7344bbffb96d0a0dd75d8833772d4570651669934b704",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "My godmother lived in a handsome house in the clean and ancient town of Bretton.",
+      "translation": "Ma marraine vivait dans une belle maison, dans la ville propre et ancienne de Bretton."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Her husband's family had been residents there for generations, and bore, indeed, the name of their birthplace—Bretton of Bretton: whether by coincidence, or because some remote ancestor had been a personage of sufficient importance to leave his name to his neighbourhood, I know not.",
+      "translation": "La famille de son mari y résidait depuis des générations et portait même le nom de son lieu d'origine, Bretton de Bretton : par coïncidence, ou parce qu'un lointain ancêtre avait été assez important pour laisser son nom à son voisinage, je l'ignore."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "When I was a girl I went to Bretton about twice a year, and well I liked the visit.",
+      "translation": "Quand j'étais petite fille, j'allais à Bretton environ deux fois par an, et cette visite me plaisait fort."
+    },
+    {
+      "id": "p00005.s2",
+      "original": "The house and its inmates specially suited me.",
+      "translation": "La maison et ses habitants me convenaient tout particulièrement."
+    },
+    {
+      "id": "p00005.s3",
+      "original": "The large peaceful rooms, the well-arranged furniture, the clear wide windows, the balcony outside, looking down on a fine antique street, where Sundays and holidays seemed always to abide—so quiet was its atmosphere, so clean its pavement—these things pleased me well.",
+      "translation": "Les grandes pièces paisibles, le mobilier bien ordonné, les fenêtres larges et claires, le balcon dehors, qui donnait sur une belle rue ancienne où les dimanches et les jours de fête semblaient toujours demeurer, tant son atmosphère était calme, tant son pavé était propre : tout cela me plaisait beaucoup."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00100.s2",
+      "original": "Oh! a thousand weepers, praying in agony on waiting shores, listened for that voice, but it was not uttered—not uttered till, when the hush came, some could not feel it: till, when the sun returned, his light was night to some!",
+      "translation": "Oh ! mille êtres en pleurs, priant dans l'angoisse sur des rivages d'attente, écoutèrent cette voix, mais elle ne fut pas prononcée ; elle ne le fut que lorsque, le silence venu, certains ne purent plus le sentir : lorsque, le soleil revenu, sa lumière fut nuit pour certains !"
+    },
+    {
+      "id": "p00101.s1",
+      "original": "Here pause: pause at once.",
+      "translation": "Ici, arrêtons-nous : arrêtons-nous tout de suite."
+    },
+    {
+      "id": "p00101.s2",
+      "original": "There is enough said.",
+      "translation": "Il en a été assez dit."
+    },
+    {
+      "id": "p00101.s3",
+      "original": "Trouble no quiet, kind heart; leave sunny imaginations hope.",
+      "translation": "Ne troublez aucun cœur paisible et bon ; laissez l'espoir aux imaginations ensoleillées."
+    },
+    {
+      "id": "p00101.s4",
+      "original": "Let it be theirs to conceive the delight of joy born again fresh out of great terror, the rapture of rescue from peril, the wondrous reprieve from dread, the fruition of return.",
+      "translation": "Qu'il leur appartienne de concevoir la joie renaissant fraîche d'une grande terreur, le ravissement de l'échappée au péril, l'étonnant répit après l'effroi, l'accomplissement du retour."
+    },
+    {
+      "id": "p00101.s5",
+      "original": "Let them picture union and a happy succeeding life.",
+      "translation": "Qu'elles imaginent l'union et une vie heureuse qui s'ensuit."
+    },
+    {
+      "id": "p00102.s1",
+      "original": "Madame Beck prospered all the days of her life; so did Père Silas; Madame Walravens fulfilled her ninetieth year before she died.",
+      "translation": "Madame Beck prospéra tous les jours de sa vie ; le Père Silas aussi ; Madame Walravens atteignit sa quatre-vingt-dixième année avant de mourir."
+    },
+    {
+      "id": "p00102.s2",
+      "original": "Farewell.",
+      "translation": "Adieu."
+    }
+  ]
+}
