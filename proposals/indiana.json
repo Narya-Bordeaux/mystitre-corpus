@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "indiana",
+  "title": "Indiana",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Indiana, George Sand, pages Wikisource « Indiana/Chapitre 01 » et « Indiana/Conclusion » (édition illustrée Hetzel 1852 indiquée par le sommaire des Œuvres illustrées ; seuls les deux bouts sont enregistrés)",
+    "pages": [
+      {
+        "title": "Indiana/Chapitre 01",
+        "revisionId": 13185707
+      },
+      {
+        "title": "Indiana/Conclusion",
+        "revisionId": 13202233
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "8b0da5512ca1fff1fe3f9acca47ca7e2a77dfa1ae730c25c7c6d1fbe132f74b9"
+  },
+  "titleMasks": [
+    "Indiana"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2"
+    ],
+    "french": "Par une soirée d’automne pluvieuse et fraîche, trois personnes rêveuses étaient gravement occupées, au fond d’un petit castel de la Brie, à regarder brûler les tisons du foyer et cheminer lentement l’aiguille de la pendule. Deux de ces hôtes silencieux semblaient s’abandonner en toute soumission au vague ennui qui pesait sur eux ; mais le troisième donnait des marques de rébellion ouverte : il s’agitait sur son siège, étouffait à demi haut quelques bâillements mélancoliques, et frappait la pincette sur les bûches pétillantes, avec l’intention marquée de lutter contre l’ennemi commun.",
+    "original": "Par une soirée d’automne pluvieuse et fraîche, trois personnes rêveuses étaient gravement occupées, au fond d’un petit castel de la Brie, à regarder brûler les tisons du foyer et cheminer lentement l’aiguille de la pendule. Deux de ces hôtes silencieux semblaient s’abandonner en toute soumission au vague ennui qui pesait sur eux ; mais le troisième donnait des marques de rébellion ouverte : il s’agitait sur son siège, étouffait à demi haut quelques bâillements mélancoliques, et frappait la pincette sur les bûches pétillantes, avec l’intention marquée de lutter contre l’ennemi commun.",
+    "length": 590,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00109.s1",
+      "p00110.s1",
+      "p00111.s1"
+    ],
+    "french": "— Ah ! dit-il avec un ineffable sourire, si vous saviez comme je plains ce monde qui me dédaigne ! »\nLe lendemain je quittai Ralph et [TITRE] ; l’un m’embrassa, l’autre versa quelques larmes.\n« Adieu, me dirent-ils, retournez au monde ; si quelque jour il vous bannit, souvenez-vous de notre chaumière indienne. »",
+    "original": "— Ah ! dit-il avec un ineffable sourire, si vous saviez comme je plains ce monde qui me dédaigne ! »\nLe lendemain je quittai Ralph et Indiana ; l’un m’embrassa, l’autre versa quelques larmes.\n« Adieu, me dirent-ils, retournez au monde ; si quelque jour il vous bannit, souvenez-vous de notre chaumière indienne. »",
+    "length": 313,
+    "truncated": false
+  }
+}

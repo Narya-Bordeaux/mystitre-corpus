@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "indiana",
+  "title": "Indiana",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Indiana, George Sand, pages Wikisource « Indiana/Chapitre 01 » et « Indiana/Conclusion » (édition illustrée Hetzel 1852 indiquée par le sommaire des Œuvres illustrées ; seuls les deux bouts sont enregistrés)",
+  "pages": [
+    {
+      "title": "Indiana/Chapitre 01",
+      "revisionId": 13185707
+    },
+    {
+      "title": "Indiana/Conclusion",
+      "revisionId": 13202233
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "8b0da5512ca1fff1fe3f9acca47ca7e2a77dfa1ae730c25c7c6d1fbe132f74b9",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Par une soirée d’automne pluvieuse et fraîche, trois personn"
+  },
+  "bodyEnd": {
+    "id": "p00111",
+    "textPrefix": "« Adieu, me dirent-ils, retournez au monde ; si quelque jour"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Deux bouts seulement enregistrés (chapitre I, Conclusion). Exclus : intertitres de partie et de chapitre ; Notice et Préfaces de 1832 et 1842 non enregistrées. Le récit commence à « Par une soirée d'automne » et finit à la Conclusion."
+  ],
+  "titleMasks": [
+    "Indiana"
+  ],
+  "readingOptions": []
+}

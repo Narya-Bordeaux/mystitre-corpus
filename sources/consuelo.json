@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "consuelo",
+  "title": "Consuelo",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Consuelo, George Sand, pages Wikisource « Consuelo/Chapitre I » et « Consuelo/Chapitre CV » (édition non précisée ; seuls les deux bouts sont enregistrés)",
+  "pages": [
+    {
+      "title": "Consuelo/Chapitre I",
+      "revisionId": 2970832
+    },
+    {
+      "title": "Consuelo/Chapitre CV",
+      "revisionId": 3065489
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "3a7138b31835be89ae6feeefc4c31b7df3e0bbeeecd00d9ec9bc50b350de5e99",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "« Oui, oui, Mesdemoiselles, hochez la tête tant qu’il vous p"
+  },
+  "bodyEnd": {
+    "id": "p00113",
+    "textPrefix": "Une demi-heure après, Consuelo, dont le cœur s’était brisé e"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Deux bouts seulement enregistrés (chapitres I et CV). Exclus : intertitres de chapitre, « FIN DE CONSUELO » et la note finale « Nota » annonçant la suite (paratexte de feuilleton). Notice non enregistrée."
+  ],
+  "titleMasks": [
+    "Consuelo"
+  ],
+  "readingOptions": []
+}
