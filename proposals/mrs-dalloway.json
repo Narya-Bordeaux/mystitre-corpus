@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "bookId": "mrs-dalloway",
+  "title": "Mrs Dalloway",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Mrs. Dalloway, 1925 (édition non indiquée en détail)",
+    "pages": [
+      {
+        "title": "Mrs. Dalloway/Section 1",
+        "revisionId": 12169053
+      },
+      {
+        "title": "Mrs. Dalloway/Section 11",
+        "revisionId": 12169063
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "a528124f34aeac9b07a06e75f3ab33dfac3b4736e8590c0d5bde96d28298df81"
+  },
+  "titleMasks": [
+    "Dalloway"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00001.s1",
+      "p00002.s1",
+      "p00002.s2",
+      "p00002.s3"
+    ],
+    "french": "Mrs. [TITRE] dit qu'elle achèterait les fleurs elle-même.\nCar Lucy avait déjà du travail par-dessus la tête. On allait démonter les portes de leurs gonds ; les hommes de Rumpelmayer arrivaient. Et puis, songea Clarissa [TITRE], quelle matinée — fraîche comme si on l'avait distribuée à des enfants sur une plage.",
+    "original": "Mrs. Dalloway said she would buy the flowers herself.\nFor Lucy had her work cut out for her. The doors would be taken off their hinges; Rumpelmayer's men were coming. And then, thought Clarissa Dalloway, what a morning—fresh as if issued to children on a beach.",
+    "length": 314,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00070.s4",
+      "p00071.s1",
+      "p00071.s2",
+      "p00071.s3",
+      "p00072.s1",
+      "p00073.s1"
+    ],
+    "french": "Que compte le cerveau », dit Lady Rosseter en se levant, « comparé au cœur ? »\n« Je viens », dit Peter, mais il resta assis un instant. Qu'est-ce que cette terreur ? qu'est-ce que cette extase ? pensa-t-il. Qu'est-ce qui me remplit d'une exaltation si extraordinaire ?\nC'est Clarissa, dit-il.\nCar elle était là.",
+    "original": "What does the brain matter,\" said Lady Rosseter, getting up, \"compared with the heart?\"\n\"I will come,\" said Peter, but he sat on for a moment. What is this terror? what is this ecstasy? he thought to himself. What is it that fills me with extraordinary excitement?\nIt is Clarissa, he said.\nFor there she was.",
+    "length": 311,
+    "truncated": false
+  }
+}

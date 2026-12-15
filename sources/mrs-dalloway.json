@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "mrs-dalloway",
+  "title": "Mrs Dalloway",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Mrs. Dalloway, 1925 (édition non indiquée en détail)",
+  "pages": [
+    {
+      "title": "Mrs. Dalloway/Section 1",
+      "revisionId": 12169053
+    },
+    {
+      "title": "Mrs. Dalloway/Section 11",
+      "revisionId": 12169063
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "a528124f34aeac9b07a06e75f3ab33dfac3b4736e8590c0d5bde96d28298df81",
+  "bodyStart": {
+    "id": "p00001",
+    "textPrefix": "Mrs. Dalloway said she would buy the flowers herself."
+  },
+  "bodyEnd": {
+    "id": "p00073",
+    "textPrefix": "For there she was."
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Fin : « The End » (p00074) exclu, mention d'édition. Pas de paratexte au début."
+  ],
+  "titleMasks": [
+    "Dalloway"
+  ],
+  "readingOptions": []
+}
