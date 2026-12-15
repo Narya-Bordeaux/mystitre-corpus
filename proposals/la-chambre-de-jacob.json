@@ -40,6 +40,7 @@
   },
   "closing": {
     "sentenceIds": [
+      "p00072.s1",
       "p00072.s2",
       "p00072.s3",
       "p00073.s1",
@@ -47,9 +48,9 @@
       "p00075.s1",
       "p00076.s1"
     ],
-    "french": "[TITRE] ! » cria Bonamy, debout près de la fenêtre. Les feuilles retombèrent.\n« Quel désordre partout ! » s'exclama Betty Flanders en ouvrant brusquement la porte de la chambre.\nBonamy se détourna de la fenêtre.\n« Qu'est-ce que je dois faire de ceci, Mr. Bonamy ? »\nElle tendait une paire de vieux souliers de [TITRE].",
-    "original": "Jacob!\" cried Bonamy, standing by the window. The leaves sank down again.\n\"Such confusion everywhere!\" exclaimed Betty Flanders, bursting open the bedroom door.\nBonamy turned away from the window.\n\"What am I to do with these, Mr. Bonamy?\"\nShe held out a pair of Jacob's old shoes.",
-    "length": 314,
+    "french": "« [TITRE] ! [TITRE] ! » cria Bonamy, debout près de la fenêtre. Les feuilles retombèrent.\n« Quel désordre partout ! » s'exclama Betty Flanders en ouvrant brusquement la porte de la chambre.\nBonamy se détourna de la fenêtre.\n« Qu'est-ce que je dois faire de ceci, Mr. Bonamy ? »\nElle tendait une paire de vieux souliers de [TITRE].",
+    "original": "\"Jacob! Jacob!\" cried Bonamy, standing by the window. The leaves sank down again.\n\"Such confusion everywhere!\" exclaimed Betty Flanders, bursting open the bedroom door.\nBonamy turned away from the window.\n\"What am I to do with these, Mr. Bonamy?\"\nShe held out a pair of Jacob's old shoes.",
+    "length": 324,
     "truncated": false
   }
 }

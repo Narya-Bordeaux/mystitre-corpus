@@ -43,6 +43,9 @@
   },
   "closing": {
     "sentenceIds": [
+      "p00070.s1",
+      "p00070.s2",
+      "p00070.s3",
       "p00070.s4",
       "p00071.s1",
       "p00071.s2",
@@ -50,9 +53,9 @@
       "p00072.s1",
       "p00073.s1"
     ],
-    "french": "Que compte le cerveau », dit Lady Rosseter en se levant, « comparé au cœur ? »\n« Je viens », dit Peter, mais il resta assis un instant. Qu'est-ce que cette terreur ? qu'est-ce que cette extase ? pensa-t-il. Qu'est-ce qui me remplit d'une exaltation si extraordinaire ?\nC'est Clarissa, dit-il.\nCar elle était là.",
-    "original": "What does the brain matter,\" said Lady Rosseter, getting up, \"compared with the heart?\"\n\"I will come,\" said Peter, but he sat on for a moment. What is this terror? what is this ecstasy? he thought to himself. What is it that fills me with extraordinary excitement?\nIt is Clarissa, he said.\nFor there she was.",
-    "length": 311,
+    "french": "« Richard a fait des progrès. Vous avez raison », dit Sally. « Je vais aller lui parler. Je vais lui dire bonsoir. Que compte le cerveau », dit Lady Rosseter en se levant, « comparé au cœur ? »\n« Je viens », dit Peter, mais il resta assis un instant. Qu'est-ce que cette terreur ? qu'est-ce que cette extase ? pensa-t-il. Qu'est-ce qui me remplit d'une exaltation si extraordinaire ?\nC'est Clarissa, dit-il.\nCar elle était là.",
+    "original": "\"Richard has improved. You are right,\" said Sally. \"I shall go and talk to him. I shall say goodnight. What does the brain matter,\" said Lady Rosseter, getting up, \"compared with the heart?\"\n\"I will come,\" said Peter, but he sat on for a moment. What is this terror? what is this ecstasy? he thought to himself. What is it that fills me with extraordinary excitement?\nIt is Clarissa, he said.\nFor there she was.",
+    "length": 426,
     "truncated": false
   }
 }
