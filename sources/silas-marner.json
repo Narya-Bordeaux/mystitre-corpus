@@ -17,14 +17,22 @@
   ],
   "cleanerVersion": 1,
   "cleanTextSha256": "41a86876b64bfec954c2fc76d35e8bd8e2b8378251666c044c96c958d06a1f35",
-  "bodyStart": null,
-  "bodyEnd": null,
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "In the days when the spinning-wheels hummed busily in the fa"
+  },
+  "bodyEnd": {
+    "id": "p00039",
+    "textPrefix": "\"O father,\" said Eppie, \"what a pretty home ours is! I think"
+  },
   "textOrigin": {
     "kind": "foreignOriginal",
     "originalLanguage": "en"
   },
   "registeredOn": "2026-12-15",
-  "notes": [],
+  "notes": [
+    "Exclu : « PART I. », « CHAPTER I. » et la mention « END OF SILAS MARNER. »."
+  ],
   "titleMasks": [],
   "readingOptions": []
 }
