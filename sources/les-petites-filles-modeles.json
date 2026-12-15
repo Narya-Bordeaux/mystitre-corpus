@@ -34,5 +34,7 @@
     "Exclu : intitulés « I / CAMILLE ET MADELEINE » et « XXVIII / LA PARTIE D'ÂNE »."
   ],
   "titleMasks": [],
-  "readingOptions": []
+  "readingOptions": [
+    "ignoreProseSpeakers"
+  ]
 }

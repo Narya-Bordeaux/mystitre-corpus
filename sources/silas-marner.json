@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "bookId": "silas-marner",
+  "title": "Silas Marner",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Silas Marner, édition Blackwood de 1878, d'après Wikisource : chapitre 1 et Conclusion (les deux bouts)",
+  "pages": [
+    {
+      "title": "Silas Marner (1878) Blackwood/Chapter 1",
+      "revisionId": 12235379
+    },
+    {
+      "title": "Silas Marner (1878) Blackwood/Conclusion",
+      "revisionId": 12235424
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "41a86876b64bfec954c2fc76d35e8bd8e2b8378251666c044c96c958d06a1f35",
+  "bodyStart": null,
+  "bodyEnd": null,
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [],
+  "titleMasks": [],
+  "readingOptions": []
+}
