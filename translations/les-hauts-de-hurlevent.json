@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-hauts-de-hurlevent",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "f687bce09db6d806ee006f6775bc9f5e70fa2d6f041f60bb16bfeb092d873401",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00002.s1",
+      "original": "1801——I have just returned from a visit to my landlord—the solitary neighbour that I shall be troubled with.",
+      "translation": "1801. Je reviens à l'instant d'une visite à mon propriétaire, le seul voisin dont j'aurai à subir la compagnie."
+    },
+    {
+      "id": "p00002.s2",
+      "original": "This is certainly, a beautiful country!",
+      "translation": "Voilà vraiment un beau pays !"
+    },
+    {
+      "id": "p00002.s3",
+      "original": "In all England, I do not believe that I could have fixed on a situation so completely removed from the stir of society.",
+      "translation": "Dans toute l'Angleterre, je ne crois pas que j'aurais pu trouver un site aussi complètement à l'écart de l'agitation du monde."
+    },
+    {
+      "id": "p00002.s4",
+      "original": "A perfect misanthropist's Heaven—and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us.",
+      "translation": "Un paradis parfait pour misanthrope, et M. Heathcliff et moi formons un couple si bien assorti pour nous partager cette solitude."
+    },
+    {
+      "id": "p00002.s5",
+      "original": "A capital fellow!",
+      "translation": "Un excellent compagnon !"
+    },
+    {
+      "id": "p00002.s6",
+      "original": "He little imagined how my heart warmed towards him when I beheld his black eyes withdraw so suspiciously under their brows, as I rode up, and when his fingers sheltered themselves, with a jealous resolution, still further in his waistcoat, as I announced my name.",
+      "translation": "Il se doutait bien peu combien mon cœur se réchauffait pour lui quand je vis ses yeux noirs se retirer avec tant de défiance sous ses sourcils tandis que j'approchais à cheval, et quand ses doigts s'abritèrent, avec une résolution jalouse, plus avant encore dans son gilet, au moment où je déclinai mon nom."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00155.s2",
+      "original": "When beneath its walls, I perceived decay had made progress, even in seven months—many a window showed black gaps deprived of glass; and slates jutted off, here and there, beyond the right line of the roof, to be gradually worked off in coming autumn storms.",
+      "translation": "Arrivé au pied de ses murs, je vis que la ruine avait fait des progrès, même en sept mois : bien des fenêtres montraient des trous noirs, privées de leurs vitres ; et çà et là des ardoises débordaient la ligne droite du toit, que les tempêtes de l'automne prochain finiraient par arracher peu à peu."
+    },
+    {
+      "id": "p00156.s1",
+      "original": "I sought, and soon discovered, the three head-stones on the slope next the moor—the middle one, grey, and half buried in heath—Edgar Linton's only harmonized by the turf, and moss creeping up its foot—Heathcliff's still bare.",
+      "translation": "Je cherchai, et découvris bientôt, les trois pierres tombales sur la pente voisine de la lande : celle du milieu, grise et à demi enfouie dans la bruyère ; celle d'Edgar Linton, que seul le gazon harmonisait avec le décor, la mousse montant le long de son pied ; celle de Heathcliff, encore nue."
+    },
+    {
+      "id": "p00157.s1",
+      "original": "I lingered round them, under that benign sky; watched the moths fluttering among the heath, and hare-bells; listened to the soft wind breathing through the grass; and wondered how any one could ever imagine unquiet slumbers, for the sleepers in that quiet earth.",
+      "translation": "Je m'attardai près d'elles, sous ce ciel si doux ; je regardai les phalènes voleter parmi les bruyères et les campanules ; j'écoutai le vent léger respirer dans l'herbe ; et je me demandai comment on pouvait jamais imaginer des sommeils agités pour les dormeurs de cette terre paisible."
+    }
+  ]
+}
