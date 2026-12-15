@@ -1,0 +1,67 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-quatre-filles-du-docteur-march",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "9cc87d336853bf1c8dc4026016711b6806f9b59ba944f595b563b76de1202ca6",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "\"Christmas won't be Christmas without any presents,\" grumbled Jo, lying on the rug.",
+      "translation": "« Noël ne sera pas Noël sans cadeaux », grommela Jo, étendue sur le tapis."
+    },
+    {
+      "id": "p00004.s1",
+      "original": "\"It's so dreadful to be poor!\" sighed Meg, looking down at her old dress.",
+      "translation": "« Quelle horreur d'être pauvre ! » soupira Meg en regardant sa vieille robe."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "\"I don't think it's fair for some girls to have lots of pretty things, and other girls nothing at all,\" added little Amy, with an injured sniff.",
+      "translation": "« Je trouve injuste que certaines filles aient plein de jolies choses et d'autres rien du tout », ajouta la petite Amy en reniflant d'un air offensé."
+    },
+    {
+      "id": "p00006.s1",
+      "original": "\"We've got father and mother, and each other, anyhow,\" said Beth, contentedly, from her corner.",
+      "translation": "« Nous avons papa et maman, et nous avons les unes les autres, en tout cas », dit Beth d'un ton content, depuis son coin."
+    },
+    {
+      "id": "p00007.s1",
+      "original": "The four young faces on which the firelight shone brightened at the cheerful words, but darkened again as Jo said sadly,—\n\"We haven't got father, and shall not have him for a long time.\"",
+      "translation": "Les quatre jeunes visages qu'éclairait le feu s'égayèrent à ces mots joyeux, mais s'assombrirent de nouveau quand Jo dit tristement :\n« Nous n'avons pas papa, et nous ne l'aurons pas avant longtemps. »"
+    },
+    {
+      "id": "p00008.s1",
+      "original": "She didn't say \"perhaps never,\" but each silently added it, thinking of father far away, where the fighting was.",
+      "translation": "Elle ne dit pas « peut-être jamais », mais chacune l'ajouta en silence, en pensant à leur père, si loin, là où l'on se battait."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00202.s2",
+      "original": "Amy was drawing the lovers, who sat apart in a beautiful world of their own, the light of which touched their faces with a grace the little artist could not copy.",
+      "translation": "Amy dessinait les amoureux, assis à l'écart dans un beau monde à eux, dont la lumière touchait leurs visages d'une grâce que la petite artiste ne parvenait pas à copier."
+    },
+    {
+      "id": "p00202.s3",
+      "original": "Beth lay on her sofa talking cheerily with her old friend, who held her little hand as if he felt that it possessed the power to lead him along the peaceful ways she walked.",
+      "translation": "Beth, étendue sur son sofa, causait gaiement avec son vieil ami, qui tenait sa petite main comme s'il sentait qu'elle avait le pouvoir de le guider sur les chemins paisibles où elle marchait."
+    },
+    {
+      "id": "p00202.s4",
+      "original": "Jo lounged in her favorite low seat, with the grave, quiet look which best became her; and Laurie, leaning on the back of her chair, his chin on a level with her curly head, smiled with his friendliest aspect, and nodded at her in the long glass which reflected them both.",
+      "translation": "Jo se prélassait sur son siège bas préféré, avec l'air grave et tranquille qui lui allait le mieux ; et Laurie, penché sur le dossier de sa chaise, le menton à la hauteur de sa tête bouclée, souriait de son air le plus amical et lui adressait un signe de tête dans la grande glace qui les reflétait tous deux."
+    },
+    {
+      "id": "p00203.s1",
+      "original": "So grouped the curtain falls upon Meg, Jo, Beth and Amy.",
+      "translation": "Ainsi groupés, voici que tombe le rideau sur Meg, Jo, Beth et Amy."
+    },
+    {
+      "id": "p00203.s2",
+      "original": "Whether it ever rises again, depends upon the reception given to the first act of the domestic drama, called \"Little Women.\"",
+      "translation": "Qu'il se relève un jour, cela dépend de l'accueil fait au premier acte du drame domestique intitulé « Les Quatre Filles du docteur March »."
+    }
+  ]
+}

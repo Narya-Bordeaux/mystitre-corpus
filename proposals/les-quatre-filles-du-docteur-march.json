@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-quatre-filles-du-docteur-march",
+  "title": "Les Quatre Filles du docteur March",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Little Women, première partie (1868), d'après Wikisource : chapitres 1 et 23 (les deux bouts)",
+    "pages": [
+      {
+        "title": "Little Women/Part 1/Chapter 1",
+        "revisionId": 10741470
+      },
+      {
+        "title": "Little Women/Part 1/Chapter 23",
+        "revisionId": 12363865
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "9cc87d336853bf1c8dc4026016711b6806f9b59ba944f595b563b76de1202ca6"
+  },
+  "titleMasks": [
+    "Quatre Filles du docteur March"
+  ],
+  "textCorrections": [
+    {
+      "kind": "replace",
+      "paragraphId": "p00003",
+      "find": "CHRISTMAS won't be Christmas",
+      "replace": "\"Christmas won't be Christmas",
+      "reason": "Lettrine numérisée en capitales, guillemet ouvrant absent"
+    }
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00004.s1",
+      "p00005.s1"
+    ],
+    "french": "« Noël ne sera pas Noël sans cadeaux », grommela Jo, étendue sur le tapis.\n« Quelle horreur d'être pauvre ! » soupira Meg en regardant sa vieille robe.\n« Je trouve injuste que certaines filles aient plein de jolies choses et d'autres rien du tout », ajouta la petite Amy en reniflant d'un air offensé.",
+    "original": "\"Christmas won't be Christmas without any presents,\" grumbled Jo, lying on the rug.\n\"It's so dreadful to be poor!\" sighed Meg, looking down at her old dress.\n\"I don't think it's fair for some girls to have lots of pretty things, and other girls nothing at all,\" added little Amy, with an injured sniff.",
+    "length": 301,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00202.s4",
+      "p00203.s1",
+      "p00203.s2"
+    ],
+    "french": "Jo se prélassait sur son siège bas préféré, avec l'air grave et tranquille qui lui allait le mieux ; et Laurie, penché sur le dossier de sa chaise, le menton à la hauteur de sa tête bouclée, souriait de son air le plus amical et lui adressait un signe de tête dans la grande glace qui les reflétait tous deux.\nAinsi groupés, voici que tombe le rideau sur Meg, Jo, Beth et Amy. Qu'il se relève un jour, cela dépend de l'accueil fait au premier acte du drame domestique intitulé « Les [TITRE] ».",
+    "original": "Jo lounged in her favorite low seat, with the grave, quiet look which best became her; and Laurie, leaning on the back of her chair, his chin on a level with her curly head, smiled with his friendliest aspect, and nodded at her in the long glass which reflected them both.\nSo grouped the curtain falls upon Meg, Jo, Beth and Amy. Whether it ever rises again, depends upon the reception given to the first act of the domestic drama, called \"Little Women.\"",
+    "length": 516,
+    "truncated": false
+  }
+}
