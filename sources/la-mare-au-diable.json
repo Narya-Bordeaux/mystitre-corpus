@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-mare-au-diable",
+  "title": "La Mare au diable",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "La Mare au diable, George Sand, édition illustrée Calmann Lévy / Quantin, d'après la page Wikisource « La Mare au diable/Texte entier »",
+  "pages": [
+    {
+      "title": "La Mare au diable/Texte entier",
+      "revisionId": 15471771
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "bc43409b73d6e3df15a30e488f489ebf53964da7a7aaa3a80b7eac77cc499bad",
+  "bodyStart": {
+    "id": "p00034",
+    "textPrefix": "Je venais de regarder longtemps et avec une profonde mélanco"
+  },
+  "bodyEnd": {
+    "id": "p00581",
+    "textPrefix": "— Tiens, lui dit-il, tu as fait plus d’un heureux en m’aiman"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclus : page de titre d'édition, Notice (1851), chapitre I « L'auteur au lecteur » (préface de l'auteur, qu'elle annonce elle-même comme telle), Appendice « Les noces de campagne » et tables. Le récit commence au chapitre II (Le labour) et finit au chapitre XVII."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

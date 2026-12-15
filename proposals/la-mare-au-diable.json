@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-mare-au-diable",
+  "title": "La Mare au diable",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "La Mare au diable, George Sand, édition illustrée Calmann Lévy / Quantin, d'après la page Wikisource « La Mare au diable/Texte entier »",
+    "pages": [
+      {
+        "title": "La Mare au diable/Texte entier",
+        "revisionId": 15471771
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "bc43409b73d6e3df15a30e488f489ebf53964da7a7aaa3a80b7eac77cc499bad"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00034.s1",
+      "p00034.s2"
+    ],
+    "french": "Je venais de regarder longtemps et avec une profonde mélancolie le laboureur d’Holbein, et je me promenais dans la campagne, rêvant à la vie des champs et à la destinée du cultivateur. Sans doute il est lugubre de consumer ses forces et ses jours à fendre le sein de cette terre jalouse, qui se fait arracher les trésors de sa fécondité, lorsqu’un morceau de pain le plus noir et le plus grossier est, à la fin de la journée, l’unique récompense et l’unique profit attachés à un si dur labeur.",
+    "original": "Je venais de regarder longtemps et avec une profonde mélancolie le laboureur d’Holbein, et je me promenais dans la campagne, rêvant à la vie des champs et à la destinée du cultivateur. Sans doute il est lugubre de consumer ses forces et ses jours à fendre le sein de cette terre jalouse, qui se fait arracher les trésors de sa fécondité, lorsqu’un morceau de pain le plus noir et le plus grossier est, à la fin de la journée, l’unique récompense et l’unique profit attachés à un si dur labeur.",
+    "length": 493,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00580.s1",
+      "p00580.s2"
+    ],
+    "french": "Germain serait devenu fou si son fils, qui le cherchait et qui entra dans la chaumière au grand galop sur un bâton, avec sa petite sœur en croupe qui fouettait avec une branche d’osier ce coursier imaginaire, ne l’eût rappelé à lui-même. Il le souleva dans ses bras et, le mettant dans ceux de sa fiancée :\n— Tiens, lui dit-il, tu as fait plus d’un heureux en m’aimant !",
+    "original": "Germain serait devenu fou si son fils, qui le cherchait et qui entra dans la chaumière au grand galop sur un bâton, avec sa petite sœur en croupe qui fouettait avec une branche d’osier ce coursier imaginaire, ne l’eût rappelé à lui-même. Il le souleva dans ses bras et, le mettant dans ceux de sa fiancée :\n— Tiens, lui dit-il, tu as fait plus d’un heureux en m’aimant !",
+    "length": 370,
+    "truncated": false
+  }
+}

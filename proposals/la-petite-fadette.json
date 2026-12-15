@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-petite-fadette",
+  "title": "La Petite Fadette",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "La Petite Fadette, George Sand, page Wikisource « La Petite Fadette/Texte entier » (édition non précisée dans la page)",
+    "pages": [
+      {
+        "title": "La Petite Fadette/Texte entier",
+        "revisionId": 14176374
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "5c6050640ff75f192ba19ecd4e526363f606420cb6df90ab9ea65fcb36beab10"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00056.s1",
+      "p00056.s2",
+      "p00056.s3"
+    ],
+    "french": "Le père Barbeau de la Cosse n’était pas mal dans ses affaires, à preuve qu’il était du conseil municipal de sa commune. Il avait deux champs qui lui donnaient la nourriture de sa famille, et du profit par-dessus le marché. Il cueillait dans ses prés du foin à pleins charrois, et, sauf celui qui était au bord du ruisseau, et qui était un peu ennuyé par le jonc, c’était du fourrage connu dans l’endroit pour être de première qualité.",
+    "original": "Le père Barbeau de la Cosse n’était pas mal dans ses affaires, à preuve qu’il était du conseil municipal de sa commune. Il avait deux champs qui lui donnaient la nourriture de sa famille, et du profit par-dessus le marché. Il cueillait dans ses prés du foin à pleins charrois, et, sauf celui qui était au bord du ruisseau, et qui était un peu ennuyé par le jonc, c’était du fourrage connu dans l’endroit pour être de première qualité.",
+    "length": 434,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00809.s1"
+    ],
+    "french": "— Si c’est ainsi, dit le père Barbeau en se grattant l’oreille, j’ai bien peur qu’il ne se marie jamais, car la Baigneuse de Clavières a dit, dans les temps, que lorsqu’il serait épris d’une femme, il ne serait plus si affolé de son frère ; mais qu’il n’en aimerait jamais qu’une en sa vie, parce qu’il avait le cœur trop sensible et trop passionné.",
+    "original": "— Si c’est ainsi, dit le père Barbeau en se grattant l’oreille, j’ai bien peur qu’il ne se marie jamais, car la Baigneuse de Clavières a dit, dans les temps, que lorsqu’il serait épris d’une femme, il ne serait plus si affolé de son frère ; mais qu’il n’en aimerait jamais qu’une en sa vie, parce qu’il avait le cœur trop sensible et trop passionné.",
+    "length": 349,
+    "truncated": false
+  }
+}

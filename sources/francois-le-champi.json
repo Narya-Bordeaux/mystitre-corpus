@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "bookId": "francois-le-champi",
+  "title": "François le Champi",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "François le Champi, George Sand, pages Wikisource « François le Champi/Chapitre 1 » et « …/Chapitre 25 » (sommaire des Œuvres illustrées ; seuls les deux bouts sont enregistrés)",
+  "pages": [
+    {
+      "title": "François le Champi/Chapitre 1",
+      "revisionId": 10214059
+    },
+    {
+      "title": "François le Champi/Chapitre 25",
+      "revisionId": 10214163
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "06b7e67b0ab02568d2f9cf4e081d4205cb008272958464403fe7c75770115375",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Un matin que Madeleine Blanchet, la jeune meunière du Cormou"
+  },
+  "bodyEnd": {
+    "id": "p00102",
+    "textPrefix": "— Si elle ne l’est pas, elle le pourrait être, répondit le c"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Deux bouts seulement enregistrés (chapitres 1 et 25). Exclus : intertitres de chapitre ; Notice et Avant-propos non enregistrés. La clôture garde la phrase finale du chanvreur, narrateur fictif du récit."
+  ],
+  "titleMasks": [
+    "François",
+    "champi"
+  ],
+  "readingOptions": []
+}

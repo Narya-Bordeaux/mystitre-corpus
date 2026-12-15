@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "bookId": "francois-le-champi",
+  "title": "François le Champi",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "François le Champi, George Sand, pages Wikisource « François le Champi/Chapitre 1 » et « …/Chapitre 25 » (sommaire des Œuvres illustrées ; seuls les deux bouts sont enregistrés)",
+    "pages": [
+      {
+        "title": "François le Champi/Chapitre 1",
+        "revisionId": 10214059
+      },
+      {
+        "title": "François le Champi/Chapitre 25",
+        "revisionId": 10214163
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "06b7e67b0ab02568d2f9cf4e081d4205cb008272958464403fe7c75770115375"
+  },
+  "titleMasks": [
+    "François",
+    "champi"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "Un matin que Madeleine Blanchet, la jeune meunière du Cormouer, s’en allait au bout de son pré pour laver à la fontaine, elle trouva un petit enfant assis devant sa planchette, et jouant avec la paille qui sert de coussinet aux genoux des lavandières. Madeleine Blanchet, ayant avisé cet enfant, fut étonnée de ne pas le connaître, car il n’y a pas de route bien achalandée de passants de ce côté-là, et on n’y rencontre que des gens de l’endroit.",
+    "original": "Un matin que Madeleine Blanchet, la jeune meunière du Cormouer, s’en allait au bout de son pré pour laver à la fontaine, elle trouva un petit enfant assis devant sa planchette, et jouant avec la paille qui sert de coussinet aux genoux des lavandières. Madeleine Blanchet, ayant avisé cet enfant, fut étonnée de ne pas le connaître, car il n’y a pas de route bien achalandée de passants de ce côté-là, et on n’y rencontre que des gens de l’endroit.",
+    "length": 447,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00100.s2",
+      "p00101.s1",
+      "p00102.s1"
+    ],
+    "french": "Et Jean Vertaud voulut que [TITRE] et sa femme, et Jeannie, qui était bien content de tout cela, avec tous leurs amis, parents et connaissances, vinssent faire chez lui comme un retour de noces, qui fut des plus beaux, honnête et divertissant comme jamais je n’en vis depuis.\n— L’histoire est donc vraie de tous points ? demanda Sylvine Courtioux.\n— Si elle ne l’est pas, elle le pourrait être, répondit le chanvreur, et si vous ne me croyez, allez-y voir.",
+    "original": "Et Jean Vertaud voulut que François et sa femme, et Jeannie, qui était bien content de tout cela, avec tous leurs amis, parents et connaissances, vinssent faire chez lui comme un retour de noces, qui fut des plus beaux, honnête et divertissant comme jamais je n’en vis depuis.\n— L’histoire est donc vraie de tous points ? demanda Sylvine Courtioux.\n— Si elle ne l’est pas, elle le pourrait être, répondit le chanvreur, et si vous ne me croyez, allez-y voir.",
+    "length": 457,
+    "truncated": false
+  }
+}

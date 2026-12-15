@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "consuelo",
+  "title": "Consuelo",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Consuelo, George Sand, pages Wikisource « Consuelo/Chapitre I » et « Consuelo/Chapitre CV » (édition non précisée ; seuls les deux bouts sont enregistrés)",
+    "pages": [
+      {
+        "title": "Consuelo/Chapitre I",
+        "revisionId": 2970832
+      },
+      {
+        "title": "Consuelo/Chapitre CV",
+        "revisionId": 3065489
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "3a7138b31835be89ae6feeefc4c31b7df3e0bbeeecd00d9ec9bc50b350de5e99"
+  },
+  "titleMasks": [
+    "Consuelo"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "« Oui, oui, Mesdemoiselles, hochez la tête tant qu’il vous plaira ; la plus sage et la meilleure d’entre vous, c’est… Mais je ne veux pas le dire ; car c’est la seule de ma classe qui ait de la modestie, et je craindrais, en la nommant, de lui faire perdre à l’instant même cette rare vertu que je vous souhaite…",
+    "original": "« Oui, oui, Mesdemoiselles, hochez la tête tant qu’il vous plaira ; la plus sage et la meilleure d’entre vous, c’est… Mais je ne veux pas le dire ; car c’est la seule de ma classe qui ait de la modestie, et je craindrais, en la nommant, de lui faire perdre à l’instant même cette rare vertu que je vous souhaite…",
+    "length": 312,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00113.s1"
+    ],
+    "french": "Une demi-heure après, [TITRE], dont le cœur s’était brisé en quittant ces nobles vieillards, franchit avec le Porpora la herse du château des Géants, sans se rappeler que ce manoir formidable, où tant de fossés et de grilles enfermaient tant de richesses et de souffrances, était devenu la propriété de la comtesse de Rudolstadt.",
+    "original": "Une demi-heure après, Consuelo, dont le cœur s’était brisé en quittant ces nobles vieillards, franchit avec le Porpora la herse du château des Géants, sans se rappeler que ce manoir formidable, où tant de fossés et de grilles enfermaient tant de richesses et de souffrances, était devenu la propriété de la comtesse de Rudolstadt.",
+    "length": 330,
+    "truncated": false
+  }
+}
