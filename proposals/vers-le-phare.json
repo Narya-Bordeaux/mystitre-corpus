@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "bookId": "vers-le-phare",
+  "title": "Vers le phare",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "To the Lighthouse, 1927 (édition non indiquée en détail) ; sections « The Window » et « The Lighthouse » enregistrées",
+    "pages": [
+      {
+        "title": "To the Lighthouse/The Window",
+        "revisionId": 14049960
+      },
+      {
+        "title": "To the Lighthouse/The Lighthouse",
+        "revisionId": 14049959
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "23b443715944799744fc288f7fe9fb7ef39e327cfa5090b0df4298760430ab42"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00004.s1"
+    ],
+    "french": "« Oui, bien sûr, s'il fait beau demain », dit Mrs. Ramsay. « Mais il faudra vous lever avec l'alouette », ajouta-t-elle.\nPour son fils, ces paroles portaient une joie extraordinaire, comme s'il était décidé que l'expédition aurait lieu, et que la merveille qu'il attendait depuis des années et des années, lui semblait-il, fût, après une nuit d'obscurité et une journée de navigation, à portée de main.",
+    "original": "\"Yes, of course, if it's fine tomorrow,\" said Mrs. Ramsay. \"But you'll have to be up with the lark,\" she added.\nTo her son these words conveyed an extraordinary joy, as if it were settled, the expedition were bound to take place, and the wonder to which he had looked forward, for years and years it seemed, was, after a night's darkness and a day's sail, within touch.",
+    "length": 402,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00477.s6",
+      "p00477.s7",
+      "p00477.s8",
+      "p00477.s9"
+    ],
+    "french": "Elle regarda les marches ; elles étaient vides ; elle regarda sa toile ; elle était floue. Avec une soudaine intensité, comme si elle voyait clair pendant une seconde, elle y traça une ligne, au centre. C'était fait ; c'était fini. Oui, pensa-t-elle en posant son pinceau, extrêmement fatiguée, j'ai eu ma vision.",
+    "original": "She looked at the steps; they were empty; she looked at her canvas; it was blurred. With a sudden intensity, as if she saw it clear for a second, she drew a line there, in the centre. It was done; it was finished. Yes, she thought, laying down her brush in extreme fatigue, I have had my vision.",
+    "length": 313,
+    "truncated": false
+  }
+}

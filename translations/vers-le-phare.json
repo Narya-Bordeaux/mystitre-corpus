@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "bookId": "vers-le-phare",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "23b443715944799744fc288f7fe9fb7ef39e327cfa5090b0df4298760430ab42",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "\"Yes, of course, if it's fine tomorrow,\" said Mrs. Ramsay. \"But you'll have to be up with the lark,\" she added.",
+      "translation": "« Oui, bien sûr, s'il fait beau demain », dit Mrs. Ramsay. « Mais il faudra vous lever avec l'alouette », ajouta-t-elle."
+    },
+    {
+      "id": "p00004.s1",
+      "original": "To her son these words conveyed an extraordinary joy, as if it were settled, the expedition were bound to take place, and the wonder to which he had looked forward, for years and years it seemed, was, after a night's darkness and a day's sail, within touch.",
+      "translation": "Pour son fils, ces paroles portaient une joie extraordinaire, comme s'il était décidé que l'expédition aurait lieu, et que la merveille qu'il attendait depuis des années et des années, lui semblait-il, fût, après une nuit d'obscurité et une journée de navigation, à portée de main."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Since he belonged, even at the age of six, to that great clan which cannot keep this feeling separate from that, but must let future prospects, with their joys and sorrows, cloud what is actually at hand, since to such people even in earliest childhood any turn in the wheel of sensation has the power to crystallise and transfix the moment upon which its gloom or radiance rests, James Ramsay, sitting on the floor cutting out pictures from the illustrated catalogue of the Army and Navy Stores, endowed the picture of a refrigerator, as his mother spoke, with heavenly bliss.",
+      "translation": "Parce qu'il appartenait, dès l'âge de six ans, à cette grande tribu qui ne sait pas tenir ce sentiment-ci séparé de celui-là, mais laisse les perspectives d'avenir, avec leurs joies et leurs peines, assombrir ce qui est là, tout proche, parce que pour de telles gens, dès la plus tendre enfance, le moindre tour de la roue des sensations a le pouvoir de cristalliser et de figer l'instant sur lequel reposent sa noirceur ou son éclat, James Ramsay, assis par terre à découper des images dans le catalogue illustré de l'Army and Navy Stores, parait l'image d'un réfrigérateur, tandis que sa mère parlait, d'une félicité céleste."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00476.s7",
+      "original": "Now he has crowned the occasion, she thought, when his hand slowly fell, as if she had seen him let fall from his great height a wreath of violets and asphodels which, fluttering slowly, lay at length upon the earth.",
+      "translation": "Maintenant il a couronné l'occasion, pensa-t-elle, quand sa main retomba lentement, comme si elle l'avait vu laisser tomber, de toute sa hauteur, une couronne de violettes et d'asphodèles qui, voletant doucement, vint enfin reposer sur la terre."
+    },
+    {
+      "id": "p00477.s1",
+      "original": "Quickly, as if she were recalled by something over there, she turned to her canvas.",
+      "translation": "Vite, comme si quelque chose là-bas la rappelait, elle se tourna vers sa toile."
+    },
+    {
+      "id": "p00477.s2",
+      "original": "There it was—her picture.",
+      "translation": "La voilà — sa peinture."
+    },
+    {
+      "id": "p00477.s3",
+      "original": "Yes, with all its greens and blues, its lines running up and across, its attempt at something.",
+      "translation": "Oui, avec tous ses verts et ses bleus, ses lignes qui montaient et traversaient, sa tentative de quelque chose."
+    },
+    {
+      "id": "p00477.s4",
+      "original": "It would be hung in the attics, she thought; it would be destroyed.",
+      "translation": "Elle serait accrochée dans les greniers, pensa-t-elle ; elle serait détruite."
+    },
+    {
+      "id": "p00477.s5",
+      "original": "But what did that matter? she asked herself, taking up her brush again.",
+      "translation": "Mais qu'est-ce que cela faisait ? se demanda-t-elle en reprenant son pinceau."
+    },
+    {
+      "id": "p00477.s6",
+      "original": "She looked at the steps; they were empty; she looked at her canvas; it was blurred.",
+      "translation": "Elle regarda les marches ; elles étaient vides ; elle regarda sa toile ; elle était floue."
+    },
+    {
+      "id": "p00477.s7",
+      "original": "With a sudden intensity, as if she saw it clear for a second, she drew a line there, in the centre.",
+      "translation": "Avec une soudaine intensité, comme si elle voyait clair pendant une seconde, elle y traça une ligne, au centre."
+    },
+    {
+      "id": "p00477.s8",
+      "original": "It was done; it was finished.",
+      "translation": "C'était fait ; c'était fini."
+    },
+    {
+      "id": "p00477.s9",
+      "original": "Yes, she thought, laying down her brush in extreme fatigue, I have had my vision.",
+      "translation": "Oui, pensa-t-elle en posant son pinceau, extrêmement fatiguée, j'ai eu ma vision."
+    }
+  ]
+}
