@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "bookId": "agnes-grey",
+  "title": "Agnes Grey",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Agnes Grey, 1ʳᵉ édition (1847), d'après Wikisource : chapitres 1 et 25 (les deux bouts)",
+    "pages": [
+      {
+        "title": "Agnes Grey (1st edition)/Chapter 1",
+        "revisionId": 7697278
+      },
+      {
+        "title": "Agnes Grey (1st edition)/Chapter 25",
+        "revisionId": 7697240
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "bf881d1ff034d00d0c27c048b07a0ba7b7fa1242e403eef7372af7511b88d792"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00004.s1",
+      "p00004.s2"
+    ],
+    "french": "Toutes les histoires vraies contiennent un enseignement ; dans certaines, le trésor peut être difficile à trouver et, une fois trouvé, si menu que le noyau sec et ratatiné paie à peine la peine de casser la noix. Qu'il en soit ainsi de mon histoire, je suis mal placée pour en juger ; je pense parfois qu'elle pourrait être utile à certains et divertissante pour d'autres, mais que le monde en juge lui-même : à l'abri de mon obscurité, du temps écoulé et de quelques noms fictifs, je ne crains pas de m'aventurer et je vais exposer franchement au public ce que je ne dévoilerais pas à l'ami le plus…",
+    "original": "All true histories contain instruction; though, in some, the treasure may be hard to find, and when found, so trivial in quantity that the dry, shrivelled kernel scarcely compensates for the trouble of cracking the nut. Whether this be the case with my history or not, I am hardly competent to judge; I sometimes think it might prove useful to some, and entertaining to others, but the world may judge for itself: shielded by my own obscurity, and by the lapse of years, and a few fictitious names, I do not fear to venture, and will candidly lay before the public what I would not disclose to the most intimate friend.",
+    "length": 599,
+    "truncated": true
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00111.s1",
+      "p00112.s1"
+    ],
+    "french": "Notre modeste revenu suffit amplement à nos besoins ; en pratiquant l'économie apprise aux temps plus durs et sans jamais chercher à imiter nos voisins plus riches, nous parvenons non seulement à jouir du confort et du contentement, mais à mettre chaque année quelque chose de côté pour nos enfants et à donner quelque chose à ceux qui en ont besoin.\nEt maintenant je crois en avoir dit assez.",
+    "original": "Our modest income is amply sufficient for our requirements; and by practising the economy we learnt in harder times, and never attempting to imitate our richer neighbours, we manage not only to enjoy comfort and contentment ourselves, but to have every year something to lay by for our children, and something to give to those who need it.\nAnd now I think I have said sufficient.",
+    "length": 393,
+    "truncated": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "agnes-grey",
+  "title": "Agnes Grey",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Agnes Grey, 1ʳᵉ édition (1847), d'après Wikisource : chapitres 1 et 25 (les deux bouts)",
+  "pages": [
+    {
+      "title": "Agnes Grey (1st edition)/Chapter 1",
+      "revisionId": 7697278
+    },
+    {
+      "title": "Agnes Grey (1st edition)/Chapter 25",
+      "revisionId": 7697240
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "bf881d1ff034d00d0c27c048b07a0ba7b7fa1242e403eef7372af7511b88d792",
+  "bodyStart": {
+    "id": "p00004",
+    "textPrefix": "All true histories contain instruction; though, in some, the"
+  },
+  "bodyEnd": {
+    "id": "p00112",
+    "textPrefix": "And now I think I have said sufficient."
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : titre « AGNES GREY. » et intitulés « CHAPTER I. / THE PARSONAGE. »."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}
