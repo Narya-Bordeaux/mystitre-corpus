@@ -1,0 +1,122 @@
+{
+  "formatVersion": 1,
+  "bookId": "mrs-dalloway",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "a528124f34aeac9b07a06e75f3ab33dfac3b4736e8590c0d5bde96d28298df81",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00001.s1",
+      "original": "Mrs. Dalloway said she would buy the flowers herself.",
+      "translation": "Mrs. Dalloway dit qu'elle achèterait les fleurs elle-même."
+    },
+    {
+      "id": "p00002.s1",
+      "original": "For Lucy had her work cut out for her.",
+      "translation": "Car Lucy avait déjà du travail par-dessus la tête."
+    },
+    {
+      "id": "p00002.s2",
+      "original": "The doors would be taken off their hinges; Rumpelmayer's men were coming.",
+      "translation": "On allait démonter les portes de leurs gonds ; les hommes de Rumpelmayer arrivaient."
+    },
+    {
+      "id": "p00002.s3",
+      "original": "And then, thought Clarissa Dalloway, what a morning—fresh as if issued to children on a beach.",
+      "translation": "Et puis, songea Clarissa Dalloway, quelle matinée — fraîche comme si on l'avait distribuée à des enfants sur une plage."
+    },
+    {
+      "id": "p00003.s1",
+      "original": "What a lark!",
+      "translation": "Quelle fête !"
+    },
+    {
+      "id": "p00003.s2",
+      "original": "What a plunge!",
+      "translation": "Quel plongeon !"
+    },
+    {
+      "id": "p00003.s3",
+      "original": "For so it had always seemed to her, when, with a little squeak of the hinges, which she could hear now, she had burst open the French windows and plunged at Bourton into the open air.",
+      "translation": "Car il lui en avait toujours semblé ainsi, lorsque, dans un petit grincement de gonds qu'elle entendait encore, elle avait ouvert à la volée les portes-fenêtres et plongé dans l'air libre, à Bourton."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "How fresh, how calm, stiller than this of course, the air was in the early morning; like the flap of a wave; the kiss of a wave; chill and sharp and yet (for a girl of eighteen as she then was) solemn, feeling as she did, standing there at the open window, that something awful was about to happen; looking at the flowers, at the trees with the smoke winding off them and the rooks rising, falling; standing and looking until Peter Walsh said, \"Musing among the vegetables?\"—was that it?—\"I prefer men to cauliflowers\"—was that it?",
+      "translation": "Comme l'air était frais, comme il était calme, plus immobile qu'ici bien sûr, dans la première heure du matin ; pareil au battement d'une vague ; au baiser d'une vague ; froid et vif et pourtant (pour une jeune fille de dix-huit ans, comme elle l'était alors) solennel, tandis qu'elle sentait, debout devant la fenêtre ouverte, que quelque chose de terrible allait arriver ; regardant les fleurs, les arbres d'où montait une fumée de brume et les corbeaux freux qui s'élevaient, retombaient ; restant là à regarder jusqu'à ce que Peter Walsh dise : « Vous rêvez parmi les légumes ? » — était-ce bien cela ? — « Je préfère les hommes aux choux-fleurs » — était-ce bien cela ?"
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00069.s6",
+      "original": "And Richard and Elizabeth were rather glad it was over, but Richard was proud of his daughter.",
+      "translation": "Et Richard et Elizabeth étaient plutôt contents que ce soit fini, mais Richard était fier de sa fille."
+    },
+    {
+      "id": "p00069.s7",
+      "original": "And he had not meant to tell her, but he could not help telling her.",
+      "translation": "Et il n'avait pas eu l'intention de le lui dire, mais il n'avait pas pu s'empêcher de le lui dire."
+    },
+    {
+      "id": "p00069.s8",
+      "original": "He had looked at her, he said, and he had wondered, Who is that lovely girl? and it was his daughter!",
+      "translation": "Il l'avait regardée, disait-il, et il s'était demandé : Qui est cette ravissante jeune fille ? et c'était sa fille !"
+    },
+    {
+      "id": "p00069.s9",
+      "original": "That did make her happy.",
+      "translation": "Cela, oui, la rendait heureuse."
+    },
+    {
+      "id": "p00069.s10",
+      "original": "But her poor dog was howling.",
+      "translation": "Mais son pauvre chien hurlait."
+    },
+    {
+      "id": "p00070.s1",
+      "original": "\"Richard has improved.",
+      "translation": "« Richard a fait des progrès."
+    },
+    {
+      "id": "p00070.s2",
+      "original": "You are right,\" said Sally. \"I shall go and talk to him.",
+      "translation": "Vous avez raison », dit Sally. « Je vais aller lui parler."
+    },
+    {
+      "id": "p00070.s3",
+      "original": "I shall say goodnight.",
+      "translation": "Je vais lui dire bonsoir."
+    },
+    {
+      "id": "p00070.s4",
+      "original": "What does the brain matter,\" said Lady Rosseter, getting up, \"compared with the heart?\"",
+      "translation": "Que compte le cerveau », dit Lady Rosseter en se levant, « comparé au cœur ? »"
+    },
+    {
+      "id": "p00071.s1",
+      "original": "\"I will come,\" said Peter, but he sat on for a moment.",
+      "translation": "« Je viens », dit Peter, mais il resta assis un instant."
+    },
+    {
+      "id": "p00071.s2",
+      "original": "What is this terror? what is this ecstasy? he thought to himself.",
+      "translation": "Qu'est-ce que cette terreur ? qu'est-ce que cette extase ? pensa-t-il."
+    },
+    {
+      "id": "p00071.s3",
+      "original": "What is it that fills me with extraordinary excitement?",
+      "translation": "Qu'est-ce qui me remplit d'une exaltation si extraordinaire ?"
+    },
+    {
+      "id": "p00072.s1",
+      "original": "It is Clarissa, he said.",
+      "translation": "C'est Clarissa, dit-il."
+    },
+    {
+      "id": "p00073.s1",
+      "original": "For there she was.",
+      "translation": "Car elle était là."
+    }
+  ]
+}

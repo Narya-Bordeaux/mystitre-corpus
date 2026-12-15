@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "vers-le-phare",
+  "title": "Vers le phare",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "To the Lighthouse, 1927 (édition non indiquée en détail) ; sections « The Window » et « The Lighthouse » enregistrées",
+  "pages": [
+    {
+      "title": "To the Lighthouse/The Window",
+      "revisionId": 14049960
+    },
+    {
+      "title": "To the Lighthouse/The Lighthouse",
+      "revisionId": 14049959
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "23b443715944799744fc288f7fe9fb7ef39e327cfa5090b0df4298760430ab42",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "\"Yes, of course, if it's fine tomorrow,\" said Mrs. Ramsay. \""
+  },
+  "bodyEnd": {
+    "id": "p00477",
+    "textPrefix": "Quickly, as if she were recalled by something over there, sh"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclus : titres de partie (The Window), numéros de chapitre en chiffres romains, « THE END » (mention d'édition)."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

@@ -1,0 +1,59 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-traversee-des-apparences",
+  "title": "La Traversée des apparences",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "The Voyage Out, 1915 (édition non indiquée en détail) ; chapitres 1 et 27 enregistrés",
+    "pages": [
+      {
+        "title": "The Voyage Out/Chapter 1",
+        "revisionId": 4763257
+      },
+      {
+        "title": "The Voyage Out/Chapter 27",
+        "revisionId": 4763285
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "017e726a6dac6cd0fd0d5212aeaa1e8c4be00ef39f16f2e67543580cf4a20041"
+  },
+  "titleMasks": [],
+  "textCorrections": [
+    {
+      "kind": "replace",
+      "paragraphId": "p00003",
+      "find": "AS the streets",
+      "replace": "As the streets",
+      "reason": "Lettrine en petites capitales de l'édition (AS) ramenée à la casse normale"
+    }
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2",
+      "p00003.s3"
+    ],
+    "french": "Comme les rues qui mènent du Strand au quai de la Tamise sont très étroites, mieux vaut ne pas s'y engager bras dessus bras dessous. Si vous vous obstinez, les clercs d'avoué devront faire des bonds dans la boue ; les jeunes dactylos devront se trémousser derrière vous. Dans les rues de Londres, où la beauté passe inaperçue, l'excentricité doit payer son tribut, et il vaut mieux ne pas être très grand, ne pas porter une longue cape bleue, ni brasser l'air de la main gauche.",
+    "original": "As the streets that lead from the Strand to the Embankment are very narrow, it is better not to walk down them arm-in-arm. If you persist, lawyers' clerks will have to make flying leaps into the mud; young lady typists will have to fidget behind you. In the streets of London where beauty goes unregarded, eccentricity must pay the penalty, and it is better not to be very tall, to wear a long blue cloak, or to beat the air with your left hand.",
+    "length": 478,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00187.s1",
+      "p00187.s2"
+    ],
+    "french": "Toutes ces voix résonnaient agréablement aux oreilles de St. John, tandis qu'il restait à demi endormi, et pourtant vivement conscient de tout ce qui l'entourait. Devant ses yeux passait une procession d'objets, noirs et indistincts, les silhouettes de gens ramassant leurs livres, leurs cartes, leurs pelotes de laine, leurs corbeilles à ouvrage, et passant devant lui l'un après l'autre en allant se coucher.",
+    "original": "All these voices sounded gratefully in St. John's ears as he lay half-asleep, and yet vividly conscious of everything around him. Across his eyes passed a procession of objects, black and indistinct, the figures of people picking up their books, their cards, their balls of wool, their work-baskets, and passing him one after another on their way to bed.",
+    "length": 410,
+    "truncated": false
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-chambre-de-jacob",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "4966df7b255a38b8301e4ffb16b1835603e57e1fd5ce18b0bf6712dc4d4352ce",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "\"So of course,\" wrote Betty Flanders, pressing her heels rather deeper in the sand, \"there was nothing for it but to leave.\"",
+      "translation": "« Alors, bien sûr, écrivait Betty Flanders en enfonçant un peu plus les talons dans le sable, il n'y avait pas d'autre solution que de partir. »"
+    },
+    {
+      "id": "p00004.s1",
+      "original": "Slowly welling from the point of her gold nib, pale blue ink dissolved the full stop; for there her pen stuck; her eyes fixed, and tears slowly filled them.",
+      "translation": "Lentement jaillie de la pointe de sa plume d'or, l'encre bleu pâle dissolvait le point final ; car sa plume s'y était arrêtée ; ses yeux se fixèrent, et les larmes les emplirent peu à peu."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "The entire bay quivered; the lighthouse wobbled; and she had the illusion that the mast of Mr. Connor's little yacht was bending like a wax candle in the sun.",
+      "translation": "La baie tout entière frémissait ; le phare vacillait ; et elle eut l'illusion que le mât du petit yacht de Mr. Connor se courbait comme une bougie de cire au soleil."
+    },
+    {
+      "id": "p00004.s3",
+      "original": "She winked quickly.",
+      "translation": "Elle cligna vivement des yeux."
+    },
+    {
+      "id": "p00004.s4",
+      "original": "Accidents were awful things.",
+      "translation": "Les accidents étaient des choses affreuses."
+    },
+    {
+      "id": "p00004.s5",
+      "original": "She winked again.",
+      "translation": "Elle cligna de nouveau des yeux."
+    },
+    {
+      "id": "p00004.s6",
+      "original": "The mast was straight; the waves were regular; the lighthouse was upright; but the blot had spread.",
+      "translation": "Le mât était droit ; les vagues étaient régulières ; le phare était d'aplomb ; mais la tache s'était étendue."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "\". . . nothing for it but to leave,\" she read.",
+      "translation": "« … pas d'autre solution que de partir », lut-elle."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00070.s2",
+      "original": "One fibre in the wicker arm-chair creaks, though no one sits there.",
+      "translation": "Une fibre du fauteuil d'osier craque, bien que personne n'y soit assis."
+    },
+    {
+      "id": "p00071.s1",
+      "original": "Bonamy crossed to the window.",
+      "translation": "Bonamy traversa jusqu'à la fenêtre."
+    },
+    {
+      "id": "p00071.s2",
+      "original": "Pickford's van swung down the street.",
+      "translation": "La camionnette de Pickford descendait la rue en balançant."
+    },
+    {
+      "id": "p00071.s3",
+      "original": "The omnibuses were locked together at Mudie's corner.",
+      "translation": "Les omnibus étaient emboutis les uns aux autres au coin de Mudie's."
+    },
+    {
+      "id": "p00071.s4",
+      "original": "Engines throbbed, and carters, jamming the brakes down, pulled their horses sharp up.",
+      "translation": "Les moteurs vrombissaient, et les charretiers, serrant les freins, arrêtaient net leurs chevaux."
+    },
+    {
+      "id": "p00071.s5",
+      "original": "A harsh and unhappy voice cried something unintelligible.",
+      "translation": "Une voix rauque et malheureuse cria quelque chose d'inintelligible."
+    },
+    {
+      "id": "p00071.s6",
+      "original": "And then suddenly all the leaves seemed to raise themselves.",
+      "translation": "Et puis soudain toutes les feuilles semblèrent se dresser."
+    },
+    {
+      "id": "p00072.s1",
+      "original": "\"Jacob!",
+      "translation": "« Jacob !"
+    },
+    {
+      "id": "p00072.s2",
+      "original": "Jacob!\" cried Bonamy, standing by the window.",
+      "translation": "Jacob ! » cria Bonamy, debout près de la fenêtre."
+    },
+    {
+      "id": "p00072.s3",
+      "original": "The leaves sank down again.",
+      "translation": "Les feuilles retombèrent."
+    },
+    {
+      "id": "p00073.s1",
+      "original": "\"Such confusion everywhere!\" exclaimed Betty Flanders, bursting open the bedroom door.",
+      "translation": "« Quel désordre partout ! » s'exclama Betty Flanders en ouvrant brusquement la porte de la chambre."
+    },
+    {
+      "id": "p00074.s1",
+      "original": "Bonamy turned away from the window.",
+      "translation": "Bonamy se détourna de la fenêtre."
+    },
+    {
+      "id": "p00075.s1",
+      "original": "\"What am I to do with these, Mr. Bonamy?\"",
+      "translation": "« Qu'est-ce que je dois faire de ceci, Mr. Bonamy ? »"
+    },
+    {
+      "id": "p00076.s1",
+      "original": "She held out a pair of Jacob's old shoes.",
+      "translation": "Elle tendait une paire de vieux souliers de Jacob."
+    }
+  ]
+}
