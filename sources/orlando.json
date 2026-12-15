@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "orlando",
+  "title": "Orlando",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Orlando: A Biography, 1928 (édition non indiquée en détail) ; chapitres 1 et 6 enregistrés",
+  "pages": [
+    {
+      "title": "Orlando: A Biography/Chapter 1",
+      "revisionId": 14503535
+    },
+    {
+      "title": "Orlando: A Biography/Chapter 6",
+      "revisionId": 14633859
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "595933f7af33f501c0ceef332a1baa440e24392c2d1bffec7f0f91ade650103a",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "He—for there could be no doubt of his sex, though the fashio"
+  },
+  "bodyEnd": {
+    "id": "p00161",
+    "textPrefix": "And the twelfth stroke of midnight sounded; the twelfth stro"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulé « Chapter One » (p00001). Le texte se termine sur la dernière phrase du chapitre 6."
+  ],
+  "titleMasks": [
+    "Orlando"
+  ],
+  "readingOptions": []
+}

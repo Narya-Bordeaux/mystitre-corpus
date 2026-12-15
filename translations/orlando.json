@@ -1,0 +1,67 @@
+{
+  "formatVersion": 1,
+  "bookId": "orlando",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "595933f7af33f501c0ceef332a1baa440e24392c2d1bffec7f0f91ade650103a",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00002.s1",
+      "original": "He—for there could be no doubt of his sex, though the fashion of the time did something to disguise it—was in the act of slicing at the head of a Moor which swung from the rafters.",
+      "translation": "Il — car son sexe ne faisait aucun doute, bien que la mode de l'époque contribuât à le dissimuler — était en train de frapper d'estoc la tête d'un Maure qui se balançait aux poutres."
+    },
+    {
+      "id": "p00002.s2",
+      "original": "It was the colour of an old football, and more or less the shape of one, save for the sunken cheeks and a strand or two of coarse, dry hair, like the hair on a cocoanut.",
+      "translation": "Elle avait la couleur d'un vieux ballon de football, et à peu près sa forme, hormis les joues creuses et une mèche ou deux de cheveux drus et secs, comme ceux d'une noix de coco."
+    },
+    {
+      "id": "p00002.s3",
+      "original": "Orlando's father, or perhaps his grandfather, had struck it from the shoulders of a vast Pagan who had started up under the moon in the barbarian fields of Africa; and now it swung, gently, perpetually, in the breeze which never ceased blowing through the attic rooms of the gigantic house of the lord who had slain him.",
+      "translation": "Le père d'Orlando, ou peut-être son grand-père, l'avait tranchée sur les épaules d'un immense Païen surgi sous la lune dans les champs barbares d'Afrique ; et maintenant elle se balançait, doucement, perpétuellement, dans la brise qui ne cessait jamais de souffler à travers les combles de la gigantesque demeure du seigneur qui l'avait tué."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00158.s2",
+      "original": "Shel, here!\" she cried, baring her breast to the moon (which now showed bright) so that her pearls glowed like the eggs of some vast moon-spider.",
+      "translation": "Shel, ici ! » cria-t-elle, offrant sa poitrine à la lune (qui brillait à présent) si bien que ses perles luisaient comme les œufs de quelque vaste araignée lunaire."
+    },
+    {
+      "id": "p00158.s3",
+      "original": "The aeroplane rushed out of the clouds and stood over her head.",
+      "translation": "L'aéroplane jaillit des nuages et s'arrêta au-dessus de sa tête."
+    },
+    {
+      "id": "p00158.s4",
+      "original": "It hovered above her.",
+      "translation": "Il planait au-dessus d'elle."
+    },
+    {
+      "id": "p00158.s5",
+      "original": "Her pearls burnt like a phosphorescent flare in the darkness.",
+      "translation": "Ses perles brûlaient comme une fusée phosphorescente dans les ténèbres."
+    },
+    {
+      "id": "p00159.s1",
+      "original": "And as Shelmerdine, now grown a fine sea captain, hale, fresh-coloured, and alert, leapt to the ground, there sprang up over his head a single wild bird.",
+      "translation": "Et tandis que Shelmerdine, devenu un beau capitaine de vaisseau, robuste, au teint frais et vif, sautait à terre, un unique oiseau sauvage s'éleva d'un bond au-dessus de sa tête."
+    },
+    {
+      "id": "p00160.s1",
+      "original": "\"It is the goose!\"",
+      "translation": "« C'est l'oie !"
+    },
+    {
+      "id": "p00160.s2",
+      "original": "Orlando cried. \"The wild goose. . . .\"",
+      "translation": "s'écria Orlando. L'oie sauvage… »"
+    },
+    {
+      "id": "p00161.s1",
+      "original": "And the twelfth stroke of midnight sounded; the twelfth stroke of midnight, Thursday, the eleventh of October, Nineteen Hundred and Twenty-eight.",
+      "translation": "Et le douzième coup de minuit sonna ; le douzième coup de minuit, jeudi onze octobre mille neuf cent vingt-huit."
+    }
+  ]
+}

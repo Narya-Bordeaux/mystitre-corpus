@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "bookId": "orlando",
+  "title": "Orlando",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Orlando: A Biography, 1928 (édition non indiquée en détail) ; chapitres 1 et 6 enregistrés",
+    "pages": [
+      {
+        "title": "Orlando: A Biography/Chapter 1",
+        "revisionId": 14503535
+      },
+      {
+        "title": "Orlando: A Biography/Chapter 6",
+        "revisionId": 14633859
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "595933f7af33f501c0ceef332a1baa440e24392c2d1bffec7f0f91ade650103a"
+  },
+  "titleMasks": [
+    "Orlando"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "Il — car son sexe ne faisait aucun doute, bien que la mode de l'époque contribuât à le dissimuler — était en train de frapper d'estoc la tête d'un Maure qui se balançait aux poutres. Elle avait la couleur d'un vieux ballon de football, et à peu près sa forme, hormis les joues creuses et une mèche ou deux de cheveux drus et secs, comme ceux d'une noix de coco.",
+    "original": "He—for there could be no doubt of his sex, though the fashion of the time did something to disguise it—was in the act of slicing at the head of a Moor which swung from the rafters. It was the colour of an old football, and more or less the shape of one, save for the sunken cheeks and a strand or two of coarse, dry hair, like the hair on a cocoanut.",
+    "length": 361,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00159.s1",
+      "p00160.s1",
+      "p00160.s2",
+      "p00161.s1"
+    ],
+    "french": "Et tandis que Shelmerdine, devenu un beau capitaine de vaisseau, robuste, au teint frais et vif, sautait à terre, un unique oiseau sauvage s'éleva d'un bond au-dessus de sa tête.\n« C'est l'oie ! s'écria [TITRE]. L'oie sauvage… »\nEt le douzième coup de minuit sonna ; le douzième coup de minuit, jeudi onze octobre mille neuf cent vingt-huit.",
+    "original": "And as Shelmerdine, now grown a fine sea captain, hale, fresh-coloured, and alert, leapt to the ground, there sprang up over his head a single wild bird.\n\"It is the goose!\" Orlando cried. \"The wild goose. . . .\"\nAnd the twelfth stroke of midnight sounded; the twelfth stroke of midnight, Thursday, the eleventh of October, Nineteen Hundred and Twenty-eight.",
+    "length": 341,
+    "truncated": false
+  }
+}
