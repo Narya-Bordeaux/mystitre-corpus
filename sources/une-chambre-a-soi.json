@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "une-chambre-a-soi",
+  "title": "Une chambre à soi",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "A Room of One's Own, Hogarth Press 1929 (titre de la page Wikisource) ; chapitres 1 et 6 enregistrés",
+  "pages": [
+    {
+      "title": "A Room of One's Own (Hogarth 1929)/Chapter 1",
+      "revisionId": 14907454
+    },
+    {
+      "title": "A Room of One's Own (Hogarth 1929)/Chapter 6",
+      "revisionId": 14909251
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "037c6d77c98d4b19df405e86ca753670f242199261e60e6d0470d9f4b50b3bf6",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "But, you may say, we asked you to speak about women and fict"
+  },
+  "bodyEnd": {
+    "id": "p00057",
+    "textPrefix": "I told you in the course of this paper that Shakespeare had "
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclus : titre et « CHAPTER I » (p00001-p00002), « THE END » (p00058). Le texte est une conférence, sans épigraphe."
+  ],
+  "titleMasks": [
+    "chambre à soi"
+  ],
+  "readingOptions": []
+}

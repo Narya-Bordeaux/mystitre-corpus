@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "une-chambre-a-soi",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "037c6d77c98d4b19df405e86ca753670f242199261e60e6d0470d9f4b50b3bf6",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "But, you may say, we asked you to speak about women and fiction—what has that got to do with a room of one's own?",
+      "translation": "Mais, direz-vous, nous vous avons demandé de parler des femmes et du roman — quel rapport avec une chambre à soi ?"
+    },
+    {
+      "id": "p00003.s2",
+      "original": "I will try to explain.",
+      "translation": "Je vais essayer de m'expliquer."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "When you asked me to speak about women and fiction I sat down on the banks of a river and began to wonder what the words meant.",
+      "translation": "Lorsque vous m'avez demandé de parler des femmes et du roman, je me suis assise au bord d'une rivière et j'ai commencé à me demander ce que ces mots voulaient dire."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "They might mean simply a few remarks about Fanny Burney; a few more about Jane Austen; a tribute to the Brontës and a sketch of Haworth Parsonage under snow; some witticisms if possible about Miss Mitford; a respectful allusion to George Eliot; a reference to Mrs. Gaskell and one would have done.",
+      "translation": "Ils pouvaient signifier simplement quelques remarques sur Fanny Burney, quelques autres sur Jane Austen, un hommage aux Brontë et une esquisse du presbytère de Haworth sous la neige, quelques traits d'esprit si possible sur Miss Mitford, une allusion respectueuse à George Eliot, une mention de Mrs. Gaskell, et l'affaire serait faite."
+    },
+    {
+      "id": "p00003.s5",
+      "original": "But at second sight the words seemed not so simple.",
+      "translation": "Mais, à y regarder de plus près, ces mots paraissaient moins simples."
+    },
+    {
+      "id": "p00003.s6",
+      "original": "The title women and fiction might mean, and you may have meant it to mean, women and what they are like; or it might mean women and the fiction that they write; or it might mean women and the fiction that is written about them; or it might mean that somehow all three are inextricably mixed together and you want me to consider them in that light.",
+      "translation": "Le titre, les femmes et le roman, pouvait signifier, et vous avez peut-être voulu qu'il signifie, les femmes et ce qu'elles sont ; ou les femmes et les romans qu'elles écrivent ; ou les femmes et les romans qu'on écrit sur elles ; ou encore que, d'une manière ou d'une autre, les trois sont inextricablement mêlés et que vous voulez que je les considère sous ce jour."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00057.s8",
+      "original": "For my belief is that if we live another century or so—I am talking of the common life which is the real life and not of the little separate lives which we live as individuals—and have five hundred a year each of us and rooms of our own; if we have the habit of freedom and the courage to write exactly what we think; if we escape a little from the common sitting-room and see human beings not always in their relation to each other but in relation to reality; and the sky, too, and the trees or whatever it may be in themselves; if we look past Milton's bogey, for no human being should shut out the view; if we face the fact, for it is a fact, that there is no arm to cling to, but that we go alone and that our relation is to the world of reality and not only to the world of men and women, then the opportunity will come and the dead poet who was Shakespeare’s sister will put on the body which she has so often laid down.",
+      "translation": "Car je crois que si nous vivons encore un siècle environ — je parle de la vie commune, qui est la vraie vie, et non des petites vies séparées que nous vivons en tant qu'individus — et que chacune de nous dispose de cinq cents livres par an et d'une chambre à soi ; si nous prenons l'habitude de la liberté et avons le courage d'écrire exactement ce que nous pensons ; si nous échappons un peu au salon commun et voyons les êtres humains non pas toujours dans leur rapport les uns aux autres, mais dans leur rapport à la réalité ; et le ciel aussi, et les arbres, ou ce que ce soit, en eux-mêmes ; si nous regardons au-delà de l'épouvantail de Milton, car nul être humain ne devrait se fermer la vue ; si nous regardons en face le fait, car c'est un fait, qu'il n'y a pas de bras auquel s'accrocher, mais que nous allons seules et que notre rapport est avec le monde de la réalité et pas seulement avec le monde des hommes et des femmes, alors l'occasion viendra et la poétesse morte qui était la sœur de Shakespeare revêtira le corps qu'elle a si souvent déposé."
+    },
+    {
+      "id": "p00057.s9",
+      "original": "Drawing her life from the lives of the unknown who were her forerunners, as her brother did before her, she will be born.",
+      "translation": "Tirant sa vie de la vie des inconnues qui furent ses devancières, comme son frère avant elle, elle naîtra."
+    },
+    {
+      "id": "p00057.s10",
+      "original": "As for her coming without that preparation, without that effort on our part, without that determination that when she is born again she shall find it possible to live and write her poetry, that we cannot expect, for that would be impossible.",
+      "translation": "Quant à la voir venir sans cette préparation, sans cet effort de notre part, sans cette détermination que, lorsqu'elle renaîtra, elle trouve possible de vivre et d'écrire sa poésie, nous ne pouvons l'espérer, car ce serait impossible."
+    },
+    {
+      "id": "p00057.s11",
+      "original": "But I maintain that she would come if we worked for her, and that so to work, even in poverty and obscurity, is worth while.",
+      "translation": "Mais je soutiens qu'elle viendrait si nous travaillions pour elle, et qu'il vaut la peine de travailler ainsi, même dans la pauvreté et l'obscurité."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "une-chambre-a-soi",
+  "title": "Une chambre à soi",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "A Room of One's Own, Hogarth Press 1929 (titre de la page Wikisource) ; chapitres 1 et 6 enregistrés",
+    "pages": [
+      {
+        "title": "A Room of One's Own (Hogarth 1929)/Chapter 1",
+        "revisionId": 14907454
+      },
+      {
+        "title": "A Room of One's Own (Hogarth 1929)/Chapter 6",
+        "revisionId": 14909251
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "037c6d77c98d4b19df405e86ca753670f242199261e60e6d0470d9f4b50b3bf6"
+  },
+  "titleMasks": [
+    "chambre à soi"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2",
+      "p00003.s3"
+    ],
+    "french": "Mais, direz-vous, nous vous avons demandé de parler des femmes et du roman — quel rapport avec une [TITRE] ? Je vais essayer de m'expliquer. Lorsque vous m'avez demandé de parler des femmes et du roman, je me suis assise au bord d'une rivière et j'ai commencé à me demander ce que ces mots voulaient dire.",
+    "original": "But, you may say, we asked you to speak about women and fiction—what has that got to do with a room of one's own? I will try to explain. When you asked me to speak about women and fiction I sat down on the banks of a river and began to wonder what the words meant.",
+    "length": 311,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00057.s10",
+      "p00057.s11"
+    ],
+    "french": "Quant à la voir venir sans cette préparation, sans cet effort de notre part, sans cette détermination que, lorsqu'elle renaîtra, elle trouve possible de vivre et d'écrire sa poésie, nous ne pouvons l'espérer, car ce serait impossible. Mais je soutiens qu'elle viendrait si nous travaillions pour elle, et qu'il vaut la peine de travailler ainsi, même dans la pauvreté et l'obscurité.",
+    "original": "As for her coming without that preparation, without that effort on our part, without that determination that when she is born again she shall find it possible to live and write her poetry, that we cannot expect, for that would be impossible. But I maintain that she would come if we worked for her, and that so to work, even in poverty and obscurity, is worth while.",
+    "length": 383,
+    "truncated": false
+  }
+}
