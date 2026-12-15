@@ -1,5 +1,8 @@
-# Heidi (heidi) — bloquée
+# Heidi (heidi)
 
-- **Recherche** : l'original allemand (*Heidis Lehr- und Wanderjahre*, 1880) est introuvable sur de.wikisource (recherches « Heidi Spyri », « Heidis Lehr », « Alm-Öhi » ; la page « Johanna Spyri » ne le liste pas). fr.wikisource n'a que *Encore Heidi*.
-- **Seule piste** : en.wikisource, « Heidi (1899) » (traduction anglaise de Helen B. Dole, libre de droits). Elle ne peut servir que comme traduction intermédiaire (`set-relay-translation`, docs/corpus_extraction.md §12), décision réservée à l'utilisateur, ou par une source déclarée fournie par lui (texte allemand du début et de la fin).
-- Aucune citation écrite ; la fiche reste vide.
+- **Source** : texte allemand du Projet Gutenberg (source déclarée, accord d'Olivier le 15/12/2026) : début tiré de *Heidis Lehr- und Wanderjahre* (1880, ebook 7500), fin de *Heidi kann brauchen, was es gelernt hat* (1881, ebook 7512), texte du Gutenberg Projekt-DE. L'original n'est pas transcrit sur de.wikisource (seulement des scans). Le texte déclaré est dans `declared/heidi.txt`.
+- **Origine du texte** : original allemand (`foreignOriginal`), traduit par l'agent depuis l'allemand.
+- **Exclu** : sommaire, titres de chapitre, mentions Gutenberg.
+- **Extraits** : ouverture 385 caractères (2 phrases), clôture 459 caractères (3 phrases, réplique de la grand-mère complète).
+- **Masque du titre** : « Heidi ».
+- **Points douteux** : « Zehner » (pièce de dix Rappen) rendu par « pièce de dix sous » ; traduction à relire ; l'adresse de la source déclarée regroupe les deux ebooks (adresses propres par section enregistrées).

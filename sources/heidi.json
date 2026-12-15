@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "heidi",
+  "title": "Heidi",
+  "host": "declared",
+  "sourceLanguage": "de",
+  "edition": "Projet Gutenberg : Heidis Lehr- und Wanderjahre (1880), ebook 7500 ; Heidi kann brauchen, was es gelernt hat (1881), ebook 7512 ; texte du Gutenberg Projekt-DE",
+  "pages": [
+    {
+      "title": "début",
+      "revisionId": 0
+    },
+    {
+      "title": "fin",
+      "revisionId": 0
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "aa4c415364f0a280913ebe95f181c8fb4c9a762b3dbc2dff882fc57546146e4a",
+  "bodyStart": {
+    "id": "p00001",
+    "textPrefix": "Vom freundlichen Dorfe Maienfeld führt ein Fußweg durch grün"
+  },
+  "bodyEnd": {
+    "id": "p00014",
+    "textPrefix": "»Heidi, lies mir ein Lob- und Danklied! Es ist mir, als könn"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "de"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Texte déclaré (Gutenberg) : début du chapitre 1 de Heidis Lehr- und Wanderjahre et fin de Heidi kann brauchen, was es gelernt hat ; titres et sommaire non copiés."
+  ],
+  "titleMasks": [
+    "Heidi"
+  ],
+  "readingOptions": [],
+  "declaredSource": {
+    "url": "https://www.gutenberg.org/ebooks/7500 (début) ; https://www.gutenberg.org/ebooks/7512 (fin)",
+    "copiedOn": "2026-12-15",
+    "declaredBy": "utilisateur",
+    "sectionUrls": {
+      "début": "https://www.gutenberg.org/ebooks/7500",
+      "fin": "https://www.gutenberg.org/ebooks/7512"
+    },
+    "wrappedProse": true
+  }
+}

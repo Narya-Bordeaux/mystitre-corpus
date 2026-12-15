@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "heidi",
+  "title": "Heidi",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "de",
+    "label": "Traduction par nos soins à partir de l'original (de)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "declared",
+    "edition": "Projet Gutenberg : Heidis Lehr- und Wanderjahre (1880), ebook 7500 ; Heidi kann brauchen, was es gelernt hat (1881), ebook 7512 ; texte du Gutenberg Projekt-DE",
+    "pages": [
+      {
+        "title": "début",
+        "revisionId": 0
+      },
+      {
+        "title": "fin",
+        "revisionId": 0
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "aa4c415364f0a280913ebe95f181c8fb4c9a762b3dbc2dff882fc57546146e4a",
+    "declaredSource": {
+      "url": "https://www.gutenberg.org/ebooks/7500 (début) ; https://www.gutenberg.org/ebooks/7512 (fin)",
+      "copiedOn": "2026-12-15",
+      "declaredBy": "utilisateur",
+      "sectionUrls": {
+        "début": "https://www.gutenberg.org/ebooks/7500",
+        "fin": "https://www.gutenberg.org/ebooks/7512"
+      },
+      "wrappedProse": true
+    }
+  },
+  "titleMasks": [
+    "Heidi"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00001.s1",
+      "p00001.s2"
+    ],
+    "french": "Du joli village de Maienfeld, un sentier mène, à travers des prés verts et ombragés, jusqu'au pied des hauteurs qui regardent de ce côté la vallée, grandes et sévères. Là où le sentier commence, la lande commence bientôt aussi, et son herbe courte et ses vigoureuses plantes de montagne envoient leur parfum au-devant du promeneur, car le sentier monte raide et droit vers les alpages.",
+    "original": "Vom freundlichen Dorfe Maienfeld führt ein Fußweg durch grüne, baumreiche Fluren bis zum Fuße der Höhen, die von dieser Seite groß und ernst auf das Tal herniederschauen. Wo der Fußweg anfängt, beginnt bald Heideland mit dem kurzen Gras und den kräftigen Bergkräutern dem Kommenden entgegenzuduften, denn der Fußweg geht steil und direkt zu den Alpen hinauf.",
+    "length": 385,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00013.s2",
+      "p00013.s3",
+      "p00014.s1"
+    ],
+    "french": "Mais à présent, c'était le visage de la mère Brigitte qui paraissait presque le plus heureux, car, avec l'aide de [TITRE], l'histoire de la pièce de dix sous inépuisable venait pour la première fois d'être racontée de façon claire et compréhensible. Enfin la grand-mère dit :\n« [TITRE], lis-moi un chant de louange et d'action de grâces ! Il me semble que je ne puisse plus que louer, glorifier et remercier notre Dieu du ciel de tout ce qu'il a fait pour nous. »",
+    "original": "Jetzt aber war das Gesicht der Mutter Brigitte noch fast am glücklichsten anzusehen, da mit Heidis Hilfe nun zum erstenmal klar und verständlich die Geschichte des unaufhörlichen Zehners herauskam. Zuletzt aber sagte die Großmutter:\n»Heidi, lies mir ein Lob- und Danklied! Es ist mir, als könne ich nur noch loben und preisen und unserem Gott im Himmel Dank sagen für alles, was er an uns getan hat.«",
+    "length": 459,
+    "truncated": false
+  }
+}
