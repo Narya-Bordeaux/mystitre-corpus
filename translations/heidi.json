@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "bookId": "heidi",
+  "sourceLanguage": "de",
+  "cleanTextSha256": "aa4c415364f0a280913ebe95f181c8fb4c9a762b3dbc2dff882fc57546146e4a",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00001.s1",
+      "original": "Vom freundlichen Dorfe Maienfeld führt ein Fußweg durch grüne, baumreiche Fluren bis zum Fuße der Höhen, die von dieser Seite groß und ernst auf das Tal herniederschauen.",
+      "translation": "Du joli village de Maienfeld, un sentier mène, à travers des prés verts et ombragés, jusqu'au pied des hauteurs qui regardent de ce côté la vallée, grandes et sévères."
+    },
+    {
+      "id": "p00001.s2",
+      "original": "Wo der Fußweg anfängt, beginnt bald Heideland mit dem kurzen Gras und den kräftigen Bergkräutern dem Kommenden entgegenzuduften, denn der Fußweg geht steil und direkt zu den Alpen hinauf.",
+      "translation": "Là où le sentier commence, la lande commence bientôt aussi, et son herbe courte et ses vigoureuses plantes de montagne envoient leur parfum au-devant du promeneur, car le sentier monte raide et droit vers les alpages."
+    },
+    {
+      "id": "p00002.s1",
+      "original": "Auf diesem schmalen Bergpfade stieg am hellen, sonnigen Junimorgen ein großes, kräftig aussehendes Mädchen dieses Berglandes hinan, ein Kind an der Hand führend, dessen Wangen so glühend waren, dass sie selbst die sonnverbrannte, völlig braune Haut des Kindes flammend rot durchleuchteten.",
+      "translation": "Sur cet étroit chemin de montagne, par un matin clair et ensoleillé de juin, montait une grande et robuste fille de ce pays de montagnes, menant par la main une enfant dont les joues étaient si brûlantes qu'elles rougissaient comme des flammes jusqu'à travers la peau toute brune, hâlée par le soleil, de la petite."
+    },
+    {
+      "id": "p00002.s2",
+      "original": "Es war auch kein Wunder: Das Kind war trotz der heißen Junisonne so verpackt, als hätte es sich eines bitteren Frostes zu erwehren.",
+      "translation": "Il n'y avait d'ailleurs rien d'étonnant : malgré le soleil brûlant de juin, l'enfant était emmitouflée comme si elle avait dû se défendre contre un gel rigoureux."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00012.s1",
+      "original": "Wieviel war ihr auch zu berichten von alle dem, das den ganzen Sommer durch sich ereignet hatte, denn man war ja so wenig zusammengekommen während dieser Zeit.",
+      "translation": "Il y avait tant à lui raconter de tout ce qui s'était passé durant l'été entier, car on s'était si peu vus pendant ce temps."
+    },
+    {
+      "id": "p00013.s1",
+      "original": "Und von den dreien sah immer eins glücklicher aus als das andere über das neue Zusammensein und über alle die wunderbaren Ereignisse.",
+      "translation": "Et des trois, il y en avait toujours un qui semblait plus heureux que l'autre de se retrouver ensemble et de tous ces merveilleux événements."
+    },
+    {
+      "id": "p00013.s2",
+      "original": "Jetzt aber war das Gesicht der Mutter Brigitte noch fast am glücklichsten anzusehen, da mit Heidis Hilfe nun zum erstenmal klar und verständlich die Geschichte des unaufhörlichen Zehners herauskam.",
+      "translation": "Mais à présent, c'était le visage de la mère Brigitte qui paraissait presque le plus heureux, car, avec l'aide de Heidi, l'histoire de la pièce de dix sous inépuisable venait pour la première fois d'être racontée de façon claire et compréhensible."
+    },
+    {
+      "id": "p00013.s3",
+      "original": "Zuletzt aber sagte die Großmutter:\n»Heidi, lies mir ein Lob- und Danklied!",
+      "translation": "Enfin la grand-mère dit :\n« Heidi, lis-moi un chant de louange et d'action de grâces !"
+    },
+    {
+      "id": "p00014.s1",
+      "original": "Es ist mir, als könne ich nur noch loben und preisen und unserem Gott im Himmel Dank sagen für alles, was er an uns getan hat.«",
+      "translation": "Il me semble que je ne puisse plus que louer, glorifier et remercier notre Dieu du ciel de tout ce qu'il a fait pour nous. »"
+    }
+  ]
+}

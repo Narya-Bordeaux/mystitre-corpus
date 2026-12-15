@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "villette",
+  "title": "Villette",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Villette, 1ʳᵉ édition (1853), d'après Wikisource : chapitres 1 et 44 (les deux bouts)",
+  "pages": [
+    {
+      "title": "Villette (1st edition)/Chapter 1",
+      "revisionId": 11518616
+    },
+    {
+      "title": "Villette (1st edition)/Chapter 44",
+      "revisionId": 11518661
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "b3643b5745d9f32eb2a7344bbffb96d0a0dd75d8833772d4570651669934b704",
+  "bodyStart": {
+    "id": "p00004",
+    "textPrefix": "My godmother lived in a handsome house in the clean and anci"
+  },
+  "bodyEnd": {
+    "id": "p00102",
+    "textPrefix": "Madame Beck prospered all the days of her life; so did Père "
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : titre « VILLETTE. », intitulés « CHAPTER I. / BRETTON. » et « THE END. »."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

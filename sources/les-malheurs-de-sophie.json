@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-malheurs-de-sophie",
+  "title": "Les Malheurs de Sophie",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Les Malheurs de Sophie, d'après fr.wikisource (chapitres 1 et 22, les deux bouts) ; édition non indiquée",
+  "pages": [
+    {
+      "title": "Les Malheurs de Sophie/1",
+      "revisionId": 2074745
+    },
+    {
+      "title": "Les Malheurs de Sophie/22",
+      "revisionId": 2075553
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "709ba99d4ff103d33a5f1ddcda5346bb6bef60756f13a5f4c39434b6cba767f5",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "« Ma bonne, ma bonne, dit un jour Sophie en accourant dans s"
+  },
+  "bodyEnd": {
+    "id": "p00173",
+    "textPrefix": "Le voyage fut long : il dura bien des jours. Si vous désirez"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulé du chapitre I, « fin ». La clôture garde le dernier paragraphe de l'autrice."
+  ],
+  "titleMasks": [
+    "Malheurs de Sophie",
+    "Sophie"
+  ],
+  "readingOptions": [
+    "centeredSpeakers"
+  ]
+}

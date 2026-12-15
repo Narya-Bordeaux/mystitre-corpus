@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-hauts-de-hurlevent",
+  "title": "Les Hauts de Hurlevent",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Wuthering Heights, 1ʳᵉ édition (1847), d'après Wikisource : volume 1, chapitre 1 et volume 2, chapitre 20",
+    "pages": [
+      {
+        "title": "Wuthering Heights (1st edition)/Volume 1/Chapter 1",
+        "revisionId": 7611140
+      },
+      {
+        "title": "Wuthering Heights (1st edition)/Volume 2/Chapter 20",
+        "revisionId": 7630844
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "f687bce09db6d806ee006f6775bc9f5e70fa2d6f041f60bb16bfeb092d873401"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2",
+      "p00002.s3",
+      "p00002.s4"
+    ],
+    "french": "1801. Je reviens à l'instant d'une visite à mon propriétaire, le seul voisin dont j'aurai à subir la compagnie. Voilà vraiment un beau pays ! Dans toute l'Angleterre, je ne crois pas que j'aurais pu trouver un site aussi complètement à l'écart de l'agitation du monde. Un paradis parfait pour misanthrope, et M. Heathcliff et moi formons un couple si bien assorti pour nous partager cette solitude.",
+    "original": "1801——I have just returned from a visit to my landlord—the solitary neighbour that I shall be troubled with. This is certainly, a beautiful country! In all England, I do not believe that I could have fixed on a situation so completely removed from the stir of society. A perfect misanthropist's Heaven—and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us.",
+    "length": 398,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00156.s1",
+      "p00157.s1"
+    ],
+    "french": "Je cherchai, et découvris bientôt, les trois pierres tombales sur la pente voisine de la lande : celle du milieu, grise et à demi enfouie dans la bruyère ; celle d'Edgar Linton, que seul le gazon harmonisait avec le décor, la mousse montant le long de son pied ; celle de Heathcliff, encore nue.\nJe m'attardai près d'elles, sous ce ciel si doux ; je regardai les phalènes voleter parmi les bruyères et les campanules ; j'écoutai le vent léger respirer dans l'herbe ; et je me demandai comment on pouvait jamais imaginer des sommeils agités pour les dormeurs de cette terre paisible.",
+    "original": "I sought, and soon discovered, the three head-stones on the slope next the moor—the middle one, grey, and half buried in heath—Edgar Linton's only harmonized by the turf, and moss creeping up its foot—Heathcliff's still bare.\nI lingered round them, under that benign sky; watched the moths fluttering among the heath, and hare-bells; listened to the soft wind breathing through the grass; and wondered how any one could ever imagine unquiet slumbers, for the sleepers in that quiet earth.",
+    "length": 582,
+    "truncated": false
+  }
+}

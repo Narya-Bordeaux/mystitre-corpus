@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "bookId": "agnes-grey",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "bf881d1ff034d00d0c27c048b07a0ba7b7fa1242e403eef7372af7511b88d792",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "All true histories contain instruction; though, in some, the treasure may be hard to find, and when found, so trivial in quantity that the dry, shrivelled kernel scarcely compensates for the trouble of cracking the nut.",
+      "translation": "Toutes les histoires vraies contiennent un enseignement ; dans certaines, le trésor peut être difficile à trouver et, une fois trouvé, si menu que le noyau sec et ratatiné paie à peine la peine de casser la noix."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Whether this be the case with my history or not, I am hardly competent to judge; I sometimes think it might prove useful to some, and entertaining to others, but the world may judge for itself: shielded by my own obscurity, and by the lapse of years, and a few fictitious names, I do not fear to venture, and will candidly lay before the public what I would not disclose to the most intimate friend.",
+      "translation": "Qu'il en soit ainsi de mon histoire, je suis mal placée pour en juger ; je pense parfois qu'elle pourrait être utile à certains et divertissante pour d'autres, mais que le monde en juge lui-même : à l'abri de mon obscurité, du temps écoulé et de quelques noms fictifs, je ne crains pas de m'aventurer et je vais exposer franchement au public ce que je ne dévoilerais pas à l'ami le plus intime."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "My father was a clergyman of the north of England, who was deservedly respected by all who knew him, and, in his younger days, lived pretty comfortably on the joint income of a small incumbency, and a snug little property of his own.",
+      "translation": "Mon père était un pasteur du nord de l'Angleterre, justement respecté de tous ceux qui le connaissaient et qui, dans sa jeunesse, vivait assez confortablement du revenu d'une petite cure joint à un modeste bien à lui."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00109.s1",
+      "original": "Edward, by his strenuous exertions, has worked surprising reforms in his parish, and is esteemed and loved by its inhabitants—as he deserves—for whatever his faults may be as a man, (and no one is entirely without,) I defy anybody to blame him as a pastor, a husband, or a father.",
+      "translation": "Edward, par ses efforts énergiques, a opéré de surprenantes réformes dans sa paroisse et il est estimé et aimé de ses habitants, comme il le mérite ; car quels que puissent être ses défauts d'homme (et nul n'en est entièrement exempt), je défie quiconque de le blâmer comme pasteur, comme mari ou comme père."
+    },
+    {
+      "id": "p00110.s1",
+      "original": "Our children, Edward, Agnes, and little Mary, promise well; their education, for the time being, is chiefly committed to me; and they shall want no good thing that a mother's care can give.",
+      "translation": "Nos enfants, Edward, Agnes et la petite Mary, promettent beaucoup ; leur éducation m'est confiée pour le moment, et rien de bon ne leur manquera de ce que peuvent donner les soins d'une mère."
+    },
+    {
+      "id": "p00111.s1",
+      "original": "Our modest income is amply sufficient for our requirements; and by practising the economy we learnt in harder times, and never attempting to imitate our richer neighbours, we manage not only to enjoy comfort and contentment ourselves, but to have every year something to lay by for our children, and something to give to those who need it.",
+      "translation": "Notre modeste revenu suffit amplement à nos besoins ; en pratiquant l'économie apprise aux temps plus durs et sans jamais chercher à imiter nos voisins plus riches, nous parvenons non seulement à jouir du confort et du contentement, mais à mettre chaque année quelque chose de côté pour nos enfants et à donner quelque chose à ceux qui en ont besoin."
+    },
+    {
+      "id": "p00112.s1",
+      "original": "And now I think I have said sufficient.",
+      "translation": "Et maintenant je crois en avoir dit assez."
+    }
+  ]
+}

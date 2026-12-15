@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "bookId": "silas-marner",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "41a86876b64bfec954c2fc76d35e8bd8e2b8378251666c044c96c958d06a1f35",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "In the days when the spinning-wheels hummed busily in the farmhouses—and even great ladies, clothed in silk and thread-lace, had their toy spinning-wheels of polished oak—there might be seen in districts far away among the lanes, or deep in the bosom of the hills, certain pallid undersized men, who, by the side of the brawny country-folk, looked like the remnants of a disinherited race.",
+      "translation": "Au temps où les rouets bourdonnaient activement dans les fermes — et où même les grandes dames, vêtues de soie et de dentelle fine, avaient leurs rouets d'agrément en chêne poli —, on pouvait voir, dans des cantons éloignés parmi les chemins creux ou au fond des collines, certains hommes pâles et chétifs qui, à côté des robustes campagnards, avaient l'air des restes d'une race déshéritée."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "The shepherd's dog barked fiercely when one of these alien-looking men appeared on the upland, dark against the early winter sunset; for what dog likes a figure bent under a heavy bag?—and these pale men rarely stirred abroad without that mysterious burden.",
+      "translation": "Le chien du berger aboyait avec fureur quand l'un de ces hommes d'allure étrangère apparaissait sur la hauteur, sombre contre le soleil couchant du début de l'hiver ; car quel chien aime une silhouette courbée sous un lourd sac ? — et ces hommes pâles s'aventuraient rarement au-dehors sans ce mystérieux fardeau."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "The shepherd himself, though he had good reason to believe that the bag held nothing but flaxen thread, or else the long rolls of strong linen spun from that thread, was not quite sure that this trade of weaving, indispensable though it was, could be carried on entirely without the help of the Evil One.",
+      "translation": "Le berger lui-même, bien qu'il eût de bonnes raisons de croire que le sac ne contenait que du fil de lin ou bien les longs rouleaux de forte toile filés avec ce fil, n'était pas tout à fait sûr que ce métier de tisserand, tout indispensable qu'il fût, pût s'exercer entièrement sans l'aide du Malin."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00037.s1",
+      "original": "As the bridal group approached, a hearty cheer was raised in the Rainbow yard; and Ben Winthrop, whose jokes had retained their acceptable flavour, found it agreeable to turn in there and receive congratulations; not requiring the proposed interval of quiet at the Stone-pits before joining the company.",
+      "translation": "Comme le cortège nuptial approchait, de joyeuses acclamations s'élevèrent dans la cour de l'Arc-en-ciel ; et Ben Winthrop, dont les plaisanteries avaient gardé leur saveur agréable, trouva commode d'entrer là pour recevoir des félicitations, sans attendre l'intervalle de tranquillité prévu aux Carrières avant de rejoindre la compagnie."
+    },
+    {
+      "id": "p00038.s1",
+      "original": "Eppie had a larger garden than she had ever expected there now; and in other ways there had been alterations at the expense of Mr Cass, the landlord, to suit Silas's larger family.",
+      "translation": "Eppie avait maintenant un jardin plus grand qu'elle ne l'avait jamais espéré ; et d'autres changements avaient été faits aux frais de M. Cass, le propriétaire, pour convenir à la famille agrandie de Silas."
+    },
+    {
+      "id": "p00038.s2",
+      "original": "For he and Eppie had declared that they would rather stay at the Stone-pits than go to any new home.",
+      "translation": "Car lui et Eppie avaient déclaré qu'ils préféraient rester aux Carrières plutôt que d'aller dans quelque nouvelle demeure."
+    },
+    {
+      "id": "p00038.s3",
+      "original": "The garden was fenced with stones on two sides, but in front there was an open fence, through which the flowers shone with answering gladness, as the four united people came within sight of them.",
+      "translation": "Le jardin était clos de pierres sur deux côtés, mais sur le devant se trouvait une clôture ajourée, à travers laquelle les fleurs brillaient d'une joie qui répondait à la leur, tandis que les quatre personnes unies arrivaient en vue du jardin."
+    },
+    {
+      "id": "p00039.s1",
+      "original": "\"O father,\" said Eppie, \"what a pretty home ours is!",
+      "translation": "« Ô père, dit Eppie, quelle jolie maison que la nôtre !"
+    },
+    {
+      "id": "p00039.s2",
+      "original": "I think nobody could be happier than we are.\"",
+      "translation": "Je crois que personne ne pourrait être plus heureux que nous. »"
+    }
+  ]
+}

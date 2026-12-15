@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "middlemarch",
+  "title": "Middlemarch",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Middlemarch (1871-1872), édition de 1871 d'après Wikisource : Prelude et Finale (les deux bouts)",
+  "pages": [
+    {
+      "title": "Middlemarch (1871)/Prelude",
+      "revisionId": 12108638
+    },
+    {
+      "title": "Middlemarch (1871)/Finale",
+      "revisionId": 12108637
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "75786cf4a716f53510264a663b3ad968b0b2cfb2e6812d77a62b7be84919601e",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Who that cares much to know the history of man, and how that"
+  },
+  "bodyEnd": {
+    "id": "p00030",
+    "textPrefix": "Her finely touched spirit had still its fine issues, though "
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulés « PRELUDE. » et « FINALE. », « THE END. » et l'adresse de l'imprimeur (Blackwood). Le Prelude ouvre l'œuvre."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

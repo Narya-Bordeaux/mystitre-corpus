@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-hauts-de-hurlevent",
+  "title": "Les Hauts de Hurlevent",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Wuthering Heights, 1ʳᵉ édition (1847), d'après Wikisource : volume 1, chapitre 1 et volume 2, chapitre 20",
+  "pages": [
+    {
+      "title": "Wuthering Heights (1st edition)/Volume 1/Chapter 1",
+      "revisionId": 7611140
+    },
+    {
+      "title": "Wuthering Heights (1st edition)/Volume 2/Chapter 20",
+      "revisionId": 7630844
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "f687bce09db6d806ee006f6775bc9f5e70fa2d6f041f60bb16bfeb092d873401",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "1801——I have just returned from a visit to my landlord—the s"
+  },
+  "bodyEnd": {
+    "id": "p00157",
+    "textPrefix": "I lingered round them, under that benign sky; watched the mo"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulé « CHAPTER I. » et titres de chapitre. Le corps commence au récit de Lockwood (1801) et s'arrête à la dernière phrase du roman."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

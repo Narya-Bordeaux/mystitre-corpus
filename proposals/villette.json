@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "bookId": "villette",
+  "title": "Villette",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Villette, 1ʳᵉ édition (1853), d'après Wikisource : chapitres 1 et 44 (les deux bouts)",
+    "pages": [
+      {
+        "title": "Villette (1st edition)/Chapter 1",
+        "revisionId": 11518616
+      },
+      {
+        "title": "Villette (1st edition)/Chapter 44",
+        "revisionId": 11518661
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "b3643b5745d9f32eb2a7344bbffb96d0a0dd75d8833772d4570651669934b704"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00004.s1",
+      "p00004.s2"
+    ],
+    "french": "Ma marraine vivait dans une belle maison, dans la ville propre et ancienne de Bretton. La famille de son mari y résidait depuis des générations et portait même le nom de son lieu d'origine, Bretton de Bretton : par coïncidence, ou parce qu'un lointain ancêtre avait été assez important pour laisser son nom à son voisinage, je l'ignore.",
+    "original": "My godmother lived in a handsome house in the clean and ancient town of Bretton. Her husband's family had been residents there for generations, and bore, indeed, the name of their birthplace—Bretton of Bretton: whether by coincidence, or because some remote ancestor had been a personage of sufficient importance to leave his name to his neighbourhood, I know not.",
+    "length": 336,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00101.s4",
+      "p00101.s5",
+      "p00102.s1",
+      "p00102.s2"
+    ],
+    "french": "Qu'il leur appartienne de concevoir la joie renaissant fraîche d'une grande terreur, le ravissement de l'échappée au péril, l'étonnant répit après l'effroi, l'accomplissement du retour. Qu'elles imaginent l'union et une vie heureuse qui s'ensuit.\nMadame Beck prospéra tous les jours de sa vie ; le Père Silas aussi ; Madame Walravens atteignit sa quatre-vingt-dixième année avant de mourir. Adieu.",
+    "original": "Let it be theirs to conceive the delight of joy born again fresh out of great terror, the rapture of rescue from peril, the wondrous reprieve from dread, the fruition of return. Let them picture union and a happy succeeding life.\nMadame Beck prospered all the days of her life; so did Père Silas; Madame Walravens fulfilled her ninetieth year before she died. Farewell.",
+    "length": 397,
+    "truncated": false
+  }
+}

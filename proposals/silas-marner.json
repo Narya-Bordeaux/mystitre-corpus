@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "bookId": "silas-marner",
+  "title": "Silas Marner",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Silas Marner, édition Blackwood de 1878, d'après Wikisource : chapitre 1 et Conclusion (les deux bouts)",
+    "pages": [
+      {
+        "title": "Silas Marner (1878) Blackwood/Chapter 1",
+        "revisionId": 12235379
+      },
+      {
+        "title": "Silas Marner (1878) Blackwood/Conclusion",
+        "revisionId": 12235424
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "41a86876b64bfec954c2fc76d35e8bd8e2b8378251666c044c96c958d06a1f35"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1"
+    ],
+    "french": "Au temps où les rouets bourdonnaient activement dans les fermes — et où même les grandes dames, vêtues de soie et de dentelle fine, avaient leurs rouets d'agrément en chêne poli —, on pouvait voir, dans des cantons éloignés parmi les chemins creux ou au fond des collines, certains hommes pâles et chétifs qui, à côté des robustes campagnards, avaient l'air des restes d'une race déshéritée.",
+    "original": "In the days when the spinning-wheels hummed busily in the farmhouses—and even great ladies, clothed in silk and thread-lace, had their toy spinning-wheels of polished oak—there might be seen in districts far away among the lanes, or deep in the bosom of the hills, certain pallid undersized men, who, by the side of the brawny country-folk, looked like the remnants of a disinherited race.",
+    "length": 391,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00038.s3",
+      "p00039.s1",
+      "p00039.s2"
+    ],
+    "french": "Le jardin était clos de pierres sur deux côtés, mais sur le devant se trouvait une clôture ajourée, à travers laquelle les fleurs brillaient d'une joie qui répondait à la leur, tandis que les quatre personnes unies arrivaient en vue du jardin.\n« Ô père, dit Eppie, quelle jolie maison que la nôtre ! Je crois que personne ne pourrait être plus heureux que nous. »",
+    "original": "The garden was fenced with stones on two sides, but in front there was an open fence, through which the flowers shone with answering gladness, as the four united people came within sight of them.\n\"O father,\" said Eppie, \"what a pretty home ours is! I think nobody could be happier than we are.\"",
+    "length": 363,
+    "truncated": false
+  }
+}

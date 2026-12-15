@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-quatre-filles-du-docteur-march",
+  "title": "Les Quatre Filles du docteur March",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Little Women, première partie (1868), d'après Wikisource : chapitres 1 et 23 (les deux bouts)",
+  "pages": [
+    {
+      "title": "Little Women/Part 1/Chapter 1",
+      "revisionId": 10741470
+    },
+    {
+      "title": "Little Women/Part 1/Chapter 23",
+      "revisionId": 12363865
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "9cc87d336853bf1c8dc4026016711b6806f9b59ba944f595b563b76de1202ca6",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "CHRISTMAS won't be Christmas without any presents,\" grumbled"
+  },
+  "bodyEnd": {
+    "id": "p00203",
+    "textPrefix": "So grouped the curtain falls upon Meg, Jo, Beth and Amy. Whe"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulés de chapitre, « End of Part First. » et l'annonce de la seconde partie (mention d'éditeur). La clôture garde la phrase finale du narrateur."
+  ],
+  "titleMasks": [
+    "Quatre Filles du docteur March"
+  ],
+  "readingOptions": [],
+  "textCorrections": [
+    {
+      "kind": "replace",
+      "paragraphId": "p00003",
+      "find": "CHRISTMAS won't be Christmas",
+      "replace": "\"Christmas won't be Christmas",
+      "reason": "Lettrine numérisée en capitales, guillemet ouvrant absent"
+    }
+  ]
+}
