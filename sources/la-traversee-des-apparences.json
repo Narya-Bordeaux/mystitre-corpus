@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-traversee-des-apparences",
+  "title": "La Traversée des apparences",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "The Voyage Out, 1915 (édition non indiquée en détail) ; chapitres 1 et 27 enregistrés",
+  "pages": [
+    {
+      "title": "The Voyage Out/Chapter 1",
+      "revisionId": 4763257
+    },
+    {
+      "title": "The Voyage Out/Chapter 27",
+      "revisionId": 4763285
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "017e726a6dac6cd0fd0d5212aeaa1e8c4be00ef39f16f2e67543580cf4a20041",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "AS the streets that lead from the Strand to the Embankment a"
+  },
+  "bodyEnd": {
+    "id": "p00187",
+    "textPrefix": "All these voices sounded gratefully in St. John's ears as he"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclus : titre (p00001) et « CHAPTER I » (p00002). Pas de « THE END »."
+  ],
+  "titleMasks": [],
+  "readingOptions": [],
+  "textCorrections": [
+    {
+      "kind": "replace",
+      "paragraphId": "p00003",
+      "find": "AS the streets",
+      "replace": "As the streets",
+      "reason": "Lettrine en petites capitales de l'édition (AS) ramenée à la casse normale"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-traversee-des-apparences",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "017e726a6dac6cd0fd0d5212aeaa1e8c4be00ef39f16f2e67543580cf4a20041",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "As the streets that lead from the Strand to the Embankment are very narrow, it is better not to walk down them arm-in-arm.",
+      "translation": "Comme les rues qui mènent du Strand au quai de la Tamise sont très étroites, mieux vaut ne pas s'y engager bras dessus bras dessous."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "If you persist, lawyers' clerks will have to make flying leaps into the mud; young lady typists will have to fidget behind you.",
+      "translation": "Si vous vous obstinez, les clercs d'avoué devront faire des bonds dans la boue ; les jeunes dactylos devront se trémousser derrière vous."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "In the streets of London where beauty goes unregarded, eccentricity must pay the penalty, and it is better not to be very tall, to wear a long blue cloak, or to beat the air with your left hand.",
+      "translation": "Dans les rues de Londres, où la beauté passe inaperçue, l'excentricité doit payer son tribut, et il vaut mieux ne pas être très grand, ne pas porter une longue cape bleue, ni brasser l'air de la main gauche."
+    },
+    {
+      "id": "p00004.s1",
+      "original": "One afternoon in the beginning of October when the traffic was becoming brisk a tall man strode along the edge of the pavement with a lady on his arm.",
+      "translation": "Un après-midi, au début d'octobre, alors que la circulation devenait dense, un grand homme marchait à grands pas au bord du trottoir, une dame à son bras."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Angry glances struck upon their backs.",
+      "translation": "Des regards irrités frappèrent leurs dos."
+    },
+    {
+      "id": "p00004.s3",
+      "original": "The small, agitated figures—for in comparison with this couple most people looked small—decorated with fountain pens, and burdened with despatch-boxes, had appointments to keep, and drew a weekly salary, so that there was some reason for the unfriendly stare which was bestowed upon Mr. Ambrose's height and upon Mrs. Ambrose's cloak.",
+      "translation": "Les petites silhouettes agitées — car, comparée à ce couple, la plupart des gens semblaient petits — ornées de stylos et chargées de porte-documents, avaient des rendez-vous à tenir et touchaient un salaire hebdomadaire, de sorte qu'il y avait quelque raison au regard hostile que l'on jetait sur la haute taille de Mr. Ambrose et sur la cape de Mrs. Ambrose."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00184.s1",
+      "original": "\"To bed—to bed,\" said Miss Allan.",
+      "translation": "« Au lit — au lit », dit Miss Allan."
+    },
+    {
+      "id": "p00185.s1",
+      "original": "\"It was the move with your Queen that gave it away, Pepper,\" exclaimed Mr. Elliot triumphantly, sweeping the pieces together and standing up.",
+      "translation": "« C'est le coup de votre reine qui vous a trahi, Pepper », s'exclama triomphalement Mr. Elliot en balayant les pièces et en se levant."
+    },
+    {
+      "id": "p00185.s2",
+      "original": "He had won the game.",
+      "translation": "Il avait gagné la partie."
+    },
+    {
+      "id": "p00186.s1",
+      "original": "\"What?",
+      "translation": "« Quoi ?"
+    },
+    {
+      "id": "p00186.s2",
+      "original": "Pepper beaten at last?",
+      "translation": "Pepper enfin battu ?"
+    },
+    {
+      "id": "p00186.s3",
+      "original": "I congratulate you!\" said Arthur Venning, who was wheeling old Mrs. Paley to bed.",
+      "translation": "Je vous félicite ! » dit Arthur Venning, qui poussait la vieille Mrs. Paley dans son fauteuil vers son lit."
+    },
+    {
+      "id": "p00187.s1",
+      "original": "All these voices sounded gratefully in St. John's ears as he lay half-asleep, and yet vividly conscious of everything around him.",
+      "translation": "Toutes ces voix résonnaient agréablement aux oreilles de St. John, tandis qu'il restait à demi endormi, et pourtant vivement conscient de tout ce qui l'entourait."
+    },
+    {
+      "id": "p00187.s2",
+      "original": "Across his eyes passed a procession of objects, black and indistinct, the figures of people picking up their books, their cards, their balls of wool, their work-baskets, and passing him one after another on their way to bed.",
+      "translation": "Devant ses yeux passait une procession d'objets, noirs et indistincts, les silhouettes de gens ramassant leurs livres, leurs cartes, leurs pelotes de laine, leurs corbeilles à ouvrage, et passant devant lui l'un après l'autre en allant se coucher."
+    }
+  ]
+}
