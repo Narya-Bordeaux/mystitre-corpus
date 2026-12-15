@@ -25,6 +25,7 @@
     "cleanTextSha256": "a528124f34aeac9b07a06e75f3ab33dfac3b4736e8590c0d5bde96d28298df81"
   },
   "titleMasks": [
+    "Mrs. Dalloway",
     "Dalloway"
   ],
   "createdOn": "2026-12-15",
@@ -35,7 +36,7 @@
       "p00002.s2",
       "p00002.s3"
     ],
-    "french": "Mrs. [TITRE] dit qu'elle achèterait les fleurs elle-même.\nCar Lucy avait déjà du travail par-dessus la tête. On allait démonter les portes de leurs gonds ; les hommes de Rumpelmayer arrivaient. Et puis, songea Clarissa [TITRE], quelle matinée — fraîche comme si on l'avait distribuée à des enfants sur une plage.",
+    "french": "[TITRE] dit qu'elle achèterait les fleurs elle-même.\nCar Lucy avait déjà du travail par-dessus la tête. On allait démonter les portes de leurs gonds ; les hommes de Rumpelmayer arrivaient. Et puis, songea Clarissa [TITRE], quelle matinée — fraîche comme si on l'avait distribuée à des enfants sur une plage.",
     "original": "Mrs. Dalloway said she would buy the flowers herself.\nFor Lucy had her work cut out for her. The doors would be taken off their hinges; Rumpelmayer's men were coming. And then, thought Clarissa Dalloway, what a morning—fresh as if issued to children on a beach.",
     "length": 314,
     "truncated": false
