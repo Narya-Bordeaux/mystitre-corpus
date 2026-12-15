@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-memoires-dun-ane",
+  "title": "Les Mémoires d'un âne",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Mémoires d'un âne, d'après fr.wikisource (chapitre d'ouverture et conclusion) ; édition non indiquée",
+    "pages": [
+      {
+        "title": "Mémoires d’un âne/0",
+        "revisionId": 12976984
+      },
+      {
+        "title": "Mémoires d’un âne/Conclusion",
+        "revisionId": 6897548
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "86f13b3a5d4faf63e18cf45eb79aaca732f4da16205f25c3a4eda9e3c83d25df"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00001.s1",
+      "p00001.s2"
+    ],
+    "french": "Je ne me souviens pas de mon enfance ; je fus probablement malheureux comme tous les ânons, joli, gracieux comme nous le sommes tous ; très certainement je fus plein d’esprit, puisque, tout vieux que je suis, j’en ai encore plus que mes camarades. J’ai attrapé plus d’une fois mes pauvres maîtres, qui n’étaient que des hommes, et qui, par conséquent, ne pouvaient pas avoir l’intelligence d’un âne.",
+    "original": "Je ne me souviens pas de mon enfance ; je fus probablement malheureux comme tous les ânons, joli, gracieux comme nous le sommes tous ; très certainement je fus plein d’esprit, puisque, tout vieux que je suis, j’en ai encore plus que mes camarades. J’ai attrapé plus d’une fois mes pauvres maîtres, qui n’étaient que des hommes, et qui, par conséquent, ne pouvaient pas avoir l’intelligence d’un âne.",
+    "length": 399,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00006.s5",
+      "p00006.s6"
+    ],
+    "french": "…comprendre que, si vous voulez être bien servis, il faut bien traiter vos serviteurs ; que ceux que vous croyez les plus bêtes ne le sont pas autant qu’ils le paraissent ; qu’un âne a, tout comme les autres, un cœur pour aimer ses maîtres, être heureux ou malheureux, être un ami ou un ennemi, tout pauvre âne qu’il est. Je vis heureux, je suis aimé de tout le monde, soigné comme un ami par mon petit maître Jacques ; je commence à devenir vieux, mais les ânes vivent longtemps, et, tant que je pourrai marcher et me soutenir, je mettrai mes forces et mon intelligence au service de mes maîtres.",
+    "original": "Ils vous amuseront peut-être, mes jeunes amis, et, en tout cas, ils vous feront comprendre que, si vous voulez être bien servis, il faut bien traiter vos serviteurs ; que ceux que vous croyez les plus bêtes ne le sont pas autant qu’ils le paraissent ; qu’un âne a, tout comme les autres, un cœur pour aimer ses maîtres, être heureux ou malheureux, être un ami ou un ennemi, tout pauvre âne qu’il est. Je vis heureux, je suis aimé de tout le monde, soigné comme un ami par mon petit maître Jacques ; je commence à devenir vieux, mais les ânes vivent longtemps, et, tant que je pourrai marcher et me soutenir, je mettrai mes forces et mon intelligence au service de mes maîtres.",
+    "length": 596,
+    "truncated": true
+  }
+}

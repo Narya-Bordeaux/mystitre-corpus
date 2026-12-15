@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-petites-filles-modeles",
+  "title": "Les Petites Filles modèles",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Les Petites Filles modèles, d'après fr.wikisource (chapitres 1 et 28, les deux bouts) ; édition non indiquée",
+  "pages": [
+    {
+      "title": "Les Petites Filles modèles/1",
+      "revisionId": 4105639
+    },
+    {
+      "title": "Les Petites Filles modèles/28",
+      "revisionId": 4105720
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "93412724047a4124cc71ad0e2d1f082ed1bbab52f994e91d16ae828997fe2097",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Mme de Fleurville était la mère de deux petites filles, bonn"
+  },
+  "bodyEnd": {
+    "id": "p00117",
+    "textPrefix": "Les vacances et les cousins arrivèrent peu de jours après. L"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulés « I / CAMILLE ET MADELEINE » et « XXVIII / LA PARTIE D'ÂNE »."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

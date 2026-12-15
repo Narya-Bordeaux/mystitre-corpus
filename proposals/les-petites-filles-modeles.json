@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-petites-filles-modeles",
+  "title": "Les Petites Filles modèles",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Les Petites Filles modèles, d'après fr.wikisource (chapitres 1 et 28, les deux bouts) ; édition non indiquée",
+    "pages": [
+      {
+        "title": "Les Petites Filles modèles/1",
+        "revisionId": 4105639
+      },
+      {
+        "title": "Les Petites Filles modèles/28",
+        "revisionId": 4105720
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "93412724047a4124cc71ad0e2d1f082ed1bbab52f994e91d16ae828997fe2097"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "Mme de Fleurville était la mère de deux petites filles, bonnes, gentilles, aimables, et qui avaient l’une pour l’autre le plus tendre attachement. On voit souvent des frères et des sœurs se quereller, se contredire et venir se plaindre à leurs parents après s’être disputés de manière qu’il soit impossible de démêler de quel côté vient le premier tort.",
+    "original": "Mme de Fleurville était la mère de deux petites filles, bonnes, gentilles, aimables, et qui avaient l’une pour l’autre le plus tendre attachement. On voit souvent des frères et des sœurs se quereller, se contredire et venir se plaindre à leurs parents après s’être disputés de manière qu’il soit impossible de démêler de quel côté vient le premier tort.",
+    "length": 353,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00116.s1",
+      "p00117.s1",
+      "p00117.s2",
+      "p00117.s3"
+    ],
+    "french": "MARGUERITE. — Quel bonheur ! s’écrièrent toutes les enfants ; quelles bonnes vacances nous allons passer ! »\nLes vacances et les cousins arrivèrent peu de jours après. Le bonheur des enfants dura deux mois, pendant lesquels il se passa tant d’événements intéressants que ce même volume ne pourrait en contenir le récit. Mais j’espère bien pouvoir vous les raconter un jour.",
+    "original": "MARGUERITE. — Quel bonheur ! s’écrièrent toutes les enfants ; quelles bonnes vacances nous allons passer ! »\nLes vacances et les cousins arrivèrent peu de jours après. Le bonheur des enfants dura deux mois, pendant lesquels il se passa tant d’événements intéressants que ce même volume ne pourrait en contenir le récit. Mais j’espère bien pouvoir vous les raconter un jour.",
+    "length": 373,
+    "truncated": false
+  }
+}

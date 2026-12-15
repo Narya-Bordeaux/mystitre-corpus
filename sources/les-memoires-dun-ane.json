@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-memoires-dun-ane",
+  "title": "Les Mémoires d'un âne",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Mémoires d'un âne, d'après fr.wikisource (chapitre d'ouverture et conclusion) ; édition non indiquée",
+  "pages": [
+    {
+      "title": "Mémoires d’un âne/0",
+      "revisionId": 12976984
+    },
+    {
+      "title": "Mémoires d’un âne/Conclusion",
+      "revisionId": 6897548
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "86f13b3a5d4faf63e18cf45eb79aaca732f4da16205f25c3a4eda9e3c83d25df",
+  "bodyStart": {
+    "id": "p00001",
+    "textPrefix": "Je ne me souviens pas de mon enfance ; je fus probablement m"
+  },
+  "bodyEnd": {
+    "id": "p00006",
+    "textPrefix": "Ce qui me donna la pensée d’écrire mes Mémoires, ce fut une "
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-15",
+  "notes": [
+    "Exclu : intitulé « CONCLUSION » et « fin ». Le chapitre d'ouverture est le premier du récit (la préface et la dédicace sont hors corps)."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}
