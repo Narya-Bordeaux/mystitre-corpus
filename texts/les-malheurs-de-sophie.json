@@ -1,0 +1,1466 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-malheurs-de-sophie",
+  "sha256": "709ba99d4ff103d33a5f1ddcda5346bb6bef60756f13a5f4c39434b6cba767f5",
+  "paragraphs": [
+    {
+      "id": "p00001",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "I",
+        "LA POUPÉE DE CIRE"
+      ]
+    },
+    {
+      "id": "p00002",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "« Ma bonne, ma bonne, dit un jour Sophie en accourant dans sa chambre, venez vite ouvrir une caisse que papa m’a envoyée de Paris ; je crois que c’est une poupée de cire, car il m’en a promis une."
+      ]
+    },
+    {
+      "id": "p00003",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "la bonne."
+      ]
+    },
+    {
+      "id": "p00004",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Où est la caisse ?"
+      ]
+    },
+    {
+      "id": "p00005",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00006",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Dans l’antichambre : venez vite, ma bonne, je vous en supplie. »"
+      ]
+    },
+    {
+      "id": "p00007",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "La bonne posa son ouvrage et suivit Sophie à l’antichambre. Une caisse de bois blanc était posée sur une chaise ; la bonne l’ouvrit. Sophie aperçut la tête blonde et frisée d’une jolie poupée de cire ; elle poussa un cri de joie et voulut saisir la poupée, qui était encore couverte d’un papier d’emballage."
+      ]
+    },
+    {
+      "id": "p00008",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "la bonne."
+      ]
+    },
+    {
+      "id": "p00009",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Prenez garde ! ne tirez pas encore ; vous allez tout casser. La poupée tient par des cordons."
+      ]
+    },
+    {
+      "id": "p00010",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00011",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Cassez-les, arrachez-les ; vite, ma bonne, que j’aie ma poupée."
+      ]
+    },
+    {
+      "id": "p00012",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "La bonne, au lieu de tirer et d’arracher, prit ses ciseaux, coupa les cordons, enleva les papiers, et Sophie put prendre la plus jolie poupée qu’elle eût jamais vue. Les joues étaient roses avec de petites fossettes ; les yeux bleus et brillants ; le cou, la poitrine, les bras en cire, charmants et potelés. La toilette était très simple : une robe de percale festonnée, une ceinture bleue, des bas de coton et des brodequins noirs en peau vernie."
+      ]
+    },
+    {
+      "id": "p00013",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Sophie l’embrassa plus de vingt fois, et, la tenant dans ses bras, elle se mit à sauter et à danser. Son cousin Paul, qui avait cinq ans, et qui était en visite chez Sophie, accourut aux cris de joie qu’elle poussait."
+      ]
+    },
+    {
+      "id": "p00014",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "« Paul, regarde quelle jolie poupée m’a envoyée papa ! s’écria Sophie."
+      ]
+    },
+    {
+      "id": "p00015",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00016",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Donne-la-moi, que je la voie mieux."
+      ]
+    },
+    {
+      "id": "p00017",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00018",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Non, tu la casserais."
+      ]
+    },
+    {
+      "id": "p00019",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00020",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Je t’assure que j’y prendrai bien garde ; je te la rendrai tout de suite. »"
+      ]
+    },
+    {
+      "id": "p00021",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Sophie donna la poupée à son cousin, en lui recommandant encore de prendre bien garde de la faire tomber. Paul la retourna, la regarda de tous les côtés, puis la remit à Sophie en secouant la tête."
+      ]
+    },
+    {
+      "id": "p00022",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00023",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Pourquoi secoues-tu la tête ?"
+      ]
+    },
+    {
+      "id": "p00024",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00025",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Parce que cette poupée n’est pas solide ; je crains que tu ne la casses."
+      ]
+    },
+    {
+      "id": "p00026",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00027",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Oh ! sois tranquille, je vais la soigner tant, tant que je ne la casserai jamais. Je vais demander à maman d’inviter Camille et Madeleine à déjeuner avec nous, pour leur faire voir ma jolie poupée."
+      ]
+    },
+    {
+      "id": "p00028",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00029",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Elles te la casseront."
+      ]
+    },
+    {
+      "id": "p00030",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00031",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Non, elles sont trop bonnes pour me faire de la peine en cassant ma pauvre poupée."
+      ]
+    },
+    {
+      "id": "p00032",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Le lendemain, Sophie peigna et habilla sa poupée, parce que ses amies devaient venir. En l’habillant, elle la trouva pâle. « Peut-être, dit-elle, a-t-elle froid, ses pieds sont glacés. Je vais la mettre un peu au soleil pour que mes amies voient que j’en ai bien soin et que je la tiens bien chaudement. » Sophie alla porter la poupée au soleil sur la fenêtre du salon."
+      ]
+    },
+    {
+      "id": "p00033",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "« Que fais-tu à la fenêtre, Sophie ? lui demanda sa maman."
+      ]
+    },
+    {
+      "id": "p00034",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00035",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Je veux réchauffer ma poupée, maman ; elle a très froid."
+      ]
+    },
+    {
+      "id": "p00036",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "la maman."
+      ]
+    },
+    {
+      "id": "p00037",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Prends garde, tu vas la faire fondre."
+      ]
+    },
+    {
+      "id": "p00038",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00039",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Oh non ! maman, il n’y a pas de danger : elle est dure comme du bois."
+      ]
+    },
+    {
+      "id": "p00040",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "la maman."
+      ]
+    },
+    {
+      "id": "p00041",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Mais la chaleur la rendra molle ; il lui arrivera quelque malheur, je t’en préviens. »"
+      ]
+    },
+    {
+      "id": "p00042",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Sophie ne voulut pas croire sa maman, elle mit la poupée étendue tout de son long au soleil, qui était brûlant."
+      ]
+    },
+    {
+      "id": "p00043",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Au même instant elle entendit le bruit d’une voiture : c’étaient ses amies qui arrivaient. Elle courut au-devant d’elles ; Paul les avait attendues sur le perron ; elles entrèrent au salon en courant et parlant toutes à la fois. Malgré leur impatience de voir la poupée, elles commencèrent par dire bonjour à Mme de Réan, maman de Sophie ; elles allèrent ensuite à Sophie, qui tenait sa poupée et la regardait d’un air consterné."
+      ]
+    },
+    {
+      "id": "p00044",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madeleine, regardant la poupée."
+      ]
+    },
+    {
+      "id": "p00045",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "La poupée est aveugle, elle n’a pas d’yeux."
+      ]
+    },
+    {
+      "id": "p00046",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "camille."
+      ]
+    },
+    {
+      "id": "p00047",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Quel dommage ! comme elle est jolie !"
+      ]
+    },
+    {
+      "id": "p00048",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madeleine."
+      ]
+    },
+    {
+      "id": "p00049",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Mais comment est-elle devenue aveugle ! Elle devait avoir des yeux."
+      ]
+    },
+    {
+      "id": "p00050",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Sophie ne disait rien ; elle regardait la poupée et pleurait."
+      ]
+    },
+    {
+      "id": "p00051",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madame de réan."
+      ]
+    },
+    {
+      "id": "p00052",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Je t’avais dit, Sophie, qu’il arriverait un malheur à ta poupée si tu t’obstinais à la mettre au soleil. Heureusement que la figure et les bras n’ont pas eu le temps de fondre. Voyons, ne pleure pas ; je suis très habile médecin, je pourrai peut-être lui rendre ses yeux."
+      ]
+    },
+    {
+      "id": "p00053",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie, pleurant."
+      ]
+    },
+    {
+      "id": "p00054",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "C’est impossible, maman, ils n’y sont plus."
+      ]
+    },
+    {
+      "id": "p00055",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Mme de Réan prit la poupée en souriant et la secoua un peu ; on entendit comme quelque chose qui roulait dans la tête. « Ce sont les yeux qui font le bruit que tu entends, dit Mme de Réan ; la cire a fondu autour des yeux, et ils sont tombés. Mais je tâcherai de les ravoir. Déshabillez la poupée, mes enfants, pendant que je préparerai mes instruments. »"
+      ]
+    },
+    {
+      "id": "p00056",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Aussitôt Paul et les trois petites filles se précipitèrent sur la poupée pour la déshabiller. Sophie ne pleurait plus ; elle attendait avec impatience ce qui allait arriver."
+      ]
+    },
+    {
+      "id": "p00057",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "La maman revint, prit ses ciseaux, détacha le corps cousu à la poitrine ; les yeux, qui étaient dans la tête, tombèrent sur ses genoux ; elle les prit avec des pinces, les replaça où ils devaient être, et, pour les empêcher de tomber encore, elle coula dans la tête, et sur la place où étaient les yeux, de la cire fondue qu’elle avait apportée dans une petite casserole ; elle attendit quelques instants que la cire fût refroidie, et puis elle recousit le corps à la tête."
+      ]
+    },
+    {
+      "id": "p00058",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Les petites n’avaient pas bougé. Sophie regardait avec crainte toutes ces opérations, elle avait peur que ce ne fût pas bien ; mais, quand elle vit sa poupée raccommodée et aussi jolie qu’auparavant, elle sauta au cou de sa maman et l’embrassa dix fois."
+      ]
+    },
+    {
+      "id": "p00059",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "« Merci, ma chère maman, disait-elle, merci : une autre fois je vous écouterai, bien sûr. »"
+      ]
+    },
+    {
+      "id": "p00060",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "On rhabilla bien vite la poupée, on l’assit sur un petit fauteuil et on l’emmena promener en triomphe en chantant :"
+      ]
+    },
+    {
+      "id": "p00061",
+      "page": 0,
+      "kind": "verse",
+      "centered": true,
+      "lines": [
+        "Vive maman !",
+        "De baisers je la mange.",
+        "Vive maman !",
+        "Elle est notre bon ange."
+      ]
+    },
+    {
+      "id": "p00062",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "La poupée vécut très longtemps bien soignée, bien aimée ; mais petit à petit elle perdit ses charmes, voici comment."
+      ]
+    },
+    {
+      "id": "p00063",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Un jour, Sophie pensa qu’il était bon de laver les poupées, puisqu’on lavait les enfants ; elle prit de l’eau, une éponge, du savon, et se mit à"
+      ]
+    },
+    {
+      "id": "p00064",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "Les yeux, qui étaient dans la tête, tombèrent sur ses genoux."
+      ]
+    },
+    {
+      "id": "p00065",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "débarbouiller sa poupée ; elle la débarbouilla si bien, qu’elle lui enleva toutes ses couleurs : les joues et les lèvres devinrent pâles comme si elle était malade, et restèrent toujours sans couleur. Sophie pleura, mais la poupée resta pâle."
+      ]
+    },
+    {
+      "id": "p00066",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Un autre jour, Sophie pensa qu’il fallait lui"
+      ]
+    },
+    {
+      "id": "p00067",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "friser les cheveux ; elle lui mit donc des papillotes : elle les passa au fer chaud, pour que les cheveux fussent mieux frisés. Quand elle lui ôta ses papillotes, les cheveux restèrent dedans ; le fer était trop chaud, Sophie avait brûlé les cheveux de sa poupée, qui était chauve. Sophie pleura, mais la poupée resta chauve."
+      ]
+    },
+    {
+      "id": "p00068",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Un autre jour encore, Sophie, qui s’occupait beaucoup de l’éducation de sa poupée, voulut lui apprendre à faire des tours de force. Elle la suspendit par les bras à une ficelle ; la poupée, qui ne tenait pas bien, tomba et se cassa un bras. La maman essaya de la raccommoder ; mais, comme il manquait des morceaux, il fallut chauffer beaucoup la cire, et le bras resta plus court que l’autre. Sophie pleura, mais le bras resta plus court."
+      ]
+    },
+    {
+      "id": "p00069",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Une autre fois, Sophie songea qu’un bain de pieds serait très utile à sa poupée, puisque les grandes personnes en prenaient. Elle versa de l’eau bouillante dans un petit seau, y plongea les pieds de la poupée, et, quand elle la retira, les pieds s’étaient fondus, et étaient dans le seau. Sophie pleura, mais la poupée resta sans jambes."
+      ]
+    },
+    {
+      "id": "p00070",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Depuis tous ces malheurs, Sophie n’aimait plus sa poupée, qui était devenue affreuse, et dont ses amies se moquaient ; enfin, un dernier jour, Sophie voulut lui apprendre à grimper aux arbres ; elle la fit monter sur une branche, la fit asseoir ; mais la poupée, qui ne tenait pas bien, tomba : sa tête frappa contre des pierres et se cassa en cent morceaux. Sophie ne pleura pas, mais elle invita ses amies à venir enterrer sa poupée."
+      ]
+    },
+    {
+      "id": "p00071",
+      "page": 1,
+      "kind": "heading",
+      "lines": [
+        "XXII",
+        "LE DÉPART"
+      ]
+    },
+    {
+      "id": "p00072",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Paul, dit un jour Sophie, pourquoi ma tante d’Aubert et maman causent-elles toujours tout bas ? Maman pleure et ma tante aussi ; sais-tu pourquoi ?"
+      ]
+    },
+    {
+      "id": "p00073",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00074",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Non, je ne sais pas du tout ; pourtant j’ai entendu l’autre jour maman qui disait à ma tante : « Ce serait terrible d’abandonner nos parents, nos amis, notre pays » ; ma tante a répondu : « Surtout pour un pays comme l’Amérique. »"
+      ]
+    },
+    {
+      "id": "p00075",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00076",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Eh bien ! qu’est-ce que cela veut dire ?"
+      ]
+    },
+    {
+      "id": "p00077",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00078",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Je crois que cela veut dire que maman et ma tante veulent aller en Amérique."
+      ]
+    },
+    {
+      "id": "p00079",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00080",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Mais ce n’est pas du tout terrible ; au contraire, ce sera très amusant. Nous verrons des tortues en Amérique."
+      ]
+    },
+    {
+      "id": "p00081",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00082",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Et des oiseaux superbes ; des corbeaux rouges, orange, bleus, violets, roses, et pas comme nos affreux corbeaux noirs."
+      ]
+    },
+    {
+      "id": "p00083",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00084",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Et des perroquets et des oiseaux-mouches. Maman m’a dit qu’il y en avait beaucoup en Amérique."
+      ]
+    },
+    {
+      "id": "p00085",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00086",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Et puis des sauvages noirs, jaunes, rouges."
+      ]
+    },
+    {
+      "id": "p00087",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00088",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Oh ! pour les sauvages, j’en aurai peur ; ils nous mangeraient peut-être."
+      ]
+    },
+    {
+      "id": "p00089",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00090",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Mais nous n’irions pas demeurer chez eux ; nous les verrions seulement quand ils viendraient se promener dans les villes."
+      ]
+    },
+    {
+      "id": "p00091",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00092",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Mais pourquoi irions-nous en Amérique ? Nous sommes très bien ici."
+      ]
+    },
+    {
+      "id": "p00093",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00094",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Certainement. Je te vois très souvent, notre château est tout près du tien. Ce qui serait mieux encore, c’est que nous demeurions ensemble en Amérique. Oh ! alors, j’aimerais bien l’Amérique."
+      ]
+    },
+    {
+      "id": "p00095",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00096",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Tiens, voilà maman qui se promène avec ma tante ; elles pleurent encore ; cela me fait de la peine de les voir pleurer… Les voilà qui s’assoient sur le banc. Allons les consoler."
+      ]
+    },
+    {
+      "id": "p00097",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00098",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Mais comment les consolerons-nous ?"
+      ]
+    },
+    {
+      "id": "p00099",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00100",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Je n’en sais rien : mais essayons toujours. »"
+      ]
+    },
+    {
+      "id": "p00101",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Les enfants coururent à leurs mamans."
+      ]
+    },
+    {
+      "id": "p00102",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Chère maman, dit Sophie, pourquoi pleurez-vous ?"
+      ]
+    },
+    {
+      "id": "p00103",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madame de réan."
+      ]
+    },
+    {
+      "id": "p00104",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Pour quelque chose qui me fait de la peine, chère petite, et que tu ne peux comprendre."
+      ]
+    },
+    {
+      "id": "p00105",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00106",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Si fait, maman, je comprends très bien que cela vous fait de la peine d’aller en Amérique, parce que vous croyez que j’en serais très fâchée. D’abord, puisque ma tante et Paul viennent avec nous, nous serons très heureux. Ensuite, j’aime beaucoup l’Amérique, c’est un très joli pays. »"
+      ]
+    },
+    {
+      "id": "p00107",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Mme de Réan regarda d’abord sa sœur, Mme d’Aubert, d’un air étonné, et puis ne put s’empêcher de sourire quand Sophie parla de l’Amérique, qu’elle ne connaissait pas du tout."
+      ]
+    },
+    {
+      "id": "p00108",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madame de réan."
+      ]
+    },
+    {
+      "id": "p00109",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Qui t’a dit que nous allions en Amérique ? Et pourquoi crois-tu que ce soit cela qui nous donne du chagrin ?"
+      ]
+    },
+    {
+      "id": "p00110",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00111",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Oh ! ma tante, c’est que je vous ai entendue parler d’aller en Amérique, et vous pleuriez ; mais je vous assure que Sophie a raison et que nous serons très heureux en Amérique, si nous demeurons ensemble."
+      ]
+    },
+    {
+      "id": "p00112",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madame d’aubert."
+      ]
+    },
+    {
+      "id": "p00113",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Oui, mes chers enfants, vous avez deviné. Nous devons bien réellement aller en Amérique."
+      ]
+    },
+    {
+      "id": "p00114",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00115",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Et pourquoi donc, maman ?"
+      ]
+    },
+    {
+      "id": "p00116",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madame d’aubert."
+      ]
+    },
+    {
+      "id": "p00117",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Parce qu’un de nos amis, M. Fichini, qui vivait en Amérique, vient de mourir : il n’avait pas de parents, il était très riche ; il nous a laissé toute sa fortune. Ton père et celui de Sophie sont obligés d’aller en Amérique pour avoir cette fortune ; ta tante et moi, nous ne voulons pas les laisser partir seuls, et pourtant nous sommes tristes de quitter nos parents, nos amis, nos terres."
+      ]
+    },
+    {
+      "id": "p00118",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00119",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Mais ce ne sera pas pour toujours, n’est-ce pas ?"
+      ]
+    },
+    {
+      "id": "p00120",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madame de réan."
+      ]
+    },
+    {
+      "id": "p00121",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Non, mais pour un an ou deux, peut-être."
+      ]
+    },
+    {
+      "id": "p00122",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00123",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Eh bien, maman, il ne faut pas pleurer pour cela. Pensez donc que ma tante et Paul seront avec nous tout ce temps-là. Et puis, papa et mon oncle seront bien contents de ne plus être seuls."
+      ]
+    },
+    {
+      "id": "p00124",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Mme de Réan et Mme d’Aubert embrassèrent leurs enfants."
+      ]
+    },
+    {
+      "id": "p00125",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Ils ont pourtant raison, ces enfants ! dit-elle à sa sœur, nous serons ensemble, et deux ans seront bien vite passés. »"
+      ]
+    },
+    {
+      "id": "p00126",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Depuis ce jour elles ne pleurèrent plus."
+      ]
+    },
+    {
+      "id": "p00127",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Vois-tu, dit Sophie à Paul, que nous les avons consolées ! J’ai remarqué que les enfants consolent très facilement leurs mamans."
+      ]
+    },
+    {
+      "id": "p00128",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "— C’est parce qu’elles les aiment », répondit Paul."
+      ]
+    },
+    {
+      "id": "p00129",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Peu de jours après, les enfants allèrent avec leurs mamans faire une visite d’adieu à leurs amies, Camille et Madeleine de Fleurville, qui furent très étonnées d’apprendre que Sophie et Paul allaient partir pour l’Amérique."
+      ]
+    },
+    {
+      "id": "p00130",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Combien de temps y resterez-vous ? demanda Camille."
+      ]
+    },
+    {
+      "id": "p00131",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00132",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Deux ans, je crois. C’est si loin !"
+      ]
+    },
+    {
+      "id": "p00133",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00134",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Quand nous reviendrons, Sophie aura six ans et moi huit ans."
+      ]
+    },
+    {
+      "id": "p00135",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madeleine."
+      ]
+    },
+    {
+      "id": "p00136",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Et moi j’aurai huit ans aussi, et Camille neuf ans !"
+      ]
+    },
+    {
+      "id": "p00137",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00138",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Que tu seras vieille, Camille ! neuf ans !"
+      ]
+    },
+    {
+      "id": "p00139",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "camille."
+      ]
+    },
+    {
+      "id": "p00140",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Rapporte-nous de jolies choses d’Amérique, des choses curieuses."
+      ]
+    },
+    {
+      "id": "p00141",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00142",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Veux-tu que je te rapporte une tortue ?"
+      ]
+    },
+    {
+      "id": "p00143",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "madeleine."
+      ]
+    },
+    {
+      "id": "p00144",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Quelle horreur ! Une tortue ! c’est si bête et si laid ! »"
+      ]
+    },
+    {
+      "id": "p00145",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Paul ne peut s’empêcher de rire."
+      ]
+    },
+    {
+      "id": "p00146",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Pourquoi ris-tu, Paul ? demanda Camille."
+      ]
+    },
+    {
+      "id": "p00147",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00148",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "C’est parce que Sophie avait une tortue et qu’elle s’est fâchée un jour contre moi parce que je lui disais absolument ce que tu viens de dire."
+      ]
+    },
+    {
+      "id": "p00149",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "camille."
+      ]
+    },
+    {
+      "id": "p00150",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Et qu’est-elle devenue, cette tortue ?"
+      ]
+    },
+    {
+      "id": "p00151",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00152",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Elle est morte après un bain que nous lui avons fait prendre dans la mare."
+      ]
+    },
+    {
+      "id": "p00153",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "camille."
+      ]
+    },
+    {
+      "id": "p00154",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Pauvre bête ! Je regrette de ne l’avoir pas vue. »"
+      ]
+    },
+    {
+      "id": "p00155",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Sophie, qui n’aimait pas qu’on parlât de la tortue, proposa de cueillir des bouquets dans les champs : Camille leur offrit d’aller plutôt cueillir des fraises dans le bois. Ils acceptèrent tous avec plaisir et en trouvèrent beaucoup, qu’ils mangeaient à mesure qu’ils les trouvaient. Ils restèrent deux heures à s’amuser, après quoi il fallut se séparer. Sophie et Paul promirent de rapporter d’Amérique des fruits, des fleurs, des oiseaux-mouches, des perroquets. Sophie promit même d’apporter un petit sauvage, si on voulait bien lui en vendre un. Les jours suivants, ils continuèrent à faire des visites d’adieu, puis commencèrent les paquets. M. de Réan et M. d’Aubert attendaient à Paris leurs femmes et leurs enfants."
+      ]
+    },
+    {
+      "id": "p00156",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Le jour du départ fut un triste jour. Sophie et Paul même pleurèrent en quittant le château, les domestiques, les gens du village."
+      ]
+    },
+    {
+      "id": "p00157",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Peut-être, pensaient-ils, ne reviendrons-nous jamais ! »"
+      ]
+    },
+    {
+      "id": "p00158",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Tous ces pauvres gens avaient la même pensée, et tous étaient tristes."
+      ]
+    },
+    {
+      "id": "p00159",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Les mamans et les enfants montèrent dans une voiture attelée de quatre chevaux de poste ; les bonnes et les femmes de chambre suivaient, dans une calèche attelée de trois chevaux : il y avait un domestique sur chaque siège. Après s’être arrêtés une heure en route pour déjeuner, ils arrivèrent à Paris pour dîner. On ne devait rester à Paris que huit jours, afin d’acheter tout ce qui était nécessaire pour le voyage et pour le temps qu’on croyait passer en Amérique."
+      ]
+    },
+    {
+      "id": "p00160",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Pendant ces huit jours, les enfants s’amusèrent beaucoup. Ils allèrent avec leurs mamans se promener au Bois de Boulogne, aux Tuileries, au Jardin des Plantes ; ils allaient acheter toutes sortes de choses : des habits, des chapeaux, des souliers, des gants, des livres d’histoire, des joujoux, des provisions pour la route. Sophie avait envie de toutes les bêtes qu’elle voyait à vendre : elle demanda même à acheter la petite girafe du Jardin des Plantes. Paul avait envie de tous les livres, de toutes les images. On leur acheta à chacun un petit sac de voyage pour leurs affaires de toilette, leurs provisions de la journée et leurs joujoux, comme dominos, cartes, jonchets, etc."
+      ]
+    },
+    {
+      "id": "p00161",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Enfin arriva le jour tant désiré du départ pour le Havre, port où ils devaient monter sur le navire qui les menait en Amérique. Ils surent, en arrivant au Havre, que leur navire, la Sibylle, ne devait partir que dans trois jours. On profita de ces trois jours pour se promener dans la ville : le bruit, le mouvement des rues, les bassins pleins de vaisseaux, les quais couverts de marchands, de perroquets, de singes, de toutes sortes de choses venant d’Amérique, amusaient beaucoup les enfants. Si Mme de Réan avait écouté Sophie, elle lui aurait acheté une dizaine de singes, autant de perroquets, de perruches, etc. Mais elle refusa tout, malgré les prières de Sophie."
+      ]
+    },
+    {
+      "id": "p00162",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Ces trois jours passèrent comme avaient passé les huit jours à Paris, comme avaient passé les quatre années de la vie de Sophie, les six années de celle de Paul : ils passèrent pour ne plus revenir. Mme de Réan et Mme d’Aubert pleuraient de quitter leur chère et belle France : M. de Réan et M. d’Aubert étaient tristes et cherchaient à consoler leurs femmes en leur promettant de les ramener le plus tôt possible. Sophie et Paul étaient enchantés : leur seul chagrin était de voir pleurer leurs mamans. Ils entrèrent dans le navire qui devait les emporter si loin, au milieu des orages et des dangers de la mer. Quelques heures après, ils étaient établis dans leurs cabines, qui étaient de petites chambres contenant chacune deux lits, leurs malles et les choses nécessaires pour la toilette. Sophie coucha avec Mme de Réan, Paul avec Mme d’Aubert, les deux papas ensemble. Ils mangeaient tous à la"
+      ]
+    },
+    {
+      "id": "p00163",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "table du capitaine, qui aimait beaucoup Sophie : elle lui rappelait Marguerite, qui restait en France. Le capitaine jouait souvent avec Paul et Sophie : il leur expliquait tout ce qui les étonnait dans le vaisseau, comment il marchait sur l’eau, comment on l’aidait à avancer en ouvrant les voiles, et bien d’autres choses encore."
+      ]
+    },
+    {
+      "id": "p00164",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Paul disait toujours :"
+      ]
+    },
+    {
+      "id": "p00165",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "« Je serai marin quand je serai grand : je voyagerai avec le capitaine."
+      ]
+    },
+    {
+      "id": "p00166",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "— Pas du tout, répondait Sophie ; je ne veux pas que tu sois marin : tu resteras toujours avec moi."
+      ]
+    },
+    {
+      "id": "p00167",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00168",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Pourquoi ne reviendrais-tu pas avec moi sur le vaisseau du capitaine ?"
+      ]
+    },
+    {
+      "id": "p00169",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "sophie."
+      ]
+    },
+    {
+      "id": "p00170",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Parce que je ne veux pas quitter maman : je resterai toujours avec elle, et toi, tu resteras avec moi, entends-tu ?"
+      ]
+    },
+    {
+      "id": "p00171",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "paul."
+      ]
+    },
+    {
+      "id": "p00172",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "J’entends. Je resterai, puisque tu le veux. »"
+      ]
+    },
+    {
+      "id": "p00173",
+      "page": 1,
+      "kind": "prose",
+      "lines": [
+        "Le voyage fut long : il dura bien des jours. Si vous désirez savoir ce que devint Sophie, demandez à vos mamans de vous faire lire les Petites filles modèles, où vous retrouverez Sophie. Si vous voulez savoir ce qu’est devenu Paul, vous le saurez en lisant les Vacances, où vous le retrouverez."
+      ]
+    },
+    {
+      "id": "p00174",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "fin"
+      ]
+    }
+  ]
+}

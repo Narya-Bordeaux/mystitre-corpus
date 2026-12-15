@@ -1,0 +1,56 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-malheurs-de-sophie",
+  "title": "Les Malheurs de Sophie",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Les Malheurs de Sophie, d'après fr.wikisource (chapitres 1 et 22, les deux bouts) ; édition non indiquée",
+    "pages": [
+      {
+        "title": "Les Malheurs de Sophie/1",
+        "revisionId": 2074745
+      },
+      {
+        "title": "Les Malheurs de Sophie/22",
+        "revisionId": 2075553
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "709ba99d4ff103d33a5f1ddcda5346bb6bef60756f13a5f4c39434b6cba767f5"
+  },
+  "titleMasks": [
+    "Malheurs de Sophie",
+    "Sophie"
+  ],
+  "createdOn": "2026-12-15",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00004.s1",
+      "p00006.s1",
+      "p00007.s1"
+    ],
+    "french": "« Ma bonne, ma bonne, dit un jour [TITRE] en accourant dans sa chambre, venez vite ouvrir une caisse que papa m’a envoyée de Paris ; je crois que c’est une poupée de cire, car il m’en a promis une.\nOù est la caisse ?\nDans l’antichambre : venez vite, ma bonne, je vous en supplie. »\nLa bonne posa son ouvrage et suivit [TITRE] à l’antichambre.",
+    "original": "« Ma bonne, ma bonne, dit un jour Sophie en accourant dans sa chambre, venez vite ouvrir une caisse que papa m’a envoyée de Paris ; je crois que c’est une poupée de cire, car il m’en a promis une.\nOù est la caisse ?\nDans l’antichambre : venez vite, ma bonne, je vous en supplie. »\nLa bonne posa son ouvrage et suivit Sophie à l’antichambre.",
+    "length": 340,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00172.s2",
+      "p00173.s1",
+      "p00173.s2",
+      "p00173.s3"
+    ],
+    "french": "Je resterai, puisque tu le veux. »\nLe voyage fut long : il dura bien des jours. Si vous désirez savoir ce que devint [TITRE], demandez à vos mamans de vous faire lire les Petites filles modèles, où vous retrouverez [TITRE]. Si vous voulez savoir ce qu’est devenu Paul, vous le saurez en lisant les Vacances, où vous le retrouverez.",
+    "original": "Je resterai, puisque tu le veux. »\nLe voyage fut long : il dura bien des jours. Si vous désirez savoir ce que devint Sophie, demandez à vos mamans de vous faire lire les Petites filles modèles, où vous retrouverez Sophie. Si vous voulez savoir ce qu’est devenu Paul, vous le saurez en lisant les Vacances, où vous le retrouverez.",
+    "length": 329,
+    "truncated": false
+  }
+}
