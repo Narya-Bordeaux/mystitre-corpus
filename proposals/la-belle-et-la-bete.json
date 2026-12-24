@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-belle-et-la-bete",
+  "title": "La Belle et la Bête",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Contes moraux pour l'instruction de la jeunesse, 1806 (d'après la page de renvoi de Wikisource)",
+    "pages": [
+      {
+        "title": "Contes moraux pour l’instruction de la jeunesse/La Belle et la Bête",
+        "revisionId": 13172823
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "441146a6395e0056c0bbab243884e40286b6f72431b721100f62c54089e28bc0"
+  },
+  "titleMasks": [
+    "Belle"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2",
+      "p00003.s3"
+    ],
+    "french": "Il y avait une fois un marchand qui était extrêmement riche. Il avait six enfans, trois garçons et trois filles ; et, comme ce marchand était un homme d’esprit, il n’épargna rien pour l’éducation de ses enfants, et leur donna toutes sortes de maîtres. Ses filles étaient très-belles ; mais la cadette, sur-tout, se faisait admirer, et on ne l’appelait, quand elle était petite, que La [TITRE] enfant ; en sorte que le nom lui en resta ; ce qui donna beaucoup de jalousie à ses sœurs.",
+    "original": "Il y avait une fois un marchand qui était extrêmement riche. Il avait six enfans, trois garçons et trois filles ; et, comme ce marchand était un homme d’esprit, il n’épargna rien pour l’éducation de ses enfants, et leur donna toutes sortes de maîtres. Ses filles étaient très-belles ; mais la cadette, sur-tout, se faisait admirer, et on ne l’appelait, quand elle était petite, que La belle enfant ; en sorte que le nom lui en resta ; ce qui donna beaucoup de jalousie à ses sœurs.",
+    "length": 481,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00012.s37",
+      "p00012.s38",
+      "p00012.s39"
+    ],
+    "french": "On se corrige de l’orgueil, de la colère, de la gourmandise et de la paresse : mais c’est une espèce de miracle que la conversion d’un cœur méchant et envieux. Dans le moment, la fée donna un coup de baguette qui transporta tous ceux qui étaient dans cette salle, dans le royaume du prince. Ses sujets le virent avec joie, et il épousa la [TITRE] qui vécut avec lui fort long-tems, et dans un bonheur parfait, parce qu’il était fondé sur la vertu.",
+    "original": "On se corrige de l’orgueil, de la colère, de la gourmandise et de la paresse : mais c’est une espèce de miracle que la conversion d’un cœur méchant et envieux. Dans le moment, la fée donna un coup de baguette qui transporta tous ceux qui étaient dans cette salle, dans le royaume du prince. Ses sujets le virent avec joie, et il épousa la Belle qui vécut avec lui fort long-tems, et dans un bonheur parfait, parce qu’il était fondé sur la vertu.",
+    "length": 445,
+    "truncated": false
+  }
+}

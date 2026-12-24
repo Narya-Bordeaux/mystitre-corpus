@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-dernier-homme",
+  "title": "Le Dernier Homme",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "The Last Man, seconde édition (volume 1 chapitre 1 et volume 3 chapitre 10)",
+    "pages": [
+      {
+        "title": "The Last Man (Shelley), Second Edition/Volume 1/Chapter 1",
+        "revisionId": 12248456
+      },
+      {
+        "title": "The Last Man (Shelley), Second Edition/Volume 3/Chapter 10",
+        "revisionId": 12490768
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "198e636d10c91ae3fb1bf301c0cdf0e0dc7bf4cc4310a47acb3fd80c5076a948"
+  },
+  "titleMasks": [
+    "dernier homme"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1"
+    ],
+    "french": "Je suis natif d’un recoin entouré par la mer, d’une terre ombragée de nuages qui, lorsque la surface du globe, avec son océan sans rivages et ses continents sans chemins, se présente à mon esprit, n’apparaît que comme un point négligeable dans l’immensité du tout ; et qui pourtant, pesée dans la balance de la puissance intellectuelle, l’emportait de loin sur des pays plus étendus et plus peuplés.",
+    "original": "I am the native of a sea-surrounded nook, a cloud-enshadowed land, which, when the surface of the globe, with its shoreless ocean and trackless continents, presents itself to my mind, appears only as an inconsiderable speck in the immense whole; and yet, when balanced in the scale of mental power, far outweighed countries of larger extent and more numerous population.",
+    "length": 399,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00076.s8",
+      "p00076.s9"
+    ],
+    "french": "Je contemplerai toute la diversité des visages que peuvent prendre les éléments ; je lirai un heureux présage dans l’arc-en-ciel, une menace dans la nuée, en toute chose quelque leçon ou quelque souvenir cher à mon cœur. Ainsi, le long des rivages de la terre désertée, tandis que le soleil sera haut et que la lune croîtra ou décroîtra, les anges, les esprits des morts et l’œil toujours ouvert de l’Être suprême contempleront la frêle barque qui porte Verney, le [TITRE].",
+    "original": "I shall witness all the variety of appearance, that the elements can assume—I shall read fair augury in the rainbow—menace in the cloud—some lesson or record dear to my heart in everything. Thus around the shores of deserted earth, while the sun is high, and the moon waxes or wanes, angels, the spirits of the dead, and the ever-open eye of the Supreme, will behold the tiny bark, freighted with Verney—the last man.",
+    "length": 479,
+    "truncated": false
+  }
+}

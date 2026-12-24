@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "bookId": "corinne-ou-litalie",
+  "title": "Corinne ou l'Italie",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "La librairie stéréotype, Paris, 1807 (livres I et XX seuls)",
+  "pages": [
+    {
+      "title": "Corinne ou l’Italie/Livre I",
+      "revisionId": 6781398
+    },
+    {
+      "title": "Corinne ou l’Italie/Livre XX",
+      "revisionId": 6781386
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "53ca33fdf6651fb77911992a8804bb1c699b97520e38019796bb5539b61b1367",
+  "bodyStart": {
+    "id": "p00004",
+    "textPrefix": "OSWALD lord Nelvil, pair d’Écosse, partit d’Edimbourg pour s"
+  },
+  "bodyEnd": {
+    "id": "p00111",
+    "textPrefix": "Que devint Oswald ? Il fut dans un tel égarement, qu’on crai"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titres de livre et de chapitre, « FIN DU DEUXIÈME ET DERNIER VOLUME »."
+  ],
+  "titleMasks": [
+    "Corinne",
+    "Italie"
+  ],
+  "readingOptions": []
+}

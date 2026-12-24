@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "bookId": "dred",
+  "title": "Dred",
+  "host": "declared",
+  "sourceLanguage": "en",
+  "edition": "Projet Gutenberg, ebook 55012 (début du chapitre I et fin du chapitre LVII)",
+  "pages": [
+    {
+      "title": "début",
+      "revisionId": 0
+    },
+    {
+      "title": "fin",
+      "revisionId": 0
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "739b66dee2ed7f9333ca99958d2502aa8a9f3631b398be426a1784aa1b780d50",
+  "bodyStart": {
+    "id": "p00001",
+    "textPrefix": "\"Bills, Harry?--Yes.--Dear me, where are they?--There!--No. "
+  },
+  "bodyEnd": {
+    "id": "p00016",
+    "textPrefix": "Nor shall we dilate on the yet brighter glories of the cotta"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Texte déclaré (Gutenberg) : début du chapitre I et fin du chapitre LVII. Titres, note de bas de page et appendices non copiés."
+  ],
+  "titleMasks": [],
+  "readingOptions": [],
+  "declaredSource": {
+    "url": "https://www.gutenberg.org/ebooks/55012",
+    "copiedOn": "2026-12-24",
+    "declaredBy": "utilisateur",
+    "wrappedProse": true
+  }
+}

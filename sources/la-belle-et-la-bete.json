@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-belle-et-la-bete",
+  "title": "La Belle et la Bête",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Contes moraux pour l'instruction de la jeunesse, 1806 (d'après la page de renvoi de Wikisource)",
+  "pages": [
+    {
+      "title": "Contes moraux pour l’instruction de la jeunesse/La Belle et la Bête",
+      "revisionId": 13172823
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "441146a6395e0056c0bbab243884e40286b6f72431b721100f62c54089e28bc0",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Il y avait une fois un marchand qui était extrêmement riche."
+  },
+  "bodyEnd": {
+    "id": "p00012",
+    "textPrefix": "Cependant Belle se reprochait le chagrin qu’elle allait donn"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre et mention « CONTE. »."
+  ],
+  "titleMasks": [
+    "Belle"
+  ],
+  "readingOptions": []
+}

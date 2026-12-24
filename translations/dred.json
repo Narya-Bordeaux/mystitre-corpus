@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "bookId": "dred",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "739b66dee2ed7f9333ca99958d2502aa8a9f3631b398be426a1784aa1b780d50",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00001.s1",
+      "original": "\"Bills, Harry?--Yes.--Dear me, where are they?--There!--No.",
+      "translation": "« Des factures, Harry ? — Oui. — Mon Dieu, où sont-elles ? — Là ! — Non."
+    },
+    {
+      "id": "p00001.s2",
+      "original": "Here?--Oh, look!--What do you think of this scarf?",
+      "translation": "Ici ? — Oh, regardez ! — Que dites-vous de cette écharpe ?"
+    },
+    {
+      "id": "p00001.s3",
+      "original": "Isn't it lovely?\"",
+      "translation": "N’est-elle pas ravissante ? »"
+    },
+    {
+      "id": "p00002.s1",
+      "original": "\"Yes, Miss Nina, beautiful--but\"--\n\"Oh, those bills!--Yes--well, here goes--here--perhaps in this box.",
+      "translation": "« Oui, miss Nina, très belle, mais… »\n« Oh, ces factures ! — Oui — eh bien, voyons — voyons — peut-être dans cette boîte."
+    },
+    {
+      "id": "p00003.s1",
+      "original": "No--that's my opera-hat.",
+      "translation": "Non, ça, c’est mon chapeau d’opéra."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "By the bye, what do you think of that?",
+      "translation": "À propos, que pensez-vous de cela ?"
+    },
+    {
+      "id": "p00003.s3",
+      "original": "Isn't that bunch of silver wheat lovely?",
+      "translation": "Ce bouquet de blé d’argent n’est-il pas ravissant ?"
+    },
+    {
+      "id": "p00003.s4",
+      "original": "Stop a bit--you shall see it on me.\"",
+      "translation": "Attendez un instant : vous allez le voir sur moi. »"
+    },
+    {
+      "id": "p00004.s1",
+      "original": "And, with these words, the slight little figure sprang up as if it had wings, and, humming a waltzing-tune, skimmed across the room to a looking-glass, and placed the jaunty little cap on the gay little head, and then, turning a pirouette on one toe, said, \"There, now!\"",
+      "translation": "Et, sur ces mots, la petite silhouette menue bondit comme si elle avait des ailes et, fredonnant un air de valse, traversa la pièce en frôlant à peine le sol jusqu’à un miroir, posa la coquette petite coiffure sur sa joyeuse petite tête, puis, pirouettant sur une pointe, dit : « Et voilà ! »"
+    },
+    {
+      "id": "p00005.s1",
+      "original": "\"There, now!\"",
+      "translation": "« Et voilà ! »"
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00015.s1",
+      "original": "We shall not detain our readers with minute descriptions of how the day was spent: how Teddy came home from college a tall, handsome fellow, and rattled over Latin and Greek sentences in Tiff's delighted ears, who considered his learning as, without doubt, the eighth wonder of the world; nor how George Russel came with him, a handsome senior, just graduated; nor how Fanny blushed and trembled when she told her guardian her little secret, and, like other ladies, asked advice after she had made up her mind.",
+      "translation": "Nous ne retiendrons pas nos lecteurs par le menu récit de la façon dont la journée se passa : comment Teddy revint du collège grand et beau garçon, et débita des phrases de latin et de grec aux oreilles ravies de Tiff, qui tenait son savoir pour la huitième merveille du monde, sans aucun doute ; ni comment George Russel vint avec lui, un bel étudiant de dernière année, tout juste diplômé ; ni comment Fanny rougit et trembla en confiant à son tuteur son petit secret et, comme d’autres dames, lui demanda conseil après avoir pris sa décision."
+    },
+    {
+      "id": "p00016.s1",
+      "original": "Nor shall we dilate on the yet brighter glories of the cottage three months after, when Clayton, and Anne, and Livy Ray, were all at the wedding, and Tiff became three and four times blessed in this brilliant consummation of his hopes.",
+      "translation": "Et nous ne nous étendrons pas non plus sur les splendeurs plus éclatantes encore de la chaumière trois mois plus tard, quand Clayton, Anne et Livy Ray furent tous à la noce, et que Tiff fut trois et quatre fois béni par ce brillant accomplissement de ses espérances."
+    },
+    {
+      "id": "p00016.s2",
+      "original": "The last time we saw him he was walking forth in magnificence, his gold spectacles set conspicuously astride of his nose, trundling a little wicker wagon, which cradled a fair, pearly little Miss Fanny, whom he informed all beholders was \"de very sperit of de Peytons.\"",
+      "translation": "La dernière fois que nous le vîmes, il s’avançait avec magnificence, ses lunettes d’or posées bien en vue à cheval sur son nez, poussant une petite voiture d’osier qui berçait une jolie petite miss Fanny au teint de perle, dont il informait tous ceux qui la regardaient qu’elle était « le portrait tout craché des Peyton »."
+    }
+  ]
+}

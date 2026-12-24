@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-merveilleux-voyage-de-nils-holgersson",
+  "title": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Traduction de Thekla Hammar, Paris, 1912 (chapitres I et XXXVI)",
+  "pages": [
+    {
+      "title": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède/Chapitre I",
+      "revisionId": 14302072
+    },
+    {
+      "title": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède/Chapitre XXXVI",
+      "revisionId": 14326520
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "6c9cd67cfcd778baae3d4ca511b82c498a2982ebb6e2d13c50e780c34319ffed",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Il était une fois un gamin d’environ quatorze ans, grand, dé"
+  },
+  "bodyEnd": {
+    "id": "p00264",
+    "textPrefix": "Mais leur triangle était en ordre parfait, les intervalles é"
+  },
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "sv",
+    "translator": "Thekla Hammar",
+    "translationYear": 1912,
+    "translatorDeathYear": 1953,
+    "translatorDeathYearSource": "https://fr.wikisource.org/w/index.php?title=Auteur:Thekla_Hammar&oldid=13900333",
+    "publicDomainBasis": "translatorDeathYear"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre de chapitre, date « Dimanche, 20 mars. » et « Fin ». Traduction abrégée (36 chapitres) mais début et fin complets."
+  ],
+  "titleMasks": [
+    "Nils Holgersson",
+    "Nils",
+    "Holgersson"
+  ],
+  "readingOptions": []
+}

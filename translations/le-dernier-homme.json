@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-dernier-homme",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "198e636d10c91ae3fb1bf301c0cdf0e0dc7bf4cc4310a47acb3fd80c5076a948",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "I am the native of a sea-surrounded nook, a cloud-enshadowed land, which, when the surface of the globe, with its shoreless ocean and trackless continents, presents itself to my mind, appears only as an inconsiderable speck in the immense whole; and yet, when balanced in the scale of mental power, far outweighed countries of larger extent and more numerous population.",
+      "translation": "Je suis natif d’un recoin entouré par la mer, d’une terre ombragée de nuages qui, lorsque la surface du globe, avec son océan sans rivages et ses continents sans chemins, se présente à mon esprit, n’apparaît que comme un point négligeable dans l’immensité du tout ; et qui pourtant, pesée dans la balance de la puissance intellectuelle, l’emportait de loin sur des pays plus étendus et plus peuplés."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "So true it is, that man's mind alone was the creator of all that was good or great to man, and that Nature herself was only his first minister.",
+      "translation": "Tant il est vrai que l’esprit de l’homme fut seul le créateur de tout ce qui fut bon ou grand pour l’homme, et que la Nature elle-même n’était que son premier ministre."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "England, seated far north in the turbid sea, now visits my dreams in the semblance of a vast and well-manned ship, which mastered the winds and rode proudly over the waves.",
+      "translation": "L’Angleterre, assise loin au nord dans la mer trouble, visite à présent mes rêves sous l’apparence d’un vaste navire bien équipé, qui maîtrisait les vents et voguait fièrement sur les vagues."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00076.s5",
+      "original": "I form no expectation of alteration for the better; but the monotonous present is intolerable to me.",
+      "translation": "Je n’attends aucun changement en mieux ; mais la monotonie du présent m’est intolérable."
+    },
+    {
+      "id": "p00076.s6",
+      "original": "Neither hope nor joy are my pilots—restless despair and fierce desire of change lead me on.",
+      "translation": "Ni l’espoir ni la joie ne sont mes pilotes : un désespoir sans repos et un âpre désir de changement me poussent."
+    },
+    {
+      "id": "p00076.s7",
+      "original": "I long to grapple with danger, to be excited by fear, to have some task, however slight or voluntary, for each day's fulfilment.",
+      "translation": "J’aspire à me mesurer au danger, à être stimulé par la peur, à avoir quelque tâche, si légère ou volontaire soit-elle, à accomplir chaque jour."
+    },
+    {
+      "id": "p00076.s8",
+      "original": "I shall witness all the variety of appearance, that the elements can assume—I shall read fair augury in the rainbow—menace in the cloud—some lesson or record dear to my heart in everything.",
+      "translation": "Je contemplerai toute la diversité des visages que peuvent prendre les éléments ; je lirai un heureux présage dans l’arc-en-ciel, une menace dans la nuée, en toute chose quelque leçon ou quelque souvenir cher à mon cœur."
+    },
+    {
+      "id": "p00076.s9",
+      "original": "Thus around the shores of deserted earth, while the sun is high, and the moon waxes or wanes, angels, the spirits of the dead, and the ever-open eye of the Supreme, will behold the tiny bark, freighted with Verney—the last man.",
+      "translation": "Ainsi, le long des rivages de la terre désertée, tandis que le soleil sera haut et que la lune croîtra ou décroîtra, les anges, les esprits des morts et l’œil toujours ouvert de l’Être suprême contempleront la frêle barque qui porte Verney, le dernier homme."
+    }
+  ]
+}

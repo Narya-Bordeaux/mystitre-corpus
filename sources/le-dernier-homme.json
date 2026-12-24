@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-dernier-homme",
+  "title": "Le Dernier Homme",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "The Last Man, seconde édition (volume 1 chapitre 1 et volume 3 chapitre 10)",
+  "pages": [
+    {
+      "title": "The Last Man (Shelley), Second Edition/Volume 1/Chapter 1",
+      "revisionId": 12248456
+    },
+    {
+      "title": "The Last Man (Shelley), Second Edition/Volume 3/Chapter 10",
+      "revisionId": 12490768
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "198e636d10c91ae3fb1bf301c0cdf0e0dc7bf4cc4310a47acb3fd80c5076a948",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "I am the native of a sea-surrounded nook, a cloud-enshadowed"
+  },
+  "bodyEnd": {
+    "id": "p00076",
+    "textPrefix": "These are wild dreams. Yet since, now a week ago, they came "
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre, numéro de chapitre, « THE END. » et annonces de l'éditeur. L'introduction de l'autrice (préface) n'est pas prise."
+  ],
+  "titleMasks": [
+    "dernier homme"
+  ],
+  "readingOptions": []
+}

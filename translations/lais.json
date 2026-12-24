@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "bookId": "lais",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "9311a4951e1ef5db88be0a720208d4e40e2e24d23df3057caf4ba74777f78499",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00002.s1",
+      "original": "Qui Deus a duné esciënce\ne de parler bone eloquence,\nne s’en deit taisir ne celer,\nainz se deit voluntiers mustrer.",
+      "translation": "Celui à qui Dieu a donné le savoir\net le don de bien parler\nne doit ni se taire ni se cacher,\nmais doit se montrer volontiers."
+    },
+    {
+      "id": "p00002.s2",
+      "original": "Quant un granz biens est mult oïz,\ndunc a primes est il fluriz,\ne quant loëz est de plusurs,\ndunc a espandues ses flurs.",
+      "translation": "Quand un grand bien est largement entendu,\nalors seulement il fleurit,\net quand beaucoup le louent,\nalors ses fleurs se sont épanouies."
+    },
+    {
+      "id": "p00002.s3",
+      "original": "Custume fu as anciëns,\nceo testimonie Preciëns,\nes livres que jadis faiseient\nassez oscurement diseient\npur cels ki a venir esteient\ne ki apendre les deveient,\nque peüssent gloser la letre\ne de lur sen le surplus metre.",
+      "translation": "C’était la coutume des anciens,\nPriscien en témoigne,\ndans les livres qu’ils faisaient jadis,\nde s’exprimer assez obscurément\npour ceux qui devaient venir après eux\net les étudier,\nafin qu’ils puissent en gloser la lettre\net y ajouter le surplus de leur propre savoir."
+    },
+    {
+      "id": "p00002.s4",
+      "original": "Li philesophe le saveient,\ne par els meïsme entendeient,\ncum plus trespassereit de tens,\nplus serreient sutil de sens\ne plus se savreient guarder\nde ceo qu’i ert a trespasser.",
+      "translation": "Les philosophes le savaient,\net comprenaient par eux-mêmes\nque plus le temps passerait,\nplus les hommes auraient l’esprit subtil\net mieux ils sauraient se garder\nd’omettre ce qui s’y trouvait."
+    },
+    {
+      "id": "p00002.s5",
+      "original": "Ki de vice se vuelt defendre,\nestudiër deit e entendre\ne grevose oevre comencier ;\npar ceo s’en puet plus esloignier\ne de grant dolur delivrer.",
+      "translation": "Qui veut se défendre du vice\ndoit étudier, s’appliquer\net entreprendre une œuvre difficile ;\npar là, il peut s’en éloigner davantage\net se délivrer d’une grande douleur."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00047.s5",
+      "original": "Quant tut aveit apareillié,\nnen a puis guaires atargié :\nensemble od els se dune e rent\npur servir deu omnipotent.",
+      "translation": "Quand il eut tout préparé,\nil ne tarda plus guère :\nil se donna et se consacra avec eux\nau service du Dieu tout-puissant."
+    },
+    {
+      "id": "p00047.s6",
+      "original": "Ensemble od sa femme premiere\nmist sa femme que tant ot chiere.",
+      "translation": "Auprès de sa première femme,\nil plaça sa femme qu’il chérissait tant."
+    },
+    {
+      "id": "p00047.s7",
+      "original": "El la receut cum sa serur\ne mult li porta grant honur ;\nde deu servir l’amonesta\ne sun ordre li enseigna.",
+      "translation": "Celle-ci la reçut comme sa sœur\net lui témoigna de grands égards ;\nelle l’exhorta à servir Dieu\net lui enseigna sa règle."
+    },
+    {
+      "id": "p00047.s8",
+      "original": "Deu preiouent pur lur ami\nqu’il li feïst bone merci,\ne il pur eles repreiot.",
+      "translation": "Elles priaient Dieu pour leur ami,\nafin qu’il lui fît miséricorde,\net lui, à son tour, priait pour elles."
+    },
+    {
+      "id": "p00047.s9",
+      "original": "Ses messages lur enveiot\npur saveir cument lur estot,\ncum chescune se cunfortot.",
+      "translation": "Il leur envoyait ses messagers\npour savoir comment elles allaient,\ncomment chacune trouvait du réconfort."
+    },
+    {
+      "id": "p00047.s10",
+      "original": "Mult se pena chescuns pur sei\nde deu amer par bone fei\n \ne mult par firent bele fin,\nla merci deu, le veir devin !",
+      "translation": "Chacun d’eux s’efforça de son mieux\nd’aimer Dieu d’une foi sincère,\n \net ils firent une très belle fin,\npar la grâce de Dieu, le vrai devin !"
+    },
+    {
+      "id": "p00048.s1",
+      "original": "De l’aventure de cez treis\nli anciën Bretun curteis\nfirent le lai pur remembrer,\nqu’um nel deüst pas obliër.",
+      "translation": "De l’aventure de ces trois-là,\nles courtois Bretons d’autrefois\ncomposèrent le lai, pour en garder mémoire,\nafin qu’on ne dût pas l’oublier."
+    }
+  ]
+}

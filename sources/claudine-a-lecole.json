@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "bookId": "claudine-a-lecole",
+  "title": "Claudine à l'école",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Société d'éditions littéraires et artistiques, librairie Paul Ollendorff, Paris, 1902",
+  "pages": [
+    {
+      "title": "Claudine à l’École/Texte entier",
+      "revisionId": 12221689
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "23940f8a7fd49dcdba8c96371303c13d41772acc968a22be99352ccaf510fcd2",
+  "bodyStart": {
+    "id": "p00001",
+    "textPrefix": "Je m’appelle Claudine, j’habite Montigny ; j’y suis née en 1"
+  },
+  "bodyEnd": {
+    "id": "p01832",
+    "textPrefix": "Adieu, la classe ; adieu, Mademoiselle et son amie : adieu, "
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclu : « FIN ». La préface n'est pas sur la page Texte entier."
+  ],
+  "titleMasks": [
+    "Claudine"
+  ],
+  "readingOptions": []
+}

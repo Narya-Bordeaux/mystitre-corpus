@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "bookId": "lais",
+  "title": "Lais",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Die Lais der Marie de France, éd. Karl Warnke, 1900 (Prologue et Éliduc)",
+  "pages": [
+    {
+      "title": "Lais de Marie de France/Prolog",
+      "revisionId": 9143544
+    },
+    {
+      "title": "Lais de Marie de France/Eliduc",
+      "revisionId": 9143756
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "9311a4951e1ef5db88be0a720208d4e40e2e24d23df3057caf4ba74777f78499",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Qui Deus a duné esciënce\ne de parler bone eloquence,\nne s’en"
+  },
+  "bodyEnd": {
+    "id": "p00048",
+    "textPrefix": " \ne mult par firent bele fin,\nla merci deu, le veir devin !\n"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "fro"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Ouverture du Prologue, clôture d'Éliduc (dernier lai du manuscrit). Exclus : titres et relevé de variantes de l'édition."
+  ],
+  "titleMasks": [
+    "Lais",
+    "lai"
+  ],
+  "readingOptions": []
+}

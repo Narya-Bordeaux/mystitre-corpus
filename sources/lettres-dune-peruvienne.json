@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "bookId": "lettres-dune-peruvienne",
+  "title": "Lettres d'une Péruvienne",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Lettres d'une Péruvienne, À Peine, 1747",
+  "pages": [
+    {
+      "title": "Lettres d’une Péruvienne/Texte entier",
+      "revisionId": 15455221
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "18d8edecabf44e59b12fccbed49145f088f2ea0beda0bd0f1121c1756ba017e6",
+  "bodyStart": {
+    "id": "p00018",
+    "textPrefix": "Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’un"
+  },
+  "bodyEnd": {
+    "id": "p00544",
+    "textPrefix": "Venez, Déterville, venez apprendre de moi à économiser les r"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre, Avertissement de l'éditeur fictif (préface) et intertitre de la lettre première."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}
