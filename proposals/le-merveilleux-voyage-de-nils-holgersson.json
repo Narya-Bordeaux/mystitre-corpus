@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-merveilleux-voyage-de-nils-holgersson",
+  "title": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède",
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "sv",
+    "translator": "Thekla Hammar",
+    "translationYear": 1912,
+    "translatorDeathYear": 1953,
+    "translatorDeathYearSource": "https://fr.wikisource.org/w/index.php?title=Auteur:Thekla_Hammar&oldid=13900333",
+    "publicDomainBasis": "translatorDeathYear",
+    "label": "Traduction libre de droits (Thekla Hammar, 1912)"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Traduction de Thekla Hammar, Paris, 1912 (chapitres I et XXXVI)",
+    "pages": [
+      {
+        "title": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède/Chapitre I",
+        "revisionId": 14302072
+      },
+      {
+        "title": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède/Chapitre XXXVI",
+        "revisionId": 14326520
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "6c9cd67cfcd778baae3d4ca511b82c498a2982ebb6e2d13c50e780c34319ffed"
+  },
+  "titleMasks": [
+    "Nils Holgersson",
+    "Nils",
+    "Holgersson"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2",
+      "p00003.s3",
+      "p00004.s1"
+    ],
+    "french": "Il était une fois un gamin d’environ quatorze ans, grand, dégingandé, avec des cheveux blonds comme de la filasse. Il n’était pas bon à grand’chose. Dormir et manger étaient ses occupations favorites ; il aimait aussi à jouer de mauvais tours.\nUn dimanche matin, ses parents s’apprêtaient à aller au temple ; assis en bras de chemise sur un coin de la table, il se réjouissait de les voir partir et d’être son maître pendant une couple d’heures : « Je vais pouvoir, songeait-il, décrocher le fusil de père, et tirer deux ou trois cartouches sans que personne s’en aperçoive. »",
+    "original": "Il était une fois un gamin d’environ quatorze ans, grand, dégingandé, avec des cheveux blonds comme de la filasse. Il n’était pas bon à grand’chose. Dormir et manger étaient ses occupations favorites ; il aimait aussi à jouer de mauvais tours.\nUn dimanche matin, ses parents s’apprêtaient à aller au temple ; assis en bras de chemise sur un coin de la table, il se réjouissait de les voir partir et d’être son maître pendant une couple d’heures : « Je vais pouvoir, songeait-il, décrocher le fusil de père, et tirer deux ou trois cartouches sans que personne s’en aperçoive. »",
+    "length": 576,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00264.s1",
+      "p00264.s2"
+    ],
+    "french": "Mais leur triangle était en ordre parfait, les intervalles étaient bien respectés, la vitesse bonne et les coups d’ailes vigoureux et égaux. [TITRE] sentit un tel élan de regret qu’il eût presque souhaité redevenir le Poucet qui pouvait voyager au-dessus de la terre et de la mer avec une bande d’oies sauvages.",
+    "original": "Mais leur triangle était en ordre parfait, les intervalles étaient bien respectés, la vitesse bonne et les coups d’ailes vigoureux et égaux. Nils sentit un tel élan de regret qu’il eût presque souhaité redevenir le Poucet qui pouvait voyager au-dessus de la terre et de la mer avec une bande d’oies sauvages.",
+    "length": 308,
+    "truncated": false
+  }
+}

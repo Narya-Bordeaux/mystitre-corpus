@@ -1,0 +1,48 @@
+{
+  "formatVersion": 1,
+  "bookId": "claudine-a-lecole",
+  "title": "Claudine à l'école",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Société d'éditions littéraires et artistiques, librairie Paul Ollendorff, Paris, 1902",
+    "pages": [
+      {
+        "title": "Claudine à l’École/Texte entier",
+        "revisionId": 12221689
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "23940f8a7fd49dcdba8c96371303c13d41772acc968a22be99352ccaf510fcd2"
+  },
+  "titleMasks": [
+    "Claudine"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00001.s1",
+      "p00002.s1"
+    ],
+    "french": "Je m’appelle [TITRE], j’habite Montigny ; j’y suis née en 1884 ; probablement je n’y mourrai pas.\nMon Manuel de géographie départementale s’exprime ainsi : « Montigny-en-Fresnois, jolie petite ville de 1950 habitants, construite en amphithéâtre sur la Thaize ; on y admire une tour sarrasine bien conservée… »",
+    "original": "Je m’appelle Claudine, j’habite Montigny ; j’y suis née en 1884 ; probablement je n’y mourrai pas.\nMon Manuel de géographie départementale s’exprime ainsi : « Montigny-en-Fresnois, jolie petite ville de 1950 habitants, construite en amphithéâtre sur la Thaize ; on y admire une tour sarrasine bien conservée… »",
+    "length": 310,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p01831.s5",
+      "p01832.s1",
+      "p01832.s2"
+    ],
+    "french": "Moi, je vais me coucher, pleinement heureuse de couronner par cette nuit mémorable mes années scolaires.\nAdieu, la classe ; adieu, Mademoiselle et son amie : adieu, féline petite Luce et méchante Anaïs ! Je vais vous quitter pour entrer dans le monde ; — ça m’étonnera bien si je m’y amuse autant qu’à l’École.",
+    "original": "Moi, je vais me coucher, pleinement heureuse de couronner par cette nuit mémorable mes années scolaires.\nAdieu, la classe ; adieu, Mademoiselle et son amie : adieu, féline petite Luce et méchante Anaïs ! Je vais vous quitter pour entrer dans le monde ; — ça m’étonnera bien si je m’y amuse autant qu’à l’École.",
+    "length": 310,
+    "truncated": false
+  }
+}

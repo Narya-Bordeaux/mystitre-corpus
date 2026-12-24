@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-livre-de-la-cite-des-dames",
+  "title": "Le Livre de la Cité des dames",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Manuscrit BnF Français 607, transcription Wikisource",
+  "pages": [
+    {
+      "title": "Le Livre de la Cité des dames (Français 607)/Texte entier",
+      "revisionId": 16319297
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "8012dffca8f3cea12876287b8bfa56afaf36cc775f5e1b8ccc62867a21913dc9",
+  "bodyStart": null,
+  "bodyEnd": null,
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [],
+  "titleMasks": [],
+  "readingOptions": []
+}

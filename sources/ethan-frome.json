@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "bookId": "ethan-frome",
+  "title": "Ethan Frome",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Scribner's, 1911 (Prologue et Épilogue)",
+  "pages": [
+    {
+      "title": "Ethan Frome (Scribners 1911)/Prologue",
+      "revisionId": 7101402
+    },
+    {
+      "title": "Ethan Frome (Scribners 1911)/Epilogue",
+      "revisionId": 7104256
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "646b82435b5829a4aee01ae505594788580aa1850e4eebc25d60c0f1acc95e1b",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "I HAD the story, bit by bit, from various people, and, as ge"
+  },
+  "bodyEnd": {
+    "id": "p00094",
+    "textPrefix": "She took off her spectacles again, leaned toward me across t"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclu : titre. Prologue et épilogue appartiennent au récit."
+  ],
+  "titleMasks": [
+    "Ethan Frome",
+    "Ethan",
+    "Frome"
+  ],
+  "readingOptions": []
+}

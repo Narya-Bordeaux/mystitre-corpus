@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "bookId": "ethan-frome",
+  "title": "Ethan Frome",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Scribner's, 1911 (Prologue et Épilogue)",
+    "pages": [
+      {
+        "title": "Ethan Frome (Scribners 1911)/Prologue",
+        "revisionId": 7101402
+      },
+      {
+        "title": "Ethan Frome (Scribners 1911)/Epilogue",
+        "revisionId": 7104256
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "646b82435b5829a4aee01ae505594788580aa1850e4eebc25d60c0f1acc95e1b"
+  },
+  "titleMasks": [
+    "Ethan Frome",
+    "Ethan",
+    "Frome"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00003.s1",
+      "p00003.s2"
+    ],
+    "french": "J’ai recueilli cette histoire bribe par bribe, auprès de diverses personnes, et, comme il arrive d’ordinaire en pareil cas, c’était chaque fois une histoire différente.\nSi vous connaissez Starkfield, dans le Massachusetts, vous connaissez le bureau de poste. Si vous connaissez le bureau de poste, vous avez forcément vu [TITRE] y arriver en voiture, laisser tomber les rênes sur le dos creux de son cheval bai et se traîner à travers le trottoir de brique jusqu’à la colonnade blanche ; et vous avez forcément demandé qui c’était.",
+    "original": "I HAD the story, bit by bit, from various people, and, as generally happens in such cases, each time it was a different story.\nIf you know Starkfield, Massachusetts, you know the post-office. If you know the post-office you must have seen Ethan Frome drive up to it, drop the reins on his hollow-backed bay and drag himself across the brick pavement to the white colonnade; and you must have asked who he was.",
+    "length": 535,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00094.s5"
+    ],
+    "french": "Et je dis que, si elle était morte, [TITRE] aurait peut-être vécu ; et à les voir maintenant, je ne vois pas grande différence entre les [TITRE] là-haut à la ferme et les [TITRE] là-bas au cimetière ; sauf que là-bas ils se tiennent tous tranquilles, et que les femmes sont bien obligées de tenir leur langue. »",
+    "original": "And I say, if she'd ha' died, Ethan might ha' lived; and the way they are now, I don't see's there's much difference between the Fromes up at the farm and the Fromes down in the graveyard; 'cept that down there they're all quiet, and the women have got to hold their tongues.\"",
+    "length": 305,
+    "truncated": false
+  }
+}

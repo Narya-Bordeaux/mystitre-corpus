@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-princesse-de-montpensier",
+  "title": "La Princesse de Montpensier",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Œuvres complètes de La Fayette, Tencin et Fontaines, Lepetit, 1820, tome 2",
+  "pages": [
+    {
+      "title": "La Princesse de Montpensier",
+      "revisionId": 10104754
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "932cbbdd696cb276359367d2edee5e429f8bbf6389c4be05768d8290852057c0",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Pendant que la guerre civile déchirait la France sous le règ"
+  },
+  "bodyEnd": {
+    "id": "p00005",
+    "textPrefix": "Les armées étant remises sur pied, tous les princes y retour"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre et « fin de la princesse de montpensier »."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

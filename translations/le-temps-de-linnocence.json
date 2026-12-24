@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-temps-de-linnocence",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "57aa6d5a1bba6329c421e8570adb9e1e6ed51a292ef404599b2f590655b7b210",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "On a January evening of the early seventies, Christine Nilsson was singing in Faust at the Academy of Music in New York.",
+      "translation": "Un soir de janvier, au début des années soixante-dix, Christine Nilsson chantait dans Faust à l’Académie de musique de New York."
+    },
+    {
+      "id": "p00004.s1",
+      "original": "Though there was already talk of the erection, in remote metropolitan distances \"above the Forties,\" of a new Opera House which should compete in costliness and splendour with those of the great European capitals, the world of fashion was still content to reassemble every winter in the shabby red and gold boxes of the sociable old Academy.",
+      "translation": "Bien qu’il fût déjà question d’élever, dans de lointaines régions de la ville « au-delà des Quarantièmes rues », un nouvel Opéra qui rivaliserait en faste et en splendeur avec ceux des grandes capitales européennes, le beau monde se contentait encore de se retrouver chaque hiver dans les loges rouge et or défraîchies de la vieille et sociable Académie."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Conservatives cherished it for being small and inconvenient, and thus keeping out the \"new people\" whom New York was beginning to dread and yet be drawn to; and the sentimental clung to it for its historic associations, and the musical for its excellent acoustics, always so problematic a quality in halls built for the hearing of music.",
+      "translation": "Les conservateurs la chérissaient parce qu’elle était petite et incommode, et tenait ainsi à l’écart les « nouveaux venus » que New York commençait à redouter tout en se sentant attiré par eux ; les sentimentaux s’y accrochaient pour ses souvenirs historiques, et les mélomanes pour son excellente acoustique, qualité toujours si problématique dans les salles bâties pour écouter de la musique."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00113.s2",
+      "original": "He thought she would be sitting in a sofa-corner near the fire, with azaleas banked behind her on a table.",
+      "translation": "Il songea qu’elle devait être assise au coin d’un sofa près du feu, avec des azalées en massif derrière elle sur une table."
+    },
+    {
+      "id": "p00114.s1",
+      "original": "\"It's more real to me here than if I went up,\" he suddenly heard himself say; and the fear lest shadow of reality should lose its edge kept him rooted to his seat as the minutes succeeded each other.",
+      "translation": "« C’est plus réel pour moi ici que si je montais », s’entendit-il dire soudain ; et la crainte que cette ombre de réalité ne perdît sa netteté le tint cloué sur son banc tandis que les minutes se succédaient."
+    },
+    {
+      "id": "p00115.s1",
+      "original": "He sat for a long time on the bench in the thickening dusk, his eyes never turning from the balcony.",
+      "translation": "Il resta longtemps assis sur le banc dans le crépuscule qui s’épaississait, sans détacher les yeux du balcon."
+    },
+    {
+      "id": "p00115.s2",
+      "original": "At length a light shone through the windows, and a moment later a man-servant came out on the balcony, drew up the awnings, and closed the shutters.",
+      "translation": "Enfin une lumière brilla derrière les fenêtres, et un instant après un domestique sortit sur le balcon, releva les stores et ferma les volets."
+    },
+    {
+      "id": "p00116.s1",
+      "original": "At that, as if it had been the signal he waited for, Newland Archer got up slowly and walked back alone to his hotel.",
+      "translation": "Alors, comme si c’eût été le signal qu’il attendait, Newland Archer se leva lentement et regagna seul son hôtel."
+    }
+  ]
+}

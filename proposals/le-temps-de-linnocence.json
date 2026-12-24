@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-temps-de-linnocence",
+  "title": "Le Temps de l'innocence",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Texte de Wikisource (chapitres 1 et 34)",
+    "pages": [
+      {
+        "title": "The Age of Innocence/Chapter 1",
+        "revisionId": 9974405
+      },
+      {
+        "title": "The Age of Innocence/Chapter 34",
+        "revisionId": 9974312
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "57aa6d5a1bba6329c421e8570adb9e1e6ed51a292ef404599b2f590655b7b210"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00004.s1"
+    ],
+    "french": "Un soir de janvier, au début des années soixante-dix, Christine Nilsson chantait dans Faust à l’Académie de musique de New York.\nBien qu’il fût déjà question d’élever, dans de lointaines régions de la ville « au-delà des Quarantièmes rues », un nouvel Opéra qui rivaliserait en faste et en splendeur avec ceux des grandes capitales européennes, le beau monde se contentait encore de se retrouver chaque hiver dans les loges rouge et or défraîchies de la vieille et sociable Académie.",
+    "original": "On a January evening of the early seventies, Christine Nilsson was singing in Faust at the Academy of Music in New York.\nThough there was already talk of the erection, in remote metropolitan distances \"above the Forties,\" of a new Opera House which should compete in costliness and splendour with those of the great European capitals, the world of fashion was still content to reassemble every winter in the shabby red and gold boxes of the sociable old Academy.",
+    "length": 483,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00115.s1",
+      "p00115.s2",
+      "p00116.s1"
+    ],
+    "french": "Il resta longtemps assis sur le banc dans le crépuscule qui s’épaississait, sans détacher les yeux du balcon. Enfin une lumière brilla derrière les fenêtres, et un instant après un domestique sortit sur le balcon, releva les stores et ferma les volets.\nAlors, comme si c’eût été le signal qu’il attendait, Newland Archer se leva lentement et regagna seul son hôtel.",
+    "original": "He sat for a long time on the bench in the thickening dusk, his eyes never turning from the balcony. At length a light shone through the windows, and a moment later a man-servant came out on the balcony, drew up the awnings, and closed the shutters.\nAt that, as if it had been the signal he waited for, Newland Archer got up slowly and walked back alone to his hotel.",
+    "length": 365,
+    "truncated": false
+  }
+}

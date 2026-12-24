@@ -1,0 +1,56 @@
+{
+  "formatVersion": 1,
+  "bookId": "corinne-ou-litalie",
+  "title": "Corinne ou l'Italie",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "La librairie stéréotype, Paris, 1807 (livres I et XX seuls)",
+    "pages": [
+      {
+        "title": "Corinne ou l’Italie/Livre I",
+        "revisionId": 6781398
+      },
+      {
+        "title": "Corinne ou l’Italie/Livre XX",
+        "revisionId": 6781386
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "53ca33fdf6651fb77911992a8804bb1c699b97520e38019796bb5539b61b1367"
+  },
+  "titleMasks": [
+    "Corinne",
+    "Italie"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00004.s1",
+      "p00004.s2"
+    ],
+    "french": "OSWALD lord Nelvil, pair d’Écosse, partit d’Edimbourg pour se rendre en [TITRE] pendant l’hiver de 1794 à 1795. Il avait une figure noble et belle, beaucoup d’esprit, un grand nom, une fortune indépendante ; mais sa santé était altérée par un profond sentiment de peine, et les médecins, craignant que sa poitrine ne fût attaquée, lui avaient ordonné l’air du midi.",
+    "original": "OSWALD lord Nelvil, pair d’Écosse, partit d’Edimbourg pour se rendre en Italie pendant l’hiver de 1794 à 1795. Il avait une figure noble et belle, beaucoup d’esprit, un grand nom, une fortune indépendante ; mais sa santé était altérée par un profond sentiment de peine, et les médecins, craignant que sa poitrine ne fût attaquée, lui avaient ordonné l’air du midi.",
+    "length": 364,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00111.s6",
+      "p00111.s7",
+      "p00111.s8",
+      "p00111.s9",
+      "p00111.s10",
+      "p00111.s11"
+    ],
+    "french": "Ils retournèrent ensemble en Angleterre. Lord Nelvil donna l’exemple de la vie domestique la plus régulière et la plus pure. Mais se pardonna-t-il sa conduite passée ? Le monde qui l’approuva le consola-t-il ? Se contenta-t-il d’un sort commun, après ce qu’il avait perdu ? Je l’ignore, et ne veux, à cet égard, ni le blâmer, ni l’absoudre.",
+    "original": "Ils retournèrent ensemble en Angleterre. Lord Nelvil donna l’exemple de la vie domestique la plus régulière et la plus pure. Mais se pardonna-t-il sa conduite passée ? Le monde qui l’approuva le consola-t-il ? Se contenta-t-il d’un sort commun, après ce qu’il avait perdu ? Je l’ignore, et ne veux, à cet égard, ni le blâmer, ni l’absoudre.",
+    "length": 340,
+    "truncated": false
+  }
+}

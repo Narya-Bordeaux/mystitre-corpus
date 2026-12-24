@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "bookId": "dred",
+  "title": "Dred",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "declared",
+    "edition": "Projet Gutenberg, ebook 55012 (début du chapitre I et fin du chapitre LVII)",
+    "pages": [
+      {
+        "title": "début",
+        "revisionId": 0
+      },
+      {
+        "title": "fin",
+        "revisionId": 0
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "739b66dee2ed7f9333ca99958d2502aa8a9f3631b398be426a1784aa1b780d50",
+    "declaredSource": {
+      "url": "https://www.gutenberg.org/ebooks/55012",
+      "copiedOn": "2026-12-24",
+      "declaredBy": "utilisateur",
+      "wrappedProse": true
+    }
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00001.s1",
+      "p00001.s2",
+      "p00001.s3",
+      "p00002.s1",
+      "p00003.s1",
+      "p00003.s2",
+      "p00003.s3",
+      "p00003.s4"
+    ],
+    "french": "« Des factures, Harry ? — Oui. — Mon Dieu, où sont-elles ? — Là ! — Non. Ici ? — Oh, regardez ! — Que dites-vous de cette écharpe ? N’est-elle pas ravissante ? »\n« Oui, miss Nina, très belle, mais… »\n« Oh, ces factures ! — Oui — eh bien, voyons — voyons — peut-être dans cette boîte. Non, ça, c’est mon chapeau d’opéra. À propos, que pensez-vous de cela ? Ce bouquet de blé d’argent n’est-il pas ravissant ? Attendez un instant : vous allez le voir sur moi. »",
+    "original": "\"Bills, Harry?--Yes.--Dear me, where are they?--There!--No. Here?--Oh, look!--What do you think of this scarf? Isn't it lovely?\"\n\"Yes, Miss Nina, beautiful--but\"--\n\"Oh, those bills!--Yes--well, here goes--here--perhaps in this box. No--that's my opera-hat. By the bye, what do you think of that? Isn't that bunch of silver wheat lovely? Stop a bit--you shall see it on me.\"",
+    "length": 459,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00016.s2"
+    ],
+    "french": "La dernière fois que nous le vîmes, il s’avançait avec magnificence, ses lunettes d’or posées bien en vue à cheval sur son nez, poussant une petite voiture d’osier qui berçait une jolie petite miss Fanny au teint de perle, dont il informait tous ceux qui la regardaient qu’elle était « le portrait tout craché des Peyton ».",
+    "original": "The last time we saw him he was walking forth in magnificence, his gold spectacles set conspicuously astride of his nose, trundling a little wicker wagon, which cradled a fair, pearly little Miss Fanny, whom he informed all beholders was \"de very sperit of de Peytons.\"",
+    "length": 323,
+    "truncated": false
+  }
+}

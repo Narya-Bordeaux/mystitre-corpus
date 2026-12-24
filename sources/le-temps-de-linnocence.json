@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-temps-de-linnocence",
+  "title": "Le Temps de l'innocence",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Texte de Wikisource (chapitres 1 et 34)",
+  "pages": [
+    {
+      "title": "The Age of Innocence/Chapter 1",
+      "revisionId": 9974405
+    },
+    {
+      "title": "The Age of Innocence/Chapter 34",
+      "revisionId": 9974312
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "57aa6d5a1bba6329c421e8570adb9e1e6ed51a292ef404599b2f590655b7b210",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "On a January evening of the early seventies, Christine Nilss"
+  },
+  "bodyEnd": {
+    "id": "p00116",
+    "textPrefix": "At that, as if it had been the signal he waited for, Newland"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : « BOOK I », numéro de chapitre, appel de note « (1) », « THE END. »."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}
