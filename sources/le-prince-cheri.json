@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-prince-cheri",
+  "title": "Le Prince Chéri",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Contes moraux pour l'instruction de la jeunesse, Barba, 1806",
+  "pages": [
+    {
+      "title": "Contes moraux pour l’instruction de la jeunesse/Le Prince Chéri",
+      "revisionId": 11206341
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "90be7e35a1f5d7e030309a49a871d16da3887b3236eab91ef5f493d69a25db5f",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Il y avait une fois un roi qui était si honnête homme, que s"
+  },
+  "bodyEnd": {
+    "id": "p00015",
+    "textPrefix": "Chéri et Zélie s’étaient jetés aux pieds de Candide. Le prin"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre et mention CONTE."
+  ],
+  "titleMasks": [
+    "Chéri"
+  ],
+  "readingOptions": []
+}

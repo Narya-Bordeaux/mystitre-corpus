@@ -1,0 +1,58 @@
+{
+  "formatVersion": 1,
+  "bookId": "cheri",
+  "title": "Chéri",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Texte de Wikisource (édition Grasset, 1927 ; chapitres 1 et 12)",
+    "pages": [
+      {
+        "title": "Chéri/01",
+        "revisionId": 14886881
+      },
+      {
+        "title": "Chéri/12",
+        "revisionId": 14886893
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "f1b933081afa5686622217166a8efc72e4ca33a4387d7d6e0fef2b06fdf8040e"
+  },
+  "titleMasks": [
+    "Chéri"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00001.s1",
+      "p00001.s2",
+      "p00001.s3",
+      "p00001.s4",
+      "p00002.s1",
+      "p00003.s1",
+      "p00003.s2"
+    ],
+    "french": "— Léa ! Donne-le-moi, ton collier de perles ! Tu m’entends, Léa ? Donne-moi ton collier !\nAucune réponse ne vint du grand lit de fer forgé et de cuivre ciselé, qui brillait dans l’ombre comme une armure.\n— Pourquoi ne me le donnerais-tu pas, ton collier ? Il me va aussi bien qu’à toi, — et même mieux !",
+    "original": "— Léa ! Donne-le-moi, ton collier de perles ! Tu m’entends, Léa ? Donne-moi ton collier !\nAucune réponse ne vint du grand lit de fer forgé et de cuivre ciselé, qui brillait dans l’ombre comme une armure.\n— Pourquoi ne me le donnerais-tu pas, ton collier ? Il me va aussi bien qu’à toi, — et même mieux !",
+    "length": 303,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00222.s1",
+      "p00222.s2",
+      "p00222.s3",
+      "p00222.s4"
+    ],
+    "french": "[TITRE] reprit son chemin vers la rue, ouvrit la grille et sortit. Sur le trottoir il boutonna son pardessus pour cacher son linge de la veille. Léa laissa retomber le rideau. Mais elle eut encore le temps de voir que [TITRE] levait la tête vers le ciel printanier et les marronniers chargés de fleurs, et qu’en marchant il gonflait d’air sa poitrine, comme un évadé.",
+    "original": "Chéri reprit son chemin vers la rue, ouvrit la grille et sortit. Sur le trottoir il boutonna son pardessus pour cacher son linge de la veille. Léa laissa retomber le rideau. Mais elle eut encore le temps de voir que Chéri levait la tête vers le ciel printanier et les marronniers chargés de fleurs, et qu’en marchant il gonflait d’air sa poitrine, comme un évadé.",
+    "length": 363,
+    "truncated": false
+  }
+}

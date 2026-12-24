@@ -1,0 +1,63 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-saga-de-gosta-berling",
+  "title": "La Saga de Gösta Berling",
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "sv",
+    "translator": "André Bellessort et Thekla Hammar",
+    "translationYear": 1915,
+    "translatorDeathYear": 1953,
+    "translatorDeathYearSource": "https://fr.wikisource.org/w/index.php?title=Auteur:Thekla_Hammar&oldid=13900333",
+    "publicDomainBasis": "translatorDeathYear",
+    "label": "Traduction libre de droits (André Bellessort et Thekla Hammar, 1915)"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Traduction d'André Bellessort et Thekla Hammar, 1915 (début de l'introduction et chapitre XXVII)",
+    "pages": [
+      {
+        "title": "La Légende de Gösta Berling/Introduction/1",
+        "revisionId": 14399576
+      },
+      {
+        "title": "La Légende de Gösta Berling/XXVII",
+        "revisionId": 14411201
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "5f6abff098fdea447e0960d59c0d40d9e82e19b9ba0ec62868851acc4926b068"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2",
+      "p00002.s3",
+      "p00002.s4",
+      "p00003.s1",
+      "p00003.s2"
+    ],
+    "french": "Enfin, voilà le pasteur en chaire… Les paroissiens relevèrent la tête. Ah, ah, le voilà pourtant ! Il y aurait donc un service aujourd’hui : ce ne serait pas comme dimanche dernier, et comme tant d’autres dimanches !\nLe pasteur était jeune, grand, élancé. Il avait les yeux profonds d’un poète, le menton décidé d’un homme de guerre.",
+    "original": "Enfin, voilà le pasteur en chaire… Les paroissiens relevèrent la tête. Ah, ah, le voilà pourtant ! Il y aurait donc un service aujourd’hui : ce ne serait pas comme dimanche dernier, et comme tant d’autres dimanches !\nLe pasteur était jeune, grand, élancé. Il avait les yeux profonds d’un poète, le menton décidé d’un homme de guerre.",
+    "length": 333,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00136.s2",
+      "p00137.s1",
+      "p00138.s1",
+      "p00139.s1",
+      "p00139.s2",
+      "p00139.s3",
+      "p00139.s4"
+    ],
+    "french": "Elles sont comme nos ruches.\n— Mais alors, comment peuvent-elles y entrer ?\n— Ah ! ça les regarde, répondait le petit Ruster.\nJe dirai comme le petit Ruster. Durant une année, les abeilles gigantesques de l’imagination ont voltigé autour de nous. Comment feront-elles pour se loger dans la ruche de la réalité ? Ça les regarde !",
+    "original": "Elles sont comme nos ruches.\n— Mais alors, comment peuvent-elles y entrer ?\n— Ah ! ça les regarde, répondait le petit Ruster.\nJe dirai comme le petit Ruster. Durant une année, les abeilles gigantesques de l’imagination ont voltigé autour de nous. Comment feront-elles pour se loger dans la ruche de la réalité ? Ça les regarde !",
+    "length": 328,
+    "truncated": false
+  }
+}

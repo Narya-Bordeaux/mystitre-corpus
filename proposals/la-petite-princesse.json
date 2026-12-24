@@ -1,0 +1,48 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-petite-princesse",
+  "title": "La Petite Princesse",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en",
+    "label": "Traduction par nos soins à partir de l'original (en)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "en.wikisource.org",
+    "edition": "Texte de Wikisource (édition de 1917, chapitres 1 et 19)",
+    "pages": [
+      {
+        "title": "A Little Princess/Chapter 1",
+        "revisionId": 7490124
+      },
+      {
+        "title": "A Little Princess/Chapter 19",
+        "revisionId": 5076837
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "991350fc7ba1d314dbfd723b9335f88740863d0ba89c993ba869302657b31332"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00004.s1"
+    ],
+    "french": "Une fois, par une sombre journée d’hiver, alors que le brouillard jaune pesait si épais et si lourd sur les rues de Londres qu’on avait allumé les réverbères et que les vitrines flamboyaient au gaz comme en pleine nuit, une petite fille à l’air singulier était assise dans un fiacre auprès de son père et roulait assez lentement par les grandes artères.",
+    "original": "ONCE on a dark winter's day, when the yellow fog hung so thick and heavy in the streets of London that the lamps were lighted and the shop windows blazed with gas as they do at night, an odd-looking little girl sat in a cab with her father and was driven rather slowly through the big thoroughfares.",
+    "length": 353,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00124.s1",
+      "p00125.s1"
+    ],
+    "french": "« Oui, mademoiselle », dit la fillette.\nEt Sara eut, en quelque sorte, le sentiment de la comprendre, bien qu’elle eût dit si peu de chose et qu’elle fût seulement restée immobile à la suivre longuement des yeux, tandis qu’elle sortait de la boutique avec le monsieur des Indes, qu’ils montaient dans la voiture et s’éloignaient.",
+    "original": "\"Yes, miss,\" said the girl.\nAnd, somehow, Sara felt as if she understood her, though she said so little, and only stood still and looked and looked after her as she went out of the shop with the Indian gentleman, and they got into the carriage and drove away.",
+    "length": 329,
+    "truncated": false
+  }
+}

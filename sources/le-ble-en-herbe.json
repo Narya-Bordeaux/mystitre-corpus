@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-ble-en-herbe",
+  "title": "Le Blé en herbe",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Flammarion, 1923 (chapitres 1 et 17)",
+  "pages": [
+    {
+      "title": "Le Blé en herbe/01",
+      "revisionId": 15082840
+    },
+    {
+      "title": "Le Blé en herbe/17",
+      "revisionId": 15082823
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "7b76355ee3bbfe999f6f03ae95b33cea105513341710da0502f3aff5208547b1",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "— Tu vas à la pêche, Vinca ?"
+  },
+  "bodyEnd": {
+    "id": "p00054",
+    "textPrefix": "De la fenêtre vide venait un fredon faible et heureux, qui n"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre, numéro de chapitre, FIN."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

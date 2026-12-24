@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "bookId": "delphine",
+  "title": "Delphine",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Garnier, 1869 (première partie et conclusion)",
+    "pages": [
+      {
+        "title": "Delphine/Première partie",
+        "revisionId": 6784513
+      },
+      {
+        "title": "Delphine/Conclusion",
+        "revisionId": 6743288
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "e1b4844320e53f4d91f9820b156f1f746e314417865b6ea07c6fc722182ba570"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00005.s1",
+      "p00005.s2"
+    ],
+    "french": "Je serai trop heureuse, ma chère cousine, si je puis contribuer à votre mariage avec M. de Mondoville ; les liens du sang qui nous unissent me donnent le droit de vous servir, et je le réclame avec instance. Si je mourais, vous succéderiez naturellement à la moitié de ma fortune : me serait-il refusé de disposer d’une portion de mes biens pendant ma vie, comme les lois en disposeraient après ma mort ?",
+    "original": "Je serai trop heureuse, ma chère cousine, si je puis contribuer à votre mariage avec M. de Mondoville ; les liens du sang qui nous unissent me donnent le droit de vous servir, et je le réclame avec instance. Si je mourais, vous succéderiez naturellement à la moitié de ma fortune : me serait-il refusé de disposer d’une portion de mes biens pendant ma vie, comme les lois en disposeraient après ma mort ?",
+    "length": 404,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00456.s4",
+      "p00456.s5"
+    ],
+    "french": "…les rejoindre, s’il n’était pas vrai que sur cette terre les âmes fières et sensibles n’avaient rien à attendre que des douleurs succédant à des douleurs ; alors il m’a semblé qu’une voix dont les sons se mêlaient au souffle du vent me disait : « Supporte la peine, attends la nature, et fais du bien aux hommes. » J’ai baissé la tête, et je me suis résigné ; mais, avant de quitter ces lieux, j’ai écrit, sur un arbre voisin de la tombe de mes amis, ce vers, la seule consolation des infortunés que la mort a privés des objets de leur affection :\n« On ne me répond pas, mais peut-être on m’entend. »",
+    "original": "Une fois je leur ai demandé si je ne ferais pas mieux de les rejoindre, s’il n’était pas vrai que sur cette terre les âmes fières et sensibles n’avaient rien à attendre que des douleurs succédant à des douleurs ; alors il m’a semblé qu’une voix dont les sons se mêlaient au souffle du vent me disait : « Supporte la peine, attends la nature, et fais du bien aux hommes. » J’ai baissé la tête, et je me suis résigné ; mais, avant de quitter ces lieux, j’ai écrit, sur un arbre voisin de la tombe de mes amis, ce vers, la seule consolation des infortunés que la mort a privés des objets de leur affection :\n« On ne me répond pas, mais peut-être on m’entend. »",
+    "length": 600,
+    "truncated": true
+  }
+}

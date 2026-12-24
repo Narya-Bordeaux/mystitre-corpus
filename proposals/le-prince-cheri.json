@@ -1,0 +1,48 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-prince-cheri",
+  "title": "Le Prince Chéri",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Contes moraux pour l'instruction de la jeunesse, Barba, 1806",
+    "pages": [
+      {
+        "title": "Contes moraux pour l’instruction de la jeunesse/Le Prince Chéri",
+        "revisionId": 11206341
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "90be7e35a1f5d7e030309a49a871d16da3887b3236eab91ef5f493d69a25db5f"
+  },
+  "titleMasks": [
+    "Chéri"
+  ],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2",
+      "p00003.s3"
+    ],
+    "french": "Il y avait une fois un roi qui était si honnête homme, que ses sujets l’appelaient le roi bon. Un jour qu’il était à la chasse, un petit lapin blanc, que les chiens allaient tuer, se jeta dans ses bras. Le roi caressa ce petit lapin, et dit : Puisqu’il s’est mis sous ma protection, je ne veux pas qu’on lui fasse du mal.",
+    "original": "Il y avait une fois un roi qui était si honnête homme, que ses sujets l’appelaient le roi bon. Un jour qu’il était à la chasse, un petit lapin blanc, que les chiens allaient tuer, se jeta dans ses bras. Le roi caressa ce petit lapin, et dit : Puisqu’il s’est mis sous ma protection, je ne veux pas qu’on lui fasse du mal.",
+    "length": 321,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00015.s4",
+      "p00015.s5"
+    ],
+    "french": "À peine eut-elle cessé de parler, qu’ils se trouvèrent dans la chambre de Suliman, qui charmé de revoir son cher maître, devenu vertueux, lui abandonna le trône et resta le plus fidèle de ses sujets. [TITRE] régna long-tems avec Zélie, et on dit qu’il s’appliqua tellement à ses devoirs, que la bague qu’il avait reprise, ne le piqua pas une seule fois jusqu’au sang.",
+    "original": "À peine eut-elle cessé de parler, qu’ils se trouvèrent dans la chambre de Suliman, qui charmé de revoir son cher maître, devenu vertueux, lui abandonna le trône et resta le plus fidèle de ses sujets. Chéri régna long-tems avec Zélie, et on dit qu’il s’appliqua tellement à ses devoirs, que la bague qu’il avait reprise, ne le piqua pas une seule fois jusqu’au sang.",
+    "length": 365,
+    "truncated": false
+  }
+}

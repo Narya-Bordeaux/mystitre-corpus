@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "bookId": "chez-les-heureux-du-monde",
+  "title": "Chez les heureux du monde",
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "en",
+    "translator": "Charles Du Bos",
+    "translationYear": 1907,
+    "translatorDeathYear": 1939,
+    "translatorDeathYearSource": "https://fr.wikisource.org/w/index.php?title=Auteur:Charles_Du_Bos&oldid=12073741",
+    "publicDomainBasis": "translatorDeathYear",
+    "label": "Traduction libre de droits (Charles Du Bos, 1907)"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "La Revue de Paris, 1907 (chapitres I et XXIX)",
+    "pages": [
+      {
+        "title": "Chez les heureux du monde/1",
+        "revisionId": 12073804
+      },
+      {
+        "title": "Chez les heureux du monde/29",
+        "revisionId": 12076466
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "5b9852ec76a8d50005dc01a50f2ab06f50e9dc692440ef4ee00a5f942bc2ae70"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-24",
+  "opening": {
+    "sentenceIds": [
+      "p00003.s1",
+      "p00003.s2",
+      "p00004.s1"
+    ],
+    "french": "Selden s’arrêta surpris. Dans la bousculade de l’après-midi, à la Grande Station Centrale, ses yeux venaient de rencontrer le visage reposant de miss Lily Bart.\nC’était un lundi, au début de septembre : le jeune avocat retournait à sa besogne après une rapide fugue à la campagne ; mais que pouvait faire miss Bart en ville, à cette époque de l’année ?",
+    "original": "Selden s’arrêta surpris. Dans la bousculade de l’après-midi, à la Grande Station Centrale, ses yeux venaient de rencontrer le visage reposant de miss Lily Bart.\nC’était un lundi, au début de septembre : le jeune avocat retournait à sa besogne après une rapide fugue à la campagne ; mais que pouvait faire miss Bart en ville, à cette époque de l’année ?",
+    "length": 352,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00214.s1",
+      "p00215.s1"
+    ],
+    "french": "C’était cet amour d’une heure, ce triomphe fugitif sur eux-mêmes, qui les avait gardés de l’atrophie et de l’extinction ; qui, chez elle, s’était tourné vers lui dans toutes ses luttes contre l’influence du milieu, et, chez lui, avait maintenu vivante la foi qui le ramenait pénitent et réconcilié à son chevet.\nIl s’agenouilla et se pencha sur elle, épuisant jusqu’à la lie ce dernier instant de tête à tête ; et, dans le silence, passa entre eux le mot qui éclaircissait tout.",
+    "original": "C’était cet amour d’une heure, ce triomphe fugitif sur eux-mêmes, qui les avait gardés de l’atrophie et de l’extinction ; qui, chez elle, s’était tourné vers lui dans toutes ses luttes contre l’influence du milieu, et, chez lui, avait maintenu vivante la foi qui le ramenait pénitent et réconcilié à son chevet.\nIl s’agenouilla et se pencha sur elle, épuisant jusqu’à la lie ce dernier instant de tête à tête ; et, dans le silence, passa entre eux le mot qui éclaircissait tout.",
+    "length": 478,
+    "truncated": false
+  }
+}

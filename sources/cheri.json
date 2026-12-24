@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "cheri",
+  "title": "Chéri",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Texte de Wikisource (édition Grasset, 1927 ; chapitres 1 et 12)",
+  "pages": [
+    {
+      "title": "Chéri/01",
+      "revisionId": 14886881
+    },
+    {
+      "title": "Chéri/12",
+      "revisionId": 14886893
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "f1b933081afa5686622217166a8efc72e4ca33a4387d7d6e0fef2b06fdf8040e",
+  "bodyStart": {
+    "id": "p00001",
+    "textPrefix": "— Léa ! Donne-le-moi, ton collier de perles ! Tu m’entends, "
+  },
+  "bodyEnd": {
+    "id": "p00222",
+    "textPrefix": "Chéri reprit son chemin vers la rue, ouvrit la grille et sor"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Le corps couvre tout le texte des deux chapitres."
+  ],
+  "titleMasks": [
+    "Chéri"
+  ],
+  "readingOptions": []
+}
