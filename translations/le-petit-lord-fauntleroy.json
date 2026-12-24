@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-petit-lord-fauntleroy",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "fc067f60f920114efc758b05d1c8553acb0c62c0274737e2a46771e688a8d20c",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Cedric himself knew nothing whatever about it.",
+      "translation": "Cedric lui-même n’en savait rien du tout."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "It had never been even mentioned to him.",
+      "translation": "On n’y avait même jamais fait allusion devant lui."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "He knew that his papa had been an Englishman, because his mamma had told him so; but then his papa had died when he was so little a boy that he could not remember very much about him, except that he was big, and had blue eyes and a long mustache, and that it was a splendid thing to be carried around the room on his shoulder.",
+      "translation": "Il savait que son papa avait été anglais, parce que sa maman le lui avait dit ; mais son papa était mort quand il était encore si petit garçon qu’il ne pouvait pas se rappeler grand-chose de lui, sinon qu’il était grand, qu’il avait les yeux bleus et une longue moustache, et que c’était une chose splendide d’être promené à travers la chambre sur son épaule."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "Since his papa’s death, Cedric had found out that it was best not to talk to his mamma about him.",
+      "translation": "Depuis la mort de son papa, Cedric avait découvert qu’il valait mieux ne pas parler de lui à sa maman."
+    },
+    {
+      "id": "p00003.s5",
+      "original": "When his father was ill, Cedric had been sent away, and when he had returned, everything was over; and his mother, who had been very ill, too, was only just beginning to sit in her chair by the window.",
+      "translation": "Quand son père était tombé malade, on avait éloigné Cedric, et quand il était revenu, tout était fini ; et sa mère, qui avait été très malade elle aussi, commençait tout juste à pouvoir s’asseoir dans son fauteuil près de la fenêtre."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00081.s2",
+      "original": "And though he and the Earl never became very intimate, if you will believe me, that man Hobbs became in time more aristocratic than his lordship himself, and he read the Court news every morning, and followed all the doings of the House of Lords!",
+      "translation": "Et bien que le comte et lui ne soient jamais devenus très intimes, croyez-moi si vous voulez, ce brave Hobbs devint avec le temps plus aristocrate que Sa Seigneurie elle-même, et il lisait chaque matin les nouvelles de la Cour et suivait tous les travaux de la Chambre des lords !"
+    },
+    {
+      "id": "p00081.s3",
+      "original": "And about ten years after, when Dick, who had finished his education and was going to visit his brother in California, asked the good grocer if he did not wish to return to America, he shook his head seriously.",
+      "translation": "Et une dizaine d’années plus tard, quand Dick, qui avait terminé ses études et allait rendre visite à son frère en Californie, demanda au bon épicier s’il ne souhaitait pas retourner en Amérique, il secoua gravement la tête."
+    },
+    {
+      "id": "p00082.s1",
+      "original": "\"Not to live there,\" he said. \"Not to live there; I want to be near him, an' sort o'look after him.",
+      "translation": "« Pas pour y vivre, dit-il. Pas pour y vivre ; je veux être près de lui et veiller un peu sur lui."
+    },
+    {
+      "id": "p00082.s2",
+      "original": "It's a good enough country for them that's young an' stirrin'—but there's faults in it.",
+      "translation": "C’est un pays bien assez bon pour ceux qui sont jeunes et remuants, mais il a ses défauts."
+    },
+    {
+      "id": "p00082.s3",
+      "original": "There's not an auntsister among 'em—nor an earl!\"",
+      "translation": "Y a pas un seul « ancètre » chez eux, ni un comte ! »"
+    }
+  ]
+}

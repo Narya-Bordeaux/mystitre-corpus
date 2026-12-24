@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-petite-princesse",
+  "sourceLanguage": "en",
+  "cleanTextSha256": "991350fc7ba1d314dbfd723b9335f88740863d0ba89c993ba869302657b31332",
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "ONCE on a dark winter's day, when the yellow fog hung so thick and heavy in the streets of London that the lamps were lighted and the shop windows blazed with gas as they do at night, an odd-looking little girl sat in a cab with her father and was driven rather slowly through the big thoroughfares.",
+      "translation": "Une fois, par une sombre journée d’hiver, alors que le brouillard jaune pesait si épais et si lourd sur les rues de Londres qu’on avait allumé les réverbères et que les vitrines flamboyaient au gaz comme en pleine nuit, une petite fille à l’air singulier était assise dans un fiacre auprès de son père et roulait assez lentement par les grandes artères."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "She sat with her feet tucked under her, and leaned against her father, who held her in his arm, as she stared out of the window at the passing people with a queer old-fashioned thoughtfulness in her big eyes.",
+      "translation": "Elle était assise les pieds repliés sous elle et s’appuyait contre son père, qui la tenait dans son bras, tandis qu’elle regardait par la vitre les passants avec, dans ses grands yeux, une curieuse gravité de vieille personne."
+    },
+    {
+      "id": "p00006.s1",
+      "original": "She was such a little girl that one did not expect to see such a look on her small face.",
+      "translation": "C’était une si petite fille qu’on ne s’attendait pas à voir une telle expression sur son petit visage."
+    },
+    {
+      "id": "p00006.s2",
+      "original": "It would have been an old look for a child of twelve, and Sara Crewe was only seven.",
+      "translation": "C’eût été un air bien vieux pour une enfant de douze ans, et Sara Crewe n’en avait que sept."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00122.s1",
+      "original": "The children stood and looked at each other for a few minutes; and then Sara took her hand out of her muff and held it out across the counter, and Anne took it, and they looked straight into each other's eyes.",
+      "translation": "Les deux enfants restèrent quelques minutes à se regarder ; puis Sara tira sa main de son manchon et la tendit par-dessus le comptoir, et Anne la prit, et elles se regardèrent droit dans les yeux."
+    },
+    {
+      "id": "p00123.s1",
+      "original": "\"I am so glad,\" Sara said. \"And I have just thought of something.",
+      "translation": "« Je suis si contente, dit Sara. Et je viens de penser à quelque chose."
+    },
+    {
+      "id": "p00123.s2",
+      "original": "Perhaps Mrs. Brown will let you be the one to give the buns and bread to the children.",
+      "translation": "Peut-être que Mrs. Brown vous laissera être celle qui donne les petits pains et le pain aux enfants."
+    },
+    {
+      "id": "p00123.s3",
+      "original": "Perhaps you would like to do it because you know what it is to be hungry, too.\"",
+      "translation": "Peut-être que vous aimeriez le faire parce que vous savez, vous aussi, ce que c’est que d’avoir faim. »"
+    },
+    {
+      "id": "p00124.s1",
+      "original": "\"Yes, miss,\" said the girl.",
+      "translation": "« Oui, mademoiselle », dit la fillette."
+    },
+    {
+      "id": "p00125.s1",
+      "original": "And, somehow, Sara felt as if she understood her, though she said so little, and only stood still and looked and looked after her as she went out of the shop with the Indian gentleman, and they got into the carriage and drove away.",
+      "translation": "Et Sara eut, en quelque sorte, le sentiment de la comprendre, bien qu’elle eût dit si peu de chose et qu’elle fût seulement restée immobile à la suivre longuement des yeux, tandis qu’elle sortait de la boutique avec le monsieur des Indes, qu’ils montaient dans la voiture et s’éloignaient."
+    }
+  ]
+}

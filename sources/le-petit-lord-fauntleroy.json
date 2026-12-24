@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-petit-lord-fauntleroy",
+  "title": "Le Petit Lord Fauntleroy",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Texte de Wikisource (chapitres 1 et 15)",
+  "pages": [
+    {
+      "title": "Little Lord Fauntleroy/Chapter 1",
+      "revisionId": 13706713
+    },
+    {
+      "title": "Little Lord Fauntleroy/Chapter 15",
+      "revisionId": 15949475
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "fc067f60f920114efc758b05d1c8553acb0c62c0274737e2a46771e688a8d20c",
+  "bodyStart": {
+    "id": "p00003",
+    "textPrefix": "Cedric himself knew nothing whatever about it. It had never "
+  },
+  "bodyEnd": {
+    "id": "p00082",
+    "textPrefix": "\"Not to live there,\" he said. \"Not to live there; I want to "
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre, numéro, THE END."
+  ],
+  "titleMasks": [
+    "Fauntleroy"
+  ],
+  "readingOptions": []
+}

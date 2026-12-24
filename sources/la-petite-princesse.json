@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-petite-princesse",
+  "title": "La Petite Princesse",
+  "host": "en.wikisource.org",
+  "sourceLanguage": "en",
+  "edition": "Texte de Wikisource (édition de 1917, chapitres 1 et 19)",
+  "pages": [
+    {
+      "title": "A Little Princess/Chapter 1",
+      "revisionId": 7490124
+    },
+    {
+      "title": "A Little Princess/Chapter 19",
+      "revisionId": 5076837
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "991350fc7ba1d314dbfd723b9335f88740863d0ba89c993ba869302657b31332",
+  "bodyStart": {
+    "id": "p00004",
+    "textPrefix": "ONCE on a dark winter's day, when the yellow fog hung so thi"
+  },
+  "bodyEnd": {
+    "id": "p00125",
+    "textPrefix": "And, somehow, Sara felt as if she understood her, though she"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "en"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre, numéro et titre de chapitre."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

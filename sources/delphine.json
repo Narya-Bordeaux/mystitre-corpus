@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "delphine",
+  "title": "Delphine",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Garnier, 1869 (première partie et conclusion)",
+  "pages": [
+    {
+      "title": "Delphine/Première partie",
+      "revisionId": 6784513
+    },
+    {
+      "title": "Delphine/Conclusion",
+      "revisionId": 6743288
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "e1b4844320e53f4d91f9820b156f1f746e314417865b6ea07c6fc722182ba570",
+  "bodyStart": {
+    "id": "p00005",
+    "textPrefix": "Je serai trop heureuse, ma chère cousine, si je puis contrib"
+  },
+  "bodyEnd": {
+    "id": "p00457",
+    "textPrefix": "« On ne me répond pas, mais peut-être on m’entend. »"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclus : titre, partie, intitulé et date de la lettre I, FIN. Observations de l'autrice (préface) non prises."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

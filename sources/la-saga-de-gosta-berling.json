@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-saga-de-gosta-berling",
+  "title": "La Saga de Gösta Berling",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Traduction d'André Bellessort et Thekla Hammar, 1915 (début de l'introduction et chapitre XXVII)",
+  "pages": [
+    {
+      "title": "La Légende de Gösta Berling/Introduction/1",
+      "revisionId": 14399576
+    },
+    {
+      "title": "La Légende de Gösta Berling/XXVII",
+      "revisionId": 14411201
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "5f6abff098fdea447e0960d59c0d40d9e82e19b9ba0ec62868851acc4926b068",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Enfin, voilà le pasteur en chaire… Les paroissiens relevèren"
+  },
+  "bodyEnd": {
+    "id": "p00139",
+    "textPrefix": "Je dirai comme le petit Ruster. Durant une année, les abeill"
+  },
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "sv",
+    "translator": "André Bellessort et Thekla Hammar",
+    "translationYear": 1915,
+    "translatorDeathYear": 1953,
+    "translatorDeathYearSource": "https://fr.wikisource.org/w/index.php?title=Auteur:Thekla_Hammar&oldid=13900333",
+    "publicDomainBasis": "translatorDeathYear"
+  },
+  "registeredOn": "2026-12-24",
+  "notes": [
+    "Exclu : titre. L'introduction fait partie du roman (prologue)."
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}
