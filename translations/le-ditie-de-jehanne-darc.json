@@ -1,0 +1,57 @@
+{
+ "formatVersion": 1,
+ "bookId": "le-ditie-de-jehanne-darc",
+ "sourceLanguage": "fr",
+ "cleanTextSha256": "0092e4e722ee0bdff352f32b1a471bcb316dc736189e1468eabd35e8a920f847",
+ "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+ "speakers": {},
+ "opening": [
+  {
+   "id": "p00023.s1",
+   "original": "Je, Christine, qui ay plouré\nUnze ans en abbaye close\nOù j’ay toujours puis demouré\nQue Charles (c’est estrange chose !),\nLe filz du roy, se dire l’ose,\nS’en fouy de Paris, de tire,\nPar la traïson là enclose :\nOre à prime me prens à rire.",
+   "translation": "Moi, Christine, qui ai pleuré\nonze ans dans une abbaye close,\noù j’ai toujours demeuré depuis\nque Charles (c’est chose étrange !),\nle fils du roi, si j’ose le dire,\ns’enfuit de Paris d’une traite,\nenfermée là par la trahison :\nvoici que, pour la première fois, je me prends à rire."
+  },
+  {
+   "id": "p00025.s1",
+   "original": "A rire bonement de joie\nMe prens pour le temps, por vernage\nQui se départ, où je souloie\nMe tenir tristement en cage ;\nMais or changeray mon langage\nDe pleur en chant, quant recouvré\nAy bon temps. ......",
+   "translation": "À rire de bon cœur, de joie,\nje me prends, car voici que s’en va\nla saison d’hiver, où j’avais coutume\nde me tenir tristement en cage ;\nmais à présent je changerai mon langage\nde pleurs en chant, puisque j’ai retrouvé\nle beau temps…"
+  },
+  {
+   "id": "p00025.s2",
+   "original": "Bien me part avoir enduré.",
+   "translation": "Il me semble avoir assez enduré."
+  },
+  {
+   "id": "p00027.s1",
+   "original": "L’an mil quatre cens vingt et neuf,\nReprint à luire li soleil ;\nIl ramene le bon temps neuf\nQue on [n’] avoit veu du droit œil\nPuis longtemps ; dont plusieurs en deuil\nOrent vesqui.",
+   "translation": "L’an mil quatre cent vingt-neuf,\nle soleil se remit à luire ;\nil ramène le bon temps nouveau\nqu’on n’avait plus vu de ses yeux\ndepuis longtemps ; aussi beaucoup\nont-ils vécu dans le deuil."
+  }
+ ],
+ "closing": [
+  {
+   "id": "p00139.s2",
+   "original": "Or ordonner\nVeuillez vos cueurs et vous donner\nComme loyaulz François à lui,\nEt quand on l’orra sermonner\nN’en serés reprins de nulluy.",
+   "translation": "Veuillez à présent\ndisposer vos cœurs, et vous donner\nà lui en loyaux Français,\net quand on vous l’entendra dire,\nnul ne vous en blâmera."
+  },
+  {
+   "id": "p00141.s1",
+   "original": "Si pry Dieu qu’il mecte en courage\nA vous tous qu’ainsi le fassiez,\nAfin que le conseil o rage\nDe ces guerres soit effaciez,\nEt que vostre vie passiez\nEn paix sous votre chief greigneur,\nSi que jamais ne l’effaciez\nEt que vers vous soit bien seigneur.",
+   "translation": "Aussi je prie Dieu qu’il mette au cœur\nde vous tous d’agir de la sorte,\nafin que le cruel orage\nde ces guerres soit effacé,\net que vous passiez votre vie\nen paix sous votre souverain seigneur,\nsans jamais plus l’offenser,\net qu’il soit pour vous un bon maître."
+  },
+  {
+   "id": "p00141.s2",
+   "original": "Amen.",
+   "translation": "Amen."
+  },
+  {
+   "id": "p00143.s1",
+   "original": "Donné ce ditié par Christine,\nL’an dessusdit mil quatre cens\nEt vingt et neuf, le jour où fine\nLe mois de juillet.",
+   "translation": "Ce ditié fut donné par Christine,\nl’an susdit mil quatre cent\net vingt-neuf, le jour où s’achève\nle mois de juillet."
+  },
+  {
+   "id": "p00143.s2",
+   "original": "Mais j’entends\nQu’aucuns se tendront mal contens\nDe ce qu’il contient, car qui chière\nA embrunche et les yeux pesans,\nNe peut regarder la lumière.",
+   "translation": "Mais j’entends\nque certains seront mécontents\nde ce qu’il contient, car qui tient\nla tête basse et les yeux lourds\nne peut regarder la lumière."
+  }
+ ]
+}

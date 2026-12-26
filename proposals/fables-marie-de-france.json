@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "fables-marie-de-france",
+  "title": "Fables",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "fro",
+    "label": "Traduction par nos soins à partir de l'original (fro)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Poésies de Marie de France, éd. Roquefort, tome II : Prologue aux Fables et Conclusion",
+    "pages": [
+      {
+        "title": "Poésies de Marie de France (Roquefort)/Prologue aux Fables",
+        "revisionId": 10163833
+      },
+      {
+        "title": "Poésies de Marie de France (Roquefort)/Conclusion",
+        "revisionId": 10163610
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "741685b0ab5bc5e3f0eed46dce7105c7fe1a4e260b39c319197059955af3e79b"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-26",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "Ceux qui savent l’art de composer\ndevraient bien mettre tout leur soin\naux bons livres et aux écrits,\naux exemples et aux dits\nque les philosophes inventèrent,\nécrivirent et gardèrent en mémoire.\nIls écrivaient, par souci de morale,\nles bons proverbes qu’ils entendaient,\nafin que puissent s’amender\nceux qui mettraient leur esprit au bien ;\nainsi firent les anciens Pères.",
+    "original": "Cil ki seivent de Trovéure,\nDevreient bien mettre leur cure\nEs buns livres è es escris,\nE ès essamples, è ès dis,\nKe li Filosofe truvèrent,\nE escrirent è ramembrèrent.\nPar Moralité escriveient\nLes buns Proverbes ke il ooient ;\nKe cil amender se péuissent\nE lur entente en bien méissent ;\nSi firent li encien Père.",
+    "length": 373,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00007.s6",
+      "p00008.s1",
+      "p00008.s2"
+    ],
+    "french": "Le roi Henri, qui l’aima beaucoup,\nle traduisit ensuite en anglais,\net moi je l’ai rimé en français,\ntout comme je le trouvai d’abord.\nJe prie maintenant Dieu tout-puissant\nde me laisser entreprendre une telle œuvre,\navant que je doive rendre l’âme.\nLà-haut, tout droit au paradis :\ndites amen, que Dieu l’accorde.",
+    "original": "Li rois Henris qui moult l’ama\nLe translata puis en Engleiz\nE jeo l’ai rimé en Françeiz\nSi com gel’ truvai premièrement.\nOr prie à Dieu omnipotent\nQue tel œuvre me laist enprendre,\nAvant que puisse l’ame rendre.\nLa-suz en Paradiz tut dreit\nDites amen ke Deus l’ottreit.",
+    "length": 314,
+    "truncated": false
+  }
+}

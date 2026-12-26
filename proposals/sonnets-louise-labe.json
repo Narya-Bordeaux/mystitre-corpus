@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "sonnets-louise-labe",
+  "title": "Sonnets",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "frm",
+    "label": "Traduction par nos soins à partir de l'original (frm)"
+  },
+  "translatedBy": "Claude (agent), modernisation sur l'original, à relire",
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Élégies et Sonnets (Wikisource) : sonnets II et dernier",
+    "pages": [
+      {
+        "title": "Élégies et Sonnets/Ô beaus yeus bruns, ô regards destournez…",
+        "revisionId": 12786361
+      },
+      {
+        "title": "Élégies et Sonnets/Ne reprenez, Dames, si j'ay aymé…",
+        "revisionId": 12786822
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "75c73d02564088044abdf94ac472ff9c32b45efc30880e076616b1097515fd0b"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-26",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "Ô beaux yeux bruns, ô regards détournés,\nÔ chauds soupirs, ô larmes répandues,\nÔ noires nuits vainement attendues,\nÔ jours luisants vainement revenus :\nÔ tristes plaintes, ô désirs obstinés,\nÔ temps perdu, ô peines dépensées,\nÔ mille morts en mille rets tendues,\nÔ pires maux contre moi destinés.\nÔ rire, ô front, cheveux, bras, mains et doigts :\nÔ luth plaintif, viole, archet et voix :\nTant de flambeaux pour embraser une femme !",
+    "original": "Ô beaus yeus bruns, ô regards destournez,\nÔ chaus soupirs, ô larmes espandues,\nÔ noires nuits vainement attendues,\nÔ jours luisans vainement retournez :\nÔ tristes pleins, ô desirs obstinez,\nÔ tems perdu, ô peines despendues,\nÔ mile morts en mile rets tendues,\nÔ pires maus contre moi destinez.\nÔ ris, ô front, cheueus, bras, mains et doits :\nÔ lut pleintif, viole, archet et vois :\nTant de flambeaus pour ardre une femelle !",
+    "length": 431,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00004.s3",
+      "p00004.s4",
+      "p00004.s5"
+    ],
+    "french": "N’envenimez pas leurs pointes violentes,\nmais songez qu’Amour, à point nommé,\nsans que votre ardeur ait un Vulcain pour excuse,\nsans qu’on puisse accuser la beauté d’un Adonis,\npourra, s’il veut, vous rendre plus amoureuses,\navec moins d’occasions que je n’en eus,\net une passion plus étrange et plus forte.\nEt gardez-vous d’être plus malheureuses.",
+    "original": "N’aigrissez point leurs pointes violentes :\nMais estimez qu’Amour, à point nommé,\nSans votre ardeur d’un Vulcan excuser,\nSans la beauté d’Adonis acuser,\nPourra, s’il veut, plus vous rendre amoureuses.\nEn ayant moins que moy d’ocasion,\nEt plus d’estrange et forte passion.\nEt gardez vous d’estre plus malheureuses.",
+    "length": 348,
+    "truncated": false
+  }
+}

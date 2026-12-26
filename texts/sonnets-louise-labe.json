@@ -1,0 +1,74 @@
+{
+  "formatVersion": 1,
+  "bookId": "sonnets-louise-labe",
+  "sha256": "75c73d02564088044abdf94ac472ff9c32b45efc30880e076616b1097515fd0b",
+  "paragraphs": [
+    {
+      "id": "p00001",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "II"
+      ]
+    },
+    {
+      "id": "p00002",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Ô beaus yeus bruns, ô regards destournez,",
+        "Ô chaus soupirs, ô larmes espandues,",
+        "Ô noires nuits vainement attendues,",
+        "Ô jours luisans vainement retournez :",
+        "Ô tristes pleins, ô desirs obstinez,",
+        "Ô tems perdu, ô peines despendues,",
+        "Ô mile morts en mile rets tendues,",
+        "Ô pires maus contre moi destinez.",
+        "Ô ris, ô front, cheueus, bras, mains et doits :",
+        "Ô lut pleintif, viole, archet et vois :",
+        "Tant de flambeaus pour ardre une femelle !",
+        "De toy me plein, que tant de feus portant,",
+        "En tant d’endrois d’iceus mon cœur tatant,",
+        "N’en est sur toy volé quelque estincelle."
+      ]
+    },
+    {
+      "id": "p00003",
+      "page": 1,
+      "kind": "heading",
+      "lines": [
+        "XXIIII"
+      ]
+    },
+    {
+      "id": "p00004",
+      "page": 1,
+      "kind": "verse",
+      "lines": [
+        "Ne reprenez, Dames, si i’ay aymé :",
+        "Si i’ay senti mile torches ardantes,",
+        "Mile trauaus, mile douleurs mordantes :",
+        "Si en pleurant i’ay mon temps consumé,",
+        "Las que mon nom n’en soit par vous blamé.",
+        "Si i’ai failli, les peines sont presentes.",
+        "N’aigrissez point leurs pointes violentes :",
+        "Mais estimez qu’Amour, à point nommé,",
+        "Sans votre ardeur d’un Vulcan excuser,",
+        "Sans la beauté d’Adonis acuser,",
+        "Pourra, s’il veut, plus vous rendre amoureuses.",
+        "En ayant moins que moy d’ocasion,",
+        "Et plus d’estrange et forte passion.",
+        "Et gardez vous d’estre plus malheureuses."
+      ]
+    },
+    {
+      "id": "p00005",
+      "page": 1,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "fin des evvres de lovïze labe lionnoize"
+      ]
+    }
+  ]
+}

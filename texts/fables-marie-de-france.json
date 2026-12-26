@@ -1,0 +1,131 @@
+{
+  "formatVersion": 1,
+  "bookId": "fables-marie-de-france",
+  "sha256": "741685b0ab5bc5e3f0eed46dce7105c7fe1a4e260b39c319197059955af3e79b",
+  "paragraphs": [
+    {
+      "id": "p00001",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "PROLOGUE."
+      ]
+    },
+    {
+      "id": "p00002",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Cil ki seivent de Trovéure,",
+        "Devreient bien mettre leur cure",
+        "Es buns livres è es escris,",
+        "E ès essamples, è ès dis,",
+        "Ke li Filosofe truvèrent,",
+        "E escrirent è ramembrèrent.",
+        "Par Moralité escriveient"
+      ]
+    },
+    {
+      "id": "p00003",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Les buns Proverbes ke il ooient ;",
+        "Ke cil amender se péuissent",
+        "E lur entente en bien méissent ;",
+        "Si firent li encien Père.",
+        "Romulus qui fu Emperère,",
+        "A sun Fill escrit è manda,",
+        "E par essample li mustra,",
+        "Cum il se puist cuntreguetier,",
+        "K’hum ne le peust engingnier.",
+        "Izopes escrit à sun Mestre",
+        "Ki bien quenust lui è sun estre,",
+        "Unes Fables k’il ot truvées",
+        "De Griu en Laitin translatées ;",
+        "Mervoille en urent li plusur",
+        "K’il mist sun sens en tel labur ;",
+        "Mès n’i ad Fables, ne folie,",
+        "U il n’ad de filosofie",
+        "As essamples qui sunt après,",
+        "U des cuntes sunt li grant fès."
+      ]
+    },
+    {
+      "id": "p00004",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "A moi qui la rime en doit feire",
+        "N’avenist noient à retreire,",
+        "Plusurs paroles que i sunt.",
+        "Meiz ne purquant Cil m’en semunt",
+        "Ki Flourz est de Chevalerie,",
+        "D’anseignemenz de curteisie ;",
+        "E quant tex Hum m’en ad requise,",
+        "Ne voil lessier en nule guise",
+        "Que n’i mette traveil è peine ;",
+        "Or ke m’en tiegne pur vileine",
+        "Mult deit fère pur sa preière.",
+        "Ci cummencerai la primière",
+        "Des Fables k’Ysopez escrit,",
+        "K’à son Meistre manda et dist."
+      ]
+    },
+    {
+      "id": "p00005",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "Variantes."
+      ]
+    },
+    {
+      "id": "p00006",
+      "page": 1,
+      "kind": "heading",
+      "lines": [
+        "CONCLUSION."
+      ]
+    },
+    {
+      "id": "p00007",
+      "page": 1,
+      "kind": "verse",
+      "lines": [
+        "Au finement de cest escrit.",
+        "K’en Romanz ai turné et dit,",
+        "Me numerai par remembraunce ;",
+        "Marie ai num, si sui de Fraunce.",
+        "Puet bien estre ke Clers plusur",
+        "Si prenreient sot eus mun labur ;",
+        "Ne voil ke nus sor lui le die",
+        "Cil uvre mal qui sei ublie.",
+        "Pur amur le cumte Willaume,",
+        "Le plus vaillant de cest royaume,",
+        "M’entremis de cest livre feire",
+        "E de l’Angleiz en Roman treire.",
+        "Ysopet apeluns ce livre",
+        "Qu’il traveilla et fist escrire ;",
+        "De Griu en Latin le turna.",
+        "Li rois Henris qui moult l’ama",
+        "Le translata puis en Engleiz"
+      ]
+    },
+    {
+      "id": "p00008",
+      "page": 1,
+      "kind": "verse",
+      "lines": [
+        "E jeo l’ai rimé en Françeiz",
+        "Si com gel’ truvai premièrement.",
+        "Or prie à Dieu omnipotent",
+        "Que tel œuvre me laist enprendre,",
+        "Avant que puisse l’ame rendre.",
+        "La-suz en Paradiz tut dreit",
+        "Dites amen ke Deus l’ottreit."
+      ]
+    }
+  ]
+}

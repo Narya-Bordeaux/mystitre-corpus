@@ -1,0 +1,67 @@
+{
+ "formatVersion": 1,
+ "bookId": "fables-marie-de-france",
+ "sourceLanguage": "fr",
+ "cleanTextSha256": "741685b0ab5bc5e3f0eed46dce7105c7fe1a4e260b39c319197059955af3e79b",
+ "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+ "speakers": {},
+ "opening": [
+  {
+   "id": "p00002.s1",
+   "original": "Cil ki seivent de Trovéure,\nDevreient bien mettre leur cure\nEs buns livres è es escris,\nE ès essamples, è ès dis,\nKe li Filosofe truvèrent,\nE escrirent è ramembrèrent.",
+   "translation": "Ceux qui savent l’art de composer\ndevraient bien mettre tout leur soin\naux bons livres et aux écrits,\naux exemples et aux dits\nque les philosophes inventèrent,\nécrivirent et gardèrent en mémoire."
+  },
+  {
+   "id": "p00002.s2",
+   "original": "Par Moralité escriveient\nLes buns Proverbes ke il ooient ;\nKe cil amender se péuissent\nE lur entente en bien méissent ;\nSi firent li encien Père.",
+   "translation": "Ils écrivaient, par souci de morale,\nles bons proverbes qu’ils entendaient,\nafin que puissent s’amender\nceux qui mettraient leur esprit au bien ;\nainsi firent les anciens Pères."
+  },
+  {
+   "id": "p00003.s1",
+   "original": "Romulus qui fu Emperère,\nA sun Fill escrit è manda,\nE par essample li mustra,\nCum il se puist cuntreguetier,\nK’hum ne le peust engingnier.",
+   "translation": "Romulus, qui fut empereur,\nécrivit et manda à son fils,\net par des exemples lui montra\ncomment il pourrait se tenir sur ses gardes,\npour qu’on ne pût le tromper."
+  },
+  {
+   "id": "p00003.s2",
+   "original": "Izopes escrit à sun Mestre\nKi bien quenust lui è sun estre,\nUnes Fables k’il ot truvées\nDe Griu en Laitin translatées ;\nMervoille en urent li plusur\nK’il mist sun sens en tel labur ;\nMès n’i ad Fables, ne folie,\nU il n’ad de filosofie\nAs essamples qui sunt après,\nU des cuntes sunt li grant fès.",
+   "translation": "Ésope écrivit à son maître,\nqui le connaissait bien, lui et son caractère,\ndes Fables qu’il avait trouvées,\ntraduites du grec en latin ;\nbeaucoup s’émerveillèrent\nqu’il mît son esprit à un tel travail ;\nmais il n’est fable ni folie\noù il n’y ait de la philosophie\ndans les exemples qui viennent après,\noù les récits prennent tout leur poids."
+  }
+ ],
+ "closing": [
+  {
+   "id": "p00007.s2",
+   "original": "K’en Romanz ai turné et dit,\nMe numerai par remembraunce ;\nMarie ai num, si sui de Fraunce.",
+   "translation": "que j’ai mis en roman et raconté,\nje me nommerai, pour qu’on s’en souvienne :\nMarie est mon nom, et je suis de France."
+  },
+  {
+   "id": "p00007.s3",
+   "original": "Puet bien estre ke Clers plusur\nSi prenreient sot eus mun labur ;\nNe voil ke nus sor lui le die\nCil uvre mal qui sei ublie.",
+   "translation": "Il se peut bien que plusieurs clercs\ns’attribuent mon travail ;\nje ne veux pas qu’aucun le dise sien :\nil agit mal, celui qui s’oublie."
+  },
+  {
+   "id": "p00007.s4",
+   "original": "Pur amur le cumte Willaume,\nLe plus vaillant de cest royaume,\nM’entremis de cest livre feire\nE de l’Angleiz en Roman treire.",
+   "translation": "Pour l’amour du comte Guillaume,\nle plus vaillant de ce royaume,\nj’ai entrepris de faire ce livre\net de le tirer de l’anglais en roman."
+  },
+  {
+   "id": "p00007.s5",
+   "original": "Ysopet apeluns ce livre\nQu’il traveilla et fist escrire ;\nDe Griu en Latin le turna.",
+   "translation": "Nous appelons Ysopet ce livre\nqu’il travailla et fit écrire ;\nil le tourna du grec en latin."
+  },
+  {
+   "id": "p00007.s6",
+   "original": "Li rois Henris qui moult l’ama\nLe translata puis en Engleiz\nE jeo l’ai rimé en Françeiz\nSi com gel’ truvai premièrement.",
+   "translation": "Le roi Henri, qui l’aima beaucoup,\nle traduisit ensuite en anglais,\net moi je l’ai rimé en français,\ntout comme je le trouvai d’abord."
+  },
+  {
+   "id": "p00008.s1",
+   "original": "Or prie à Dieu omnipotent\nQue tel œuvre me laist enprendre,\nAvant que puisse l’ame rendre.",
+   "translation": "Je prie maintenant Dieu tout-puissant\nde me laisser entreprendre une telle œuvre,\navant que je doive rendre l’âme."
+  },
+  {
+   "id": "p00008.s2",
+   "original": "La-suz en Paradiz tut dreit\nDites amen ke Deus l’ottreit.",
+   "translation": "Là-haut, tout droit au paradis :\ndites amen, que Dieu l’accorde."
+  }
+ ]
+}
