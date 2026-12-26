@@ -42,8 +42,8 @@
     "textPrefix": ", au notaire.\nAllons, monsieur, suivez l’ordre que j’ai pres"
   },
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc"
   },
   "registeredOn": "2026-11-17",
   "notes": [

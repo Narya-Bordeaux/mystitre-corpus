@@ -3,11 +3,11 @@
   "bookId": "lettres-persanes",
   "title": "Lettres persanes",
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr",
-    "label": "Texte original libre de droits"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc",
+    "label": "Traduction par nos soins à partir de l'original (frc)"
   },
-  "translatedBy": null,
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
   "source": {
     "host": "fr.wikisource.org",
     "edition": "Lettres persanes (Wikisource, texte des éditions anciennes à l'orthographe d'époque, éditeur non indiqué)",
@@ -25,7 +25,7 @@
     "cleanTextSha256": "b17cb6adcec16bd0445befc866e57e4412fe6d2aee73a0d97e22e462e4c8ca98"
   },
   "titleMasks": [],
-  "createdOn": "2026-11-17",
+  "createdOn": "2026-12-26",
   "opening": {
     "sentenceIds": [
       "p00004.s1",
@@ -44,7 +44,7 @@
       "p00018.s2",
       "p00018.s3"
     ],
-    "french": "Nous étions tous deux heureux ; tu me croyois trompée, et je te trompais.\nCe langage, sans doute, te paroît nouveau. Seroit-il possible qu’après t’avoir accablé de douleurs, je te forçasse encore d’admirer mon courage ? Mais c’en est fait, le poison me consume, ma force m’abandonne ; la plume me tombe des mains ; je sens affaiblir jusqu’à ma haine ; je me meurs.",
+    "french": "Nous étions tous deux heureux ; tu me croyais trompée, et je te trompais.\nCe langage, sans doute, te paraît nouveau. Serait-il possible qu’après t’avoir accablé de douleurs, je te forçasse encore d’admirer mon courage ? Mais c’en est fait, le poison me consume, ma force m’abandonne ; la plume me tombe des mains ; je sens affaiblir jusqu’à ma haine ; je me meurs.",
     "original": "Nous étions tous deux heureux ; tu me croyois trompée, et je te trompais.\nCe langage, sans doute, te paroît nouveau. Seroit-il possible qu’après t’avoir accablé de douleurs, je te forçasse encore d’admirer mon courage ? Mais c’en est fait, le poison me consume, ma force m’abandonne ; la plume me tombe des mains ; je sens affaiblir jusqu’à ma haine ; je me meurs.",
     "length": 364,
     "truncated": false

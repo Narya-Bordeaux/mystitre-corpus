@@ -9,3 +9,8 @@
 - **Points douteux** : orthographe d'époque conservée (« avoit », « étoit »). Découpage en phrases correct. Ouverture : l'incipit est celui du cadre (le porteur Hindbad), pas du premier voyage, car le conte s'ouvre ainsi.
 - **Écart avec l'ancienne citation** : ancienne fin générique remplacée par la vraie fin (audit : D/F).
 - **Hésitation de la consigne** : choix de ne garder que le cadre et le septième voyage (« deux bouts ») pour une œuvre en sept voyages enregistrés par Wikisource sur pages séparées.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traduction de Galland, orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 467 caractères, clôture 476 caractères.

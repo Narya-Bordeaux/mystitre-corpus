@@ -3,11 +3,11 @@
   "bookId": "la-princesse-de-montpensier",
   "title": "La Princesse de Montpensier",
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr",
-    "label": "Texte original libre de droits"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc",
+    "label": "Traduction par nos soins à partir de l'original (frc)"
   },
-  "translatedBy": null,
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
   "source": {
     "host": "fr.wikisource.org",
     "edition": "Œuvres complètes de La Fayette, Tencin et Fontaines, Lepetit, 1820, tome 2",
@@ -21,13 +21,13 @@
     "cleanTextSha256": "932cbbdd696cb276359367d2edee5e429f8bbf6389c4be05768d8290852057c0"
   },
   "titleMasks": [],
-  "createdOn": "2026-12-24",
+  "createdOn": "2026-12-26",
   "opening": {
     "sentenceIds": [
       "p00003.s1",
       "p00003.s2"
     ],
-    "french": "Pendant que la guerre civile déchirait la France sous le règne de Charles IX, l’amour ne laissait pas de trouver sa place parmi tant de désordres, et d’en causer beaucoup dans son empire. La fille unique du marquis de Mézière, héritière très-considérable, et par ses grands biens, et par l’illustre maison d’Anjou, dont elle était descendue, était promise au duc du Maine, cadet du duc de Guise, que l’on a depuis appelé le Balafré.",
+    "french": "Pendant que la guerre civile déchirait la France sous le règne de Charles IX, l’amour ne laissait pas de trouver sa place parmi tant de désordres, et d’en causer beaucoup dans son empire. La fille unique du marquis de Mézière, héritière très considérable, et par ses grands biens, et par l’illustre maison d’Anjou, dont elle était descendue, était promise au duc du Maine, cadet du duc de Guise, que l’on a depuis appelé le Balafré.",
     "original": "Pendant que la guerre civile déchirait la France sous le règne de Charles IX, l’amour ne laissait pas de trouver sa place parmi tant de désordres, et d’en causer beaucoup dans son empire. La fille unique du marquis de Mézière, héritière très-considérable, et par ses grands biens, et par l’illustre maison d’Anjou, dont elle était descendue, était promise au duc du Maine, cadet du duc de Guise, que l’on a depuis appelé le Balafré.",
     "length": 432,
     "truncated": false

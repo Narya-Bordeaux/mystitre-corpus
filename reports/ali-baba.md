@@ -11,3 +11,8 @@
 
 ## Points communs au lot
 Trois contes de Galland (éd. Le Normant, 1806), libres par la règle d'ancienneté, pas de traduction à faire ni de correction déclarée. Chaque fois, le nom du héros dans les extraits a exigé un masque (test des fuites), y compris « Aladdin » ≠ titre « Aladin ». Les phrases de cadre de Schéhérazade sont exclues des bornes ; la moralité finale d'Aladdin a été écartée (choix discutable).
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traduction de Galland, orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 351 caractères, clôture 310 caractères.

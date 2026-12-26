@@ -8,3 +8,8 @@
 - **Points douteux** : l'orthographe du XVIᵉ siècle subsiste dans les extraits ; je ne l'ai pas modernisée (ce serait réécrire). Découpage juste. Titre non visible, aucun masque.
 - **Écart avec l'ancienne citation** : non comparé (non listée à l'audit).
 - **Hésitation** : choisir entre cet exemplaire (complet mais en graphie ancienne) et l'édition Musart (graphie modernisée mais incomplète) ; j'ai pris la complétude.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traduit du moyen français en français d'aujourd'hui (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 303 caractères, clôture 437 caractères.

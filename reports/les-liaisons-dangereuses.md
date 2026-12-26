@@ -7,3 +7,8 @@
 - **Points douteux** : la clôture est prise dans la lettre 175 ; la phrase « liaison dangereuse » (p00020.s1) n'est pas dans l'extrait, donc pas de masque. Découpage des phrases juste.
 - **Contrôles** : verify, format_book_json, check_decoys, flutter test test/data, tests corpus : tous en code 0.
 - **Hésitation** : le dernier paragraphe « … » (ligne de points) de la lettre 175 n'apparaît pas dans le corpus ; sans incidence sur les extraits.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traité comme une traduction du français classique : orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 459 caractères, clôture 407 caractères.

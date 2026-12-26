@@ -6,3 +6,8 @@
 - **Extraits** : ouverture 317 caractères (3 phrases : fin de la réplique d'Éraste puis premiers vers de la sérénade), clôture 349 caractères (4 phrases, chœur final).
 - **Points douteux** : l'ouverture est une réplique de metteur en scène (Éraste congédie les musiciens) suivie de chant ; l'ancienne citation n'a pas été comparée. Découpage des vers acceptable. Aucun masque de titre nécessaire.
 - **Contrôles** : format, leurres, flutter test test/data, tests du moteur : code 0.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traité comme une traduction du français classique : orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 317 caractères, clôture 349 caractères.

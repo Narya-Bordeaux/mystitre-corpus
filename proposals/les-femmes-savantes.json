@@ -3,11 +3,11 @@
   "bookId": "les-femmes-savantes",
   "title": "Les Femmes savantes",
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr",
-    "label": "Texte original libre de droits"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc",
+    "label": "Traduction par nos soins à partir de l'original (frc)"
   },
-  "translatedBy": null,
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
   "source": {
     "host": "fr.wikisource.org",
     "edition": "Œuvres complètes de Molière, édition Louandre, 1910 (Wikisource)",
@@ -69,7 +69,7 @@
     "p00848 : remplacement ample (16 caractères changés)",
     "p00851 : remplacement ample (14 caractères changés)"
   ],
-  "createdOn": "2026-11-17",
+  "createdOn": "2026-12-26",
   "opening": {
     "sentenceIds": [
       "p00017.s1",
@@ -79,7 +79,7 @@
       "p00019.s1",
       "p00019.s2"
     ],
-    "french": "ARMANDE. — Quoi ! le beau nom de fille est un titre, ma sœur,\nDont vous voulez quitter la charmante douceur ?\nEt de vous marier vous osez faire fête ?\nCe vulgaire dessein vous peut monter en tête ?\nHENRIETTE. — Oui, ma sœur.\nARMANDE. — Ah ! ce oui se peut-il supporter ?\nEt sans un mal de cœur sauroit-on l’écouter ?",
+    "french": "ARMANDE. — Quoi ! le beau nom de fille est un titre, ma sœur,\nDont vous voulez quitter la charmante douceur ?\nEt de vous marier vous osez faire fête ?\nCe vulgaire dessein vous peut monter en tête ?\nHENRIETTE. — Oui, ma sœur.\nARMANDE. — Ah ! ce oui se peut-il supporter ?\nEt sans un mal de cœur saurait-on l’écouter ?",
     "original": "ARMANDE. — Quoi ! le beau nom de fille est un titre, ma sœur,\nDont vous voulez quitter la charmante douceur ?\nEt de vous marier vous osez faire fête ?\nCe vulgaire dessein vous peut monter en tête ?\nHENRIETTE. — Oui, ma sœur.\nARMANDE. — Ah ! ce oui se peut-il supporter ?\nEt sans un mal de cœur sauroit-on l’écouter ?",
     "length": 316,
     "truncated": false

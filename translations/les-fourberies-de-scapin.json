@@ -1,0 +1,198 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-fourberies-de-scapin",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "ce3adf0903467502c82aca241c6fbbb26c6948d8472e39e04adcf9ed6cd502bd",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {
+    "ARGANTE": "ARGANTE",
+    "GÉRONTE": "GÉRONTE",
+    "OCTAVE": "OCTAVE",
+    "SCAPIN": "SCAPIN",
+    "SYLVESTRE": "SYLVESTRE"
+  },
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "Ah ! fâcheuses nouvelles pour un cœur amoureux !",
+      "translation": "Ah ! fâcheuses nouvelles pour un cœur amoureux !"
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Dures extrémités où je me vois réduit !",
+      "translation": "Dures extrémités où je me vois réduit !"
+    },
+    {
+      "id": "p00004.s3",
+      "original": "Tu viens, Sylvestre, d’apprendre au port, que mon père revient ?",
+      "translation": "Tu viens, Sylvestre, d’apprendre au port, que mon père revient ?"
+    },
+    {
+      "id": "p00005.s1",
+      "original": "Oui.",
+      "translation": "Oui."
+    },
+    {
+      "id": "p00006.s1",
+      "original": "Qu’il arrive ce matin même ?",
+      "translation": "Qu’il arrive ce matin même ?"
+    },
+    {
+      "id": "p00007.s1",
+      "original": "Ce matin même.",
+      "translation": "Ce matin même."
+    },
+    {
+      "id": "p00008.s1",
+      "original": "Et qu’il revient dans la résolution de me marier ?",
+      "translation": "Et qu’il revient dans la résolution de me marier ?"
+    },
+    {
+      "id": "p00009.s1",
+      "original": "Oui.",
+      "translation": "Oui."
+    },
+    {
+      "id": "p00010.s1",
+      "original": "Avec une fille du seigneur Géronte ?",
+      "translation": "Avec une fille du seigneur Géronte ?"
+    },
+    {
+      "id": "p00011.s1",
+      "original": "Du seigneur Géronte.",
+      "translation": "Du seigneur Géronte."
+    },
+    {
+      "id": "p00012.s1",
+      "original": "Et que cette fille est mandée de Tarente ici pour cela ?",
+      "translation": "Et que cette fille est mandée de Tarente ici pour cela ?"
+    },
+    {
+      "id": "p00013.s1",
+      "original": "Oui.",
+      "translation": "Oui."
+    },
+    {
+      "id": "p00014.s1",
+      "original": "Et tu tiens ces nouvelles de mon oncle ?",
+      "translation": "Et tu tiens ces nouvelles de mon oncle ?"
+    },
+    {
+      "id": "p00015.s1",
+      "original": "De votre oncle.",
+      "translation": "De votre oncle."
+    },
+    {
+      "id": "p00016.s1",
+      "original": "À qui mon père les a mandées par une lettre ?",
+      "translation": "À qui mon père les a mandées par une lettre ?"
+    },
+    {
+      "id": "p00017.s1",
+      "original": "Par une lettre.",
+      "translation": "Par une lettre."
+    },
+    {
+      "id": "p00018.s1",
+      "original": "Et cet oncle, dis-tu, sait toutes nos affaires ?",
+      "translation": "Et cet oncle, dis-tu, sait toutes nos affaires ?"
+    },
+    {
+      "id": "p00019.s1",
+      "original": "Toutes nos affaires.",
+      "translation": "Toutes nos affaires."
+    },
+    {
+      "id": "p00020.s1",
+      "original": "Ah ! parle, si tu veux, et ne te fais point, de la sorte, arracher les mots de la bouche.",
+      "translation": "Ah ! parle, si tu veux, et ne te fais point, de la sorte, arracher les mots de la bouche."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00502.s1",
+      "original": "Tais-toi, te dis-je ; j’oublie tout.",
+      "translation": "Tais-toi, te dis-je ; j’oublie tout."
+    },
+    {
+      "id": "p00503.s1",
+      "original": "Hélas ! quelle bonté !",
+      "translation": "Hélas ! quelle bonté !"
+    },
+    {
+      "id": "p00503.s2",
+      "original": "Mais est-ce de bon cœur, monsieur, que vous me pardonnez ces coups de bâton que…",
+      "translation": "Mais est-ce de bon cœur, monsieur, que vous me pardonnez ces coups de bâton que…"
+    },
+    {
+      "id": "p00504.s1",
+      "original": "Hé ! oui.",
+      "translation": "Hé ! oui."
+    },
+    {
+      "id": "p00504.s2",
+      "original": "Ne parlons plus de rien ; je te pardonne tout : voilà qui est fait.",
+      "translation": "Ne parlons plus de rien ; je te pardonne tout : voilà qui est fait."
+    },
+    {
+      "id": "p00505.s1",
+      "original": "Ah !",
+      "translation": "Ah !"
+    },
+    {
+      "id": "p00505.s2",
+      "original": "Monsieur, je me sens tout soulagé depuis cette parole.",
+      "translation": "Monsieur, je me sens tout soulagé depuis cette parole."
+    },
+    {
+      "id": "p00506.s1",
+      "original": "Oui ; mais je te pardonne, à la charge que tu mourras.",
+      "translation": "Oui ; mais je te pardonne, à la charge que tu mourras."
+    },
+    {
+      "id": "p00507.s1",
+      "original": "Comment !",
+      "translation": "Comment !"
+    },
+    {
+      "id": "p00507.s2",
+      "original": "Monsieur ?",
+      "translation": "Monsieur ?"
+    },
+    {
+      "id": "p00508.s1",
+      "original": "Je me dédis de ma parole, si tu réchappes.",
+      "translation": "Je me dédis de ma parole, si tu réchappes."
+    },
+    {
+      "id": "p00509.s1",
+      "original": "Ahi, ahi.",
+      "translation": "Ahi, ahi."
+    },
+    {
+      "id": "p00509.s2",
+      "original": "Voilà mes foiblesses qui me reprennent.",
+      "translation": "Voilà mes faiblesses qui me reprennent."
+    },
+    {
+      "id": "p00510.s1",
+      "original": "Seigneur Géronte, en faveur de notre joie, il faut lui pardonner sans condition.",
+      "translation": "Seigneur Géronte, en faveur de notre joie, il faut lui pardonner sans condition."
+    },
+    {
+      "id": "p00511.s1",
+      "original": "Soit.",
+      "translation": "Soit."
+    },
+    {
+      "id": "p00512.s1",
+      "original": "Allons souper ensemble, pour mieux goûter notre plaisir.",
+      "translation": "Allons souper ensemble, pour mieux goûter notre plaisir."
+    },
+    {
+      "id": "p00513.s1",
+      "original": "Et moi, qu’on me porte au bout de la table, en attendant que je meure.",
+      "translation": "Et moi, qu’on me porte au bout de la table, en attendant que je meure."
+    }
+  ]
+}

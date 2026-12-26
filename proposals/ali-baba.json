@@ -10,9 +10,10 @@
     "translatorDeathYear": null,
     "translatorDeathYearSource": null,
     "publicDomainBasis": "translationAge",
-    "label": "Traduction libre de droits (Antoine Galland, 1806)"
+    "spellingModernized": true,
+    "label": "Traduction libre de droits (Antoine Galland, 1806), orthographe modernisée"
   },
-  "translatedBy": null,
+  "translatedBy": "Claude (agent), orthographe de la traduction modernisée, à relire",
   "source": {
     "host": "fr.wikisource.org",
     "edition": "Les Mille et Une Nuits, tome VI, Le Normant, 1806 (tomes I à VII traduits par Antoine Galland), d'après Wikisource",
@@ -28,13 +29,13 @@
   "titleMasks": [
     "Ali Baba"
   ],
-  "createdOn": "2026-11-17",
+  "createdOn": "2026-12-26",
   "opening": {
     "sentenceIds": [
       "p00004.s1",
       "p00004.s2"
     ],
-    "french": "Puissant sultan, dit-elle, dans une ville de Perse, aux confins des états de votre Majesté, il y avoit deux frères, dont l’un se nommoit Cassim, et l’autre [TITRE]. Comme leur père ne leur avoit laissé que peu de biens, et qu’ils les avoient partagés également, il semble que leur fortune devoit être égale : le hasard néanmoins en disposa autrement.",
+    "french": "Puissant sultan, dit-elle, dans une ville de Perse, aux confins des états de votre Majesté, il y avait deux frères, dont l’un se nommait Cassim, et l’autre [TITRE]. Comme leur père ne leur avait laissé que peu de biens, et qu’ils les avaient partagés également, il semble que leur fortune devait être égale : le hasard néanmoins en disposa autrement.",
     "original": "Puissant sultan, dit-elle, dans une ville de Perse, aux confins des états de votre Majesté, il y avoit deux frères, dont l’un se nommoit Cassim, et l’autre Ali Baba. Comme leur père ne leur avoit laissé que peu de biens, et qu’ils les avoient partagés également, il semble que leur fortune devoit être égale : le hasard néanmoins en disposa autrement.",
     "length": 351,
     "truncated": false

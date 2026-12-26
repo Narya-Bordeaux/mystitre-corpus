@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-prince-cheri",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "90be7e35a1f5d7e030309a49a871d16da3887b3236eab91ef5f493d69a25db5f",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Il y avait une fois un roi qui était si honnête homme, que ses sujets l’appelaient le roi bon.",
+      "translation": "Il y avait une fois un roi qui était si honnête homme, que ses sujets l’appelaient le roi bon."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "Un jour qu’il était à la chasse, un petit lapin blanc, que les chiens allaient tuer, se jeta dans ses bras.",
+      "translation": "Un jour qu’il était à la chasse, un petit lapin blanc, que les chiens allaient tuer, se jeta dans ses bras."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "Le roi caressa ce petit lapin, et dit : Puisqu’il s’est mis sous ma protection, je ne veux pas qu’on lui fasse du mal.",
+      "translation": "Le roi caressa ce petit lapin, et dit : Puisqu’il s’est mis sous ma protection, je ne veux pas qu’on lui fasse du mal."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "Il porta ce petit lapin dans son palais, et il lui fit donner une jolie petite maison, et de bonnes herbes à manger.",
+      "translation": "Il porta ce petit lapin dans son palais, et il lui fit donner une jolie petite maison, et de bonnes herbes à manger."
+    },
+    {
+      "id": "p00003.s5",
+      "original": "La nuit, quand il fut seul dans sa chambre, il vit paraître une belle dame ; elle n’avait point d’habits d’or, et d’argent ; mais sa robe était blanche comme la neige : et, au lieu de coiffure, elle avait une couronne de roses blanches sur sa tête.",
+      "translation": "La nuit, quand il fut seul dans sa chambre, il vit paraître une belle dame ; elle n’avait point d’habits d’or, et d’argent ; mais sa robe était blanche comme la neige : et, au lieu de coiffure, elle avait une couronne de roses blanches sur sa tête."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00015.s2",
+      "original": "Le prince ne pouvait se lasser de la remercier de ses bontés, et Zélie, enchantée d’apprendre que le prince détestait les égaremens, lui confirmait l’aveu de sa tendresse.",
+      "translation": "Le prince ne pouvait se lasser de la remercier de ses bontés, et Zélie, enchantée d’apprendre que le prince détestait les égarements, lui confirmait l’aveu de sa tendresse."
+    },
+    {
+      "id": "p00015.s3",
+      "original": "Levez-vous, mes enfans, leur dit la fée, je vais vous transporter dans votre palais, pour rendre à Chéri une couronne, de laquelle ses vices l’avaient rendu indigne.",
+      "translation": "Levez-vous, mes enfants, leur dit la fée, je vais vous transporter dans votre palais, pour rendre à Chéri une couronne, de laquelle ses vices l’avaient rendu indigne."
+    },
+    {
+      "id": "p00015.s4",
+      "original": "À peine eut-elle cessé de parler, qu’ils se trouvèrent dans la chambre de Suliman, qui charmé de revoir son cher maître, devenu vertueux, lui abandonna le trône et resta le plus fidèle de ses sujets.",
+      "translation": "À peine eut-elle cessé de parler, qu’ils se trouvèrent dans la chambre de Suliman, qui charmé de revoir son cher maître, devenu vertueux, lui abandonna le trône et resta le plus fidèle de ses sujets."
+    },
+    {
+      "id": "p00015.s5",
+      "original": "Chéri régna long-tems avec Zélie, et on dit qu’il s’appliqua tellement à ses devoirs, que la bague qu’il avait reprise, ne le piqua pas une seule fois jusqu’au sang.",
+      "translation": "Chéri régna longtemps avec Zélie, et on dit qu’il s’appliqua tellement à ses devoirs, que la bague qu’il avait reprise, ne le piqua pas une seule fois jusqu’au sang."
+    }
+  ]
+}

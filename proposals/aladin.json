@@ -10,9 +10,10 @@
     "translatorDeathYear": null,
     "translatorDeathYearSource": null,
     "publicDomainBasis": "translationAge",
-    "label": "Traduction libre de droits (Antoine Galland, 1806)"
+    "spellingModernized": true,
+    "label": "Traduction libre de droits (Antoine Galland, 1806), orthographe modernisée"
   },
-  "translatedBy": null,
+  "translatedBy": "Claude (agent), orthographe de la traduction modernisée, à relire",
   "source": {
     "host": "fr.wikisource.org",
     "edition": "Les Mille et Une Nuits, tome V, Le Normant, 1806 (tomes I à VII traduits par Antoine Galland), d'après Wikisource",
@@ -32,13 +33,13 @@
   "titleMasks": [
     "Aladdin"
   ],
-  "createdOn": "2026-11-17",
+  "createdOn": "2026-12-26",
   "opening": {
     "sentenceIds": [
       "p00004.s1",
       "p00004.s2"
     ],
-    "french": "Sire, dans la capitale d’un royaume de la Chine, très-riche et d’une vaste étendue, dont le nom ne me vient pas présentement à la mémoire, il y avoit un tailleur nommé Mustafa, sans autre distinction que celle que sa profession lui donnoit. Mustafa le tailleur étoit fort pauvre, et son travail lui produisoit à peine de quoi le faire subsister lui et sa femme, et un fils que Dieu leur avoit donné.",
+    "french": "Sire, dans la capitale d’un royaume de la Chine, très riche et d’une vaste étendue, dont le nom ne me vient pas présentement à la mémoire, il y avait un tailleur nommé Mustafa, sans autre distinction que celle que sa profession lui donnait. Mustafa le tailleur était fort pauvre, et son travail lui produisait à peine de quoi le faire subsister lui et sa femme, et un fils que Dieu leur avait donné.",
     "original": "Sire, dans la capitale d’un royaume de la Chine, très-riche et d’une vaste étendue, dont le nom ne me vient pas présentement à la mémoire, il y avoit un tailleur nommé Mustafa, sans autre distinction que celle que sa profession lui donnoit. Mustafa le tailleur étoit fort pauvre, et son travail lui produisoit à peine de quoi le faire subsister lui et sa femme, et un fils que Dieu leur avoit donné.",
     "length": 399,
     "truncated": false
@@ -49,9 +50,9 @@
       "p00347.s3",
       "p00347.s4"
     ],
-    "french": "Peu d’années après le sultan mourut dans une grande vieillesse. Comme il ne laissa pas d’enfans mâles, la princesse Badroulboudour en qualité de légitime héritière, lui succéda et communiqua la puissance suprême à [TITRE]. Ils régnèrent ensemble de longues années, et laissèrent une illustre postérité.",
+    "french": "Peu d’années après le sultan mourut dans une grande vieillesse. Comme il ne laissa pas d’enfants mâles, la princesse Badroulboudour en qualité de légitime héritière, lui succéda et communiqua la puissance suprême à [TITRE]. Ils régnèrent ensemble de longues années, et laissèrent une illustre postérité.",
     "original": "Peu d’années après le sultan mourut dans une grande vieillesse. Comme il ne laissa pas d’enfans mâles, la princesse Badroulboudour en qualité de légitime héritière, lui succéda et communiqua la puissance suprême à Aladdin. Ils régnèrent ensemble de longues années, et laissèrent une illustre postérité.",
-    "length": 302,
+    "length": 303,
     "truncated": false
   }
 }

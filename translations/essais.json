@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "essais",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "665c098585cdac9e71656bcf139d9d9fcdb78c20537773f58cadf21cb300a7ce",
+  "translatedBy": "Claude (agent), traduction sur l’original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00002.s1",
+      "original": "La plus commune façon d’amollir les cœurs de ceux qu’on a offensez, lors qu’ayant la vengeance en main, ils nous tiennent à leur mercy, c’est de les esmouvoir par summission à commiseration et à pitié : Toutesfois la braverie, et la constance, moyens tous contraires, ont quelquefois servi à ce mesme effect.",
+      "translation": "La façon la plus commune d’attendrir le cœur de ceux qu’on a offensés, quand, tenant la vengeance en main, ils nous ont à leur merci, est de les émouvoir par la soumission, à la compassion et à la pitié. Pourtant la hardiesse et la fermeté, moyens tout contraires, ont quelquefois produit le même effet."
+    },
+    {
+      "id": "p00002.s2",
+      "original": "Edouard prince de Galles, celuy qui regenta ſi long tẽps noſtre Guienne : perſonnage, duquel les conditions & la fortune ont beaucoup de notables parties de grandeur, ayant eſté bien fort offencé par les Limoſins, & prenant leur ville par force, ne peut eſtre arreſté par les cris du peuple, & des femmes, & enfans abandonnez à la boucherie, luy criants mercy, & ſe iettans à ſes pieds, iuſqu’à ce que paſſant touſiours outre dans la ville, il apperceut trois gentils-hommes François, qui d’vne hardieſſe incroyable ſouſtenoyent ſeuls l’effort de ſon armee victorieuſe.",
+      "translation": "Édouard, prince de Galles, celui qui gouverna si longtemps notre Guyenne, personnage dont le caractère et la fortune ont beaucoup de remarquables traits de grandeur, ayant été très fortement offensé par les Limousins et prenant leur ville de force, ne put être arrêté par les cris du peuple, des femmes et des enfants abandonnés au massacre, qui lui demandaient grâce et se jetaient à ses pieds, jusqu’à ce que, avançant toujours dans la ville, il aperçût trois gentilshommes français qui, avec une hardiesse incroyable, soutenaient seuls l’assaut de son armée victorieuse."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00062.s2",
+      "original": "Nous cherchons d’autres conditions, pour n’entendre l’usage des nostres, et sortons hors de nous, pour ne sçavoir quel il y fait.",
+      "translation": "Nous recherchons d’autres conditions, faute de comprendre l’usage des nôtres, et sortons de nous-mêmes, faute de savoir ce qui s’y passe."
+    },
+    {
+      "id": "p00062.s3",
+      "original": "Si avons nous beau monter sur des eschasses, car sur des eschasses encores faut-il marcher de nos jambes.",
+      "translation": "Pourtant nous avons beau monter sur des échasses, car sur des échasses il faut encore marcher avec nos jambes."
+    },
+    {
+      "id": "p00062.s4",
+      "original": "Et au plus eslevé throne du monde si ne sommes assis que sus nostre cul.",
+      "translation": "Et sur le trône le plus élevé du monde, nous ne sommes pourtant assis que sur notre cul."
+    },
+    {
+      "id": "p00062.s5",
+      "original": "Les plus belles vies sont, à mon gré, celles qui se rangent au modelle commun et humain, avec ordre, mais sans miracle et sans extravagance.",
+      "translation": "Les plus belles vies sont, à mon avis, celles qui se conforment au modèle commun et humain, avec ordre, mais sans miracle et sans extravagance."
+    },
+    {
+      "id": "p00062.s6",
+      "original": "Or la vieillesse a un peu besoin d’estre traictée plus tendrement.",
+      "translation": "Or la vieillesse a un peu besoin d’être traitée plus tendrement."
+    },
+    {
+      "id": "p00062.s7",
+      "original": "Recommandons la à ce Dieu, protecteur de santé et de sagesse, mais gaye et sociale :\nFrui paratis et valido mihi,\nLatoe, dones, et, precor, integra\nCum mente, nec turpem senectam\nDegere, nec cythara carentem.",
+      "translation": "Recommandons-la à ce dieu protecteur de la santé et de la sagesse, mais d’une sagesse gaie et sociable :\nFrui paratis et valido mihi,\nLatoe, dones, et, precor, integra\nCum mente, nec turpem senectam\nDegere, nec cythara carentem."
+    }
+  ]
+}

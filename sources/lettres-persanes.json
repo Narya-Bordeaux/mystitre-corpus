@@ -26,8 +26,8 @@
     "textPrefix": "Ce langage, sans doute, te paroît nouveau. Seroit-il possibl"
   },
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc"
   },
   "registeredOn": "2026-11-17",
   "notes": [

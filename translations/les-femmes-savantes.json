@@ -1,0 +1,130 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-femmes-savantes",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "e92ed2a719d129cdd94e2054cdddfd8e268c48a9b3f5ba3a2ace888ef2c206d3",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {
+    "ARAMANDE": "ARMANDE",
+    "ARISTE": "ARISTE",
+    "ARMANDE": "ARMANDE",
+    "BÉLISE": "BÉLISE",
+    "CHRYSALE": "CHRYSALE",
+    "HENRIETTE": "HENRIETTE",
+    "PHILAMINTE": "PHILAMINTE"
+  },
+  "opening": [
+    {
+      "id": "p00017.s1",
+      "original": "Quoi ! le beau nom de fille est un titre, ma sœur,\nDont vous voulez quitter la charmante douceur ?",
+      "translation": "Quoi ! le beau nom de fille est un titre, ma sœur,\nDont vous voulez quitter la charmante douceur ?"
+    },
+    {
+      "id": "p00017.s2",
+      "original": "Et de vous marier vous osez faire fête ?",
+      "translation": "Et de vous marier vous osez faire fête ?"
+    },
+    {
+      "id": "p00017.s3",
+      "original": "Ce vulgaire dessein vous peut monter en tête ?",
+      "translation": "Ce vulgaire dessein vous peut monter en tête ?"
+    },
+    {
+      "id": "p00018.s1",
+      "original": "Oui, ma sœur.",
+      "translation": "Oui, ma sœur."
+    },
+    {
+      "id": "p00019.s1",
+      "original": "Ah ! ce oui se peut-il supporter ?",
+      "translation": "Ah ! ce oui se peut-il supporter ?"
+    },
+    {
+      "id": "p00019.s2",
+      "original": "Et sans un mal de cœur sauroit-on l’écouter ?",
+      "translation": "Et sans un mal de cœur saurait-on l’écouter ?"
+    },
+    {
+      "id": "p00020.s1",
+      "original": "Qu’a donc le mariage en soi qui vous oblige,\nMa sœur… ?",
+      "translation": "Qu’a donc le mariage en soi qui vous oblige,\nMa sœur… ?"
+    },
+    {
+      "id": "p00021.s1",
+      "original": "Ah ! mon Dieu ! fi !",
+      "translation": "Ah ! mon Dieu ! fi !"
+    },
+    {
+      "id": "p00022.s1",
+      "original": "Comment ?",
+      "translation": "Comment ?"
+    },
+    {
+      "id": "p00023.s1",
+      "original": "Ah ! fi ! vous dis-je.",
+      "translation": "Ah ! fi ! vous dis-je."
+    },
+    {
+      "id": "p00023.s2",
+      "original": "Ne concevez-vous point ce que, dès qu’on l’entend,\nUn tel mot à l’esprit offre de dégoûtant,\nDe quelle étrange image on est par lui blessée,\nSur quelle sale vue il traîne la pensée ?",
+      "translation": "Ne concevez-vous point ce que, dès qu’on l’entend,\nUn tel mot à l’esprit offre de dégoûtant,\nDe quelle étrange image on est par lui blessée,\nSur quelle sale vue il traîne la pensée ?"
+    },
+    {
+      "id": "p00023.s3",
+      "original": "N’en frissonnez-vous point ? et pouvez-vous, ma sœur,\nAux suites de ce mot résoudre votre cœur ?",
+      "translation": "N’en frissonnez-vous point ? Et pouvez-vous, ma sœur,\nAux suites de ce mot résoudre votre cœur ?"
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00843.s2",
+      "original": "Je ne vous ai porté que de fausses nouvelles ;\nEt c’est un stratagème, un surprenant secours,\nQue j’ai voulu tenter pour servir vos amours,\nPour détromper ma sœur, et lui faire connoître\nCe que son philosophe à l’essai pouvoit être.",
+      "translation": "Je ne vous ai porté que de fausses nouvelles ;\nEt c’est un stratagème, un surprenant secours,\nQue j’ai voulu tenter pour servir vos amours,\nPour détromper ma sœur, et lui faire connaître\nCe que son philosophe à l’essai pouvait être."
+    },
+    {
+      "id": "p00845.s1",
+      "original": "Le ciel en soit loué !",
+      "translation": "Le ciel en soit loué !"
+    },
+    {
+      "id": "p00846.s1",
+      "original": "J’en ai la joie au cœur,\nPar le chagrin qu’aura ce lâche déserteur.",
+      "translation": "J’en ai la joie au cœur,\nPar le chagrin qu’aura ce lâche déserteur."
+    },
+    {
+      "id": "p00846.s2",
+      "original": "Voilà le châtiment de sa basse avarice,\nDe voir qu’avec éclat cet hymen s’accomplisse.",
+      "translation": "Voilà le châtiment de sa basse avarice,\nDe voir qu’avec éclat cet hymen s’accomplisse."
+    },
+    {
+      "id": "p00847.s1",
+      "original": "Je le savois bien, moi, que vous l’épouseriez.",
+      "translation": "Je le savais bien, moi, que vous l’épouseriez."
+    },
+    {
+      "id": "p00848.s1",
+      "original": "Ainsi donc à leurs vœux vous me sacrifiez ?",
+      "translation": "Ainsi donc à leurs vœux vous me sacrifiez ?"
+    },
+    {
+      "id": "p00849.s1",
+      "original": "Ce ne sera point vous que je leur sacrifie ;\nEt vous avez l’appui de la philosophie,\nPour voir d’un œil content couronner leur ardeur.",
+      "translation": "Ce ne sera point vous que je leur sacrifie ;\nEt vous avez l’appui de la philosophie,\nPour voir d’un œil content couronner leur ardeur."
+    },
+    {
+      "id": "p00850.s1",
+      "original": "Qu’il prenne garde au moins que je suis dans son cœur.",
+      "translation": "Qu’il prenne garde au moins que je suis dans son cœur."
+    },
+    {
+      "id": "p00850.s2",
+      "original": "Par un prompt désespoir souvent on se marie,\nQu’on s’en repent après tout le temps de sa vie.",
+      "translation": "Par un prompt désespoir souvent on se marie,\nQu’on s’en repent après tout le temps de sa vie."
+    },
+    {
+      "id": "p00851.s1",
+      "original": "Allons, monsieur, suivez l’ordre que j’ai prescrit,\nEt faites le contrat ainsi que je l’ai dit.",
+      "translation": "Allons, monsieur, suivez l’ordre que j’ai prescrit,\nEt faites le contrat ainsi que je l’ai dit."
+    }
+  ]
+}

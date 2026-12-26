@@ -3,11 +3,11 @@
   "bookId": "le-bourgeois-gentilhomme",
   "title": "Le Bourgeois gentilhomme",
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr",
-    "label": "Texte original libre de droits"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc",
+    "label": "Traduction par nos soins à partir de l'original (frc)"
   },
-  "translatedBy": null,
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
   "source": {
     "host": "fr.wikisource.org",
     "edition": "Le Bourgeois gentilhomme, « Édition Louandre, 1910 » sur fr.wikisource (Œuvres complètes de Molière) ; seuls l'acte I et l'acte V sont enregistrés",
@@ -77,7 +77,7 @@
     "p00358 exclu, SANS doublon ailleurs dans l'œuvre : « SIXIÈME ENTRÉE. »",
     "p00359 exclu, SANS doublon ailleurs dans l'œuvre : « Tout cela finit par le mélange des trois nations, et les applaudissements en danse et en musique de toute l’assistance, … »"
   ],
-  "createdOn": "2026-11-17",
+  "createdOn": "2026-12-26",
   "opening": {
     "sentenceIds": [
       "p00006.s1",
@@ -100,7 +100,7 @@
       "p00355.s4",
       "p00360.s1"
     ],
-    "french": "TOUS DEUX ENSEMBLE. — S’entre-baiser ces oiseaux amoureux :\nIls n’ont rien dans leurs vœux\nQui les gêne ;\nDe leurs doux feux\nLeur ame est pleine.\nQu’ils sont heureux !\nNous pouvons tous deux\nSi tu le veux,\nÊtre comme eux.\nTOUS. — Quels spectacles charmants ! quels plaisirs goûtons-nous ;\nLes dieux mêmes, les dieux n’en ont point de plus doux.",
+    "french": "TOUS DEUX ENSEMBLE. — S’entre-baiser ces oiseaux amoureux :\nIls n’ont rien dans leurs vœux\nQui les gêne ;\nDe leurs doux feux\nLeur âme est pleine.\nQu’ils sont heureux !\nNous pouvons tous deux\nSi tu le veux,\nÊtre comme eux.\nTOUS. — Quels spectacles charmants ! quels plaisirs goûtons-nous ;\nLes dieux mêmes, les dieux n’en ont point de plus doux.",
     "original": "TOUS DEUX ENSEMBLE. — S’entre-baiser ces oiseaux amoureux :\nIls n’ont rien dans leurs vœux\nQui les gêne ;\nDe leurs doux feux\nLeur ame est pleine.\nQu’ils sont heureux !\nNous pouvons tous deux\nSi tu le veux,\nÊtre comme eux.\nTOUS. — Quels spectacles charmants ! quels plaisirs goûtons-nous ;\nLes dieux mêmes, les dieux n’en ont point de plus doux.",
     "length": 344,
     "truncated": false

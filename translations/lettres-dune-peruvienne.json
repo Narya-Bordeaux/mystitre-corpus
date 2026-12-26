@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "bookId": "lettres-dune-peruvienne",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "18d8edecabf44e59b12fccbed49145f088f2ea0beda0bd0f1121c1756ba017e6",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00018.s1",
+      "original": "Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’une vapeur du matin, s’exhalent & sont dissipés avant d’arriver jusqu’à toi ; en vain je t’appelle à mon secours ; en vain j’attens que ton amour vienne briser les chaînes de mon esclavage : hélas ! peut-être les malheurs que j’ignore sont-ils les plus affreux ! peut-être tes maux surpassent-ils les miens !",
+      "translation": "Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’une vapeur du matin, s’exhalent et sont dissipés avant d’arriver jusqu’à toi ; en vain je t’appelle à mon secours ; en vain j’attends que ton amour vienne briser les chaînes de mon esclavage : hélas ! peut-être les malheurs que j’ignore sont-ils les plus affreux ! peut-être tes maux surpassent-ils les miens !"
+    },
+    {
+      "id": "p00019.s1",
+      "original": "La ville du Soleil, livrée à la fureur d’une Nation barbare, devroit faire couler mes larmes ; mais ma douleur, mes craintes, mon désespoir, ne sont que pour toi.",
+      "translation": "La ville du Soleil, livrée à la fureur d’une Nation barbare, devrait faire couler mes larmes ; mais ma douleur, mes craintes, mon désespoir, ne sont que pour toi."
+    },
+    {
+      "id": "p00020.s1",
+      "original": "Qu’as-tu fait dans ce tumulte affreux, chere ame de ma vie ?",
+      "translation": "Qu’as-tu fait dans ce tumulte affreux, chère âme de ma vie ?"
+    },
+    {
+      "id": "p00020.s2",
+      "original": "Ton courage t’a-t-il été funeste ou inutile ?",
+      "translation": "Ton courage t’a-t-il été funeste ou inutile ?"
+    },
+    {
+      "id": "p00020.s3",
+      "original": "Cruelle alternative ! mortelle inquiétude ! ô, mon cher Aza ! que tes jours soient sauvés, & que je succombe, s’il le faut, sous les maux qui m’accablent !",
+      "translation": "Cruelle alternative ! mortelle inquiétude ! ô, mon cher Aza ! que tes jours soient sauvés, et que je succombe, s’il le faut, sous les maux qui m’accablent !"
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00542.s2",
+      "original": "La vie suffit-elle pour acquérir une connoissance légere, mais intéressante de l’univers, de ce qui m’environne, de ma propre existence ?",
+      "translation": "La vie suffit-elle pour acquérir une connaissance légère, mais intéressante de l’univers, de ce qui m’environne, de ma propre existence ?"
+    },
+    {
+      "id": "p00543.s1",
+      "original": "Le plaisir d’être ; ce plaisir oublié, ignoré même de tant d’aveugles humains ; cette pensée si douce, ce bonheur si pur, je suis, je vis, j’existe, pourroit seul rendre heureux, si l’on s’en souvenoit, si l’on en jouissoit, si l’on en connoissoit le prix.",
+      "translation": "Le plaisir d’être ; ce plaisir oublié, ignoré même de tant d’aveugles humains ; cette pensée si douce, ce bonheur si pur, je suis, je vis, j’existe, pourrait seul rendre heureux, si l’on s’en souvenait, si l’on en jouissait, si l’on en connaissait le prix."
+    },
+    {
+      "id": "p00544.s1",
+      "original": "Venez, Déterville, venez apprendre de moi à économiser les ressources de notre ame, & les bienfaits de la nature.",
+      "translation": "Venez, Déterville, venez apprendre de moi à économiser les ressources de notre âme, et les bienfaits de la nature."
+    },
+    {
+      "id": "p00544.s2",
+      "original": "Renoncez aux sentimens tumultueux destructeurs imperceptibles de notre être ; venez apprendre à connoître les plaisirs innocents & durables, venez en jouir avec moi, vous trouverez dans mon cœur, dans mon amitié, dans mes sentimens tout ce qui peut vous dédommager de l’amour.",
+      "translation": "Renoncez aux sentiments tumultueux destructeurs imperceptibles de notre être ; venez apprendre à connaître les plaisirs innocents et durables, venez en jouir avec moi, vous trouverez dans mon cœur, dans mon amitié, dans mes sentiments tout ce qui peut vous dédommager de l’amour."
+    }
+  ]
+}

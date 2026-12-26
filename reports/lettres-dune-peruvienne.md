@@ -12,3 +12,8 @@ Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’une vapeur du mati
 ## Clôture
 
 Venez, Déterville, venez apprendre de moi à économiser les ressources de notre ame, & les bienfaits de la nature. Renoncez aux sentimens tumultueux destructeurs imperceptibles de notre être ; venez apprendre à connoître les plaisirs innocents & durables, venez en jouir avec moi, vous trouverez dans mon cœur, dans mon amitié, dans mes sentimens tout ce qui peut vous dédommager de l’amour.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traité comme une traduction du français classique : orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 368 caractères, clôture 394 caractères.

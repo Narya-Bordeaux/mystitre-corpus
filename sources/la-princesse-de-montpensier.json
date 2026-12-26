@@ -22,8 +22,8 @@
     "textPrefix": "Les armées étant remises sur pied, tous les princes y retour"
   },
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc"
   },
   "registeredOn": "2026-12-24",
   "notes": [
