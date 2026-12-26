@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-ditie-de-jehanne-darc",
+  "title": "Le Ditié de Jehanne d'Arc",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Jeanne d'Arc, chronique rimée, Orléans, H. Herluison, 1865",
+  "pages": [
+    {
+      "title": "Jeanne d’Arc (de Pizan)",
+      "revisionId": 15534445
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "0092e4e722ee0bdff352f32b1a471bcb316dc736189e1468eabd35e8a920f847",
+  "bodyStart": {
+    "id": "p00023",
+    "textPrefix": "Je, Christine, qui ay plouré\nUnze ans en abbaye close\nOù j’a"
+  },
+  "bodyEnd": {
+    "id": "p00143",
+    "textPrefix": "Donné ce ditié par Christine,\nL’an dessusdit mil quatre cens"
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "frm"
+  },
+  "registeredOn": "2026-12-26",
+  "notes": [
+    "Les 61 strophes ; page de titre et avertissement de l'éditeur de 1865 exclus ; la dernière strophe, signature de l'autrice, est gardée"
+  ],
+  "titleMasks": [
+    "ditié"
+  ],
+  "authorMasks": [
+    "Christine"
+  ],
+  "readingOptions": []
+}

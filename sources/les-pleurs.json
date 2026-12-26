@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-pleurs",
+  "title": "Les Pleurs",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Les Pleurs (Wikisource) : premier et dernier poèmes",
+  "pages": [
+    {
+      "title": "Les Pleurs/Révélation",
+      "revisionId": 14163090
+    },
+    {
+      "title": "Les Pleurs/Le Convoi d’un Ange",
+      "revisionId": 14163058
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "c99a5254863e75c6383f31f34c0980a924921a4af8cdbc115cdb89fa6ae0d3a4",
+  "bodyStart": {
+    "id": "p00004",
+    "textPrefix": "Vois-tu, d’un cœur de femme il faut avoir pitié ;\nQuelque ch"
+  },
+  "bodyEnd": {
+    "id": "p00023",
+    "textPrefix": "Sous le toit sans bonheur on nous reçut encore ;\nLe jardin n"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-26",
+  "notes": [
+    "Du premier poème au dernier ; préface d'Alexandre Dumas, titres, épigraphes et « FIN » exclus"
+  ],
+  "titleMasks": [
+    "pleurs"
+  ],
+  "readingOptions": []
+}

@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-pleurs",
+  "title": "Les Pleurs",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Les Pleurs (Wikisource) : premier et dernier poèmes",
+    "pages": [
+      {
+        "title": "Les Pleurs/Révélation",
+        "revisionId": 14163090
+      },
+      {
+        "title": "Les Pleurs/Le Convoi d’un Ange",
+        "revisionId": 14163058
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "c99a5254863e75c6383f31f34c0980a924921a4af8cdbc115cdb89fa6ae0d3a4"
+  },
+  "titleMasks": [
+    "pleurs"
+  ],
+  "createdOn": "2026-12-26",
+  "opening": {
+    "sentenceIds": [
+      "p00004.s1",
+      "p00004.s2",
+      "p00004.s3"
+    ],
+    "french": "Vois-tu, d’un cœur de femme il faut avoir pitié ;\nQuelque chose d’enfant s’y mêle à tous les âges ;\nQuand elles diraient non, je dis oui. Les plus sages\nNe peuvent sans transport se prendre d’amitié :\nJuge d’amour ! Ce mot nous rappelle nos mères ;\nLe berceau balancé dans leurs douces prières ;\nL’ange gardien qui veille et plane autour de nous,\nQu’une petite fille écoute à deux genoux ;\nDieu qui parle et se plaît dans une ame ingénue,\nQue l’on a vu passer avec l’errante nue,\nDont on buvait l’haleine au fond des jeunes fleurs,\nQu’on regardait dans l’ombre et qui séchait nos [TITRE] ;\nEt le…",
+    "original": "Vois-tu, d’un cœur de femme il faut avoir pitié ;\nQuelque chose d’enfant s’y mêle à tous les âges ;\nQuand elles diraient non, je dis oui. Les plus sages\nNe peuvent sans transport se prendre d’amitié :\nJuge d’amour ! Ce mot nous rappelle nos mères ;\nLe berceau balancé dans leurs douces prières ;\nL’ange gardien qui veille et plane autour de nous,\nQu’une petite fille écoute à deux genoux ;\nDieu qui parle et se plaît dans une ame ingénue,\nQue l’on a vu passer avec l’errante nue,\nDont on buvait l’haleine au fond des jeunes fleurs,\nQu’on regardait dans l’ombre et qui séchait nos pleurs ;\nEt le pardon qui vint un jour de pénitence,\nDans un baiser furtif redorer l’existence !",
+    "length": 594,
+    "truncated": true
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00023.s2",
+      "p00023.s3"
+    ],
+    "french": "Une chambre était triste : elle ne s’ouvrit pas ;\nEt nous fîmes un feu des églantines mortes,\nDont l’enfant qui s’en va fait arroser les portes.\nL’enfant aimé de Dieu n’est jamais revenu ;\nSage, il trouva son nid assez grand pour sa tombe :\nOui, vous l’aimiez, mon Dieu ! car la jeune colombe\nN’emporta point de terre à son pied rose et nu !",
+    "original": "Une chambre était triste : elle ne s’ouvrit pas ;\nEt nous fîmes un feu des églantines mortes,\nDont l’enfant qui s’en va fait arroser les portes.\nL’enfant aimé de Dieu n’est jamais revenu ;\nSage, il trouva son nid assez grand pour sa tombe :\nOui, vous l’aimiez, mon Dieu ! car la jeune colombe\nN’emporta point de terre à son pied rose et nu !",
+    "length": 341,
+    "truncated": false
+  }
+}

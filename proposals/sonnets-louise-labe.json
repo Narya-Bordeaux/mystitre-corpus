@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "bookId": "sonnets-louise-labe",
+  "title": "Sonnets",
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr",
+    "label": "Texte original libre de droits"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Élégies et Sonnets (Wikisource) : sonnets II et dernier",
+    "pages": [
+      {
+        "title": "Élégies et Sonnets/Ô beaus yeus bruns, ô regards destournez…",
+        "revisionId": 12786361
+      },
+      {
+        "title": "Élégies et Sonnets/Ne reprenez, Dames, si j'ay aymé…",
+        "revisionId": 12786822
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "75c73d02564088044abdf94ac472ff9c32b45efc30880e076616b1097515fd0b"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-26",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "Ô beaus yeus bruns, ô regards destournez,\nÔ chaus soupirs, ô larmes espandues,\nÔ noires nuits vainement attendues,\nÔ jours luisans vainement retournez :\nÔ tristes pleins, ô desirs obstinez,\nÔ tems perdu, ô peines despendues,\nÔ mile morts en mile rets tendues,\nÔ pires maus contre moi destinez.\nÔ ris, ô front, cheueus, bras, mains et doits :\nÔ lut pleintif, viole, archet et vois :\nTant de flambeaus pour ardre une femelle !",
+    "original": "Ô beaus yeus bruns, ô regards destournez,\nÔ chaus soupirs, ô larmes espandues,\nÔ noires nuits vainement attendues,\nÔ jours luisans vainement retournez :\nÔ tristes pleins, ô desirs obstinez,\nÔ tems perdu, ô peines despendues,\nÔ mile morts en mile rets tendues,\nÔ pires maus contre moi destinez.\nÔ ris, ô front, cheueus, bras, mains et doits :\nÔ lut pleintif, viole, archet et vois :\nTant de flambeaus pour ardre une femelle !",
+    "length": 424,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00004.s3",
+      "p00004.s4",
+      "p00004.s5"
+    ],
+    "french": "N’aigrissez point leurs pointes violentes :\nMais estimez qu’Amour, à point nommé,\nSans votre ardeur d’un Vulcan excuser,\nSans la beauté d’Adonis acuser,\nPourra, s’il veut, plus vous rendre amoureuses.\nEn ayant moins que moy d’ocasion,\nEt plus d’estrange et forte passion.\nEt gardez vous d’estre plus malheureuses.",
+    "original": "N’aigrissez point leurs pointes violentes :\nMais estimez qu’Amour, à point nommé,\nSans votre ardeur d’un Vulcan excuser,\nSans la beauté d’Adonis acuser,\nPourra, s’il veut, plus vous rendre amoureuses.\nEn ayant moins que moy d’ocasion,\nEt plus d’estrange et forte passion.\nEt gardez vous d’estre plus malheureuses.",
+    "length": 313,
+    "truncated": false
+  }
+}
