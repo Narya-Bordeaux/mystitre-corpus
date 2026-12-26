@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-ditie-de-jehanne-darc",
+  "title": "Le Ditié de Jehanne d'Arc",
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "frm",
+    "label": "Traduction par nos soins à partir de l'original (frm)"
+  },
+  "translatedBy": "Claude (agent), traduction sur l'original, à relire",
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Jeanne d'Arc, chronique rimée, Orléans, H. Herluison, 1865",
+    "pages": [
+      {
+        "title": "Jeanne d’Arc (de Pizan)",
+        "revisionId": 15534445
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "0092e4e722ee0bdff352f32b1a471bcb316dc736189e1468eabd35e8a920f847"
+  },
+  "titleMasks": [
+    "ditié"
+  ],
+  "authorMasks": [
+    "Christine"
+  ],
+  "createdOn": "2026-12-26",
+  "opening": {
+    "sentenceIds": [
+      "p00023.s1",
+      "p00025.s1"
+    ],
+    "french": "Moi, [AUTEUR], qui ai pleuré\nonze ans dans une abbaye close,\noù j’ai toujours demeuré depuis\nque Charles (c’est chose étrange !),\nle fils du roi, si j’ose le dire,\ns’enfuit de Paris d’une traite,\nenfermée là par la trahison :\nvoici que, pour la première fois, je me prends à rire.\nÀ rire de bon cœur, de joie,\nje me prends, car voici que s’en va\nla saison d’hiver, où j’avais coutume\nde me tenir tristement en cage ;\nmais à présent je changerai mon langage\nde pleurs en chant, puisque j’ai retrouvé\nle beau temps…",
+    "original": "Je, Christine, qui ay plouré\nUnze ans en abbaye close\nOù j’ay toujours puis demouré\nQue Charles (c’est estrange chose !),\nLe filz du roy, se dire l’ose,\nS’en fouy de Paris, de tire,\nPar la traïson là enclose :\nOre à prime me prens à rire.\nA rire bonement de joie\nMe prens pour le temps, por vernage\nQui se départ, où je souloie\nMe tenir tristement en cage ;\nMais or changeray mon langage\nDe pleur en chant, quant recouvré\nAy bon temps. ......",
+    "length": 514,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00141.s1",
+      "p00141.s2",
+      "p00143.s1",
+      "p00143.s2"
+    ],
+    "french": "Aussi je prie Dieu qu’il mette au cœur\nde vous tous d’agir de la sorte,\nafin que le cruel orage\nde ces guerres soit effacé,\net que vous passiez votre vie\nen paix sous votre souverain seigneur,\nsans jamais plus l’offenser,\net qu’il soit pour vous un bon maître.\nAmen.\nCe [TITRE] fut donné par [AUTEUR],\nl’an susdit mil quatre cent\net vingt-neuf, le jour où s’achève\nle mois de juillet. Mais j’entends\nque certains seront mécontents\nde ce qu’il contient, car qui tient\nla tête basse et les yeux lourds\nne peut regarder la lumière.",
+    "original": "Si pry Dieu qu’il mecte en courage\nA vous tous qu’ainsi le fassiez,\nAfin que le conseil o rage\nDe ces guerres soit effaciez,\nEt que vostre vie passiez\nEn paix sous votre chief greigneur,\nSi que jamais ne l’effaciez\nEt que vers vous soit bien seigneur.\nAmen.\nDonné ce ditié par Christine,\nL’an dessusdit mil quatre cens\nEt vingt et neuf, le jour où fine\nLe mois de juillet. Mais j’entends\nQu’aucuns se tendront mal contens\nDe ce qu’il contient, car qui chière\nA embrunche et les yeux pesans,\nNe peut regarder la lumière.",
+    "length": 527,
+    "truncated": false
+  }
+}

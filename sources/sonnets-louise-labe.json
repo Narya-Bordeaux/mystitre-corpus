@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "sonnets-louise-labe",
+  "title": "Sonnets",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Élégies et Sonnets (Wikisource) : sonnets II et dernier",
+  "pages": [
+    {
+      "title": "Élégies et Sonnets/Ô beaus yeus bruns, ô regards destournez…",
+      "revisionId": 12786361
+    },
+    {
+      "title": "Élégies et Sonnets/Ne reprenez, Dames, si j'ay aymé…",
+      "revisionId": 12786822
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "75c73d02564088044abdf94ac472ff9c32b45efc30880e076616b1097515fd0b",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Ô beaus yeus bruns, ô regards destournez,\nÔ chaus soupirs, ô"
+  },
+  "bodyEnd": {
+    "id": "p00004",
+    "textPrefix": "Ne reprenez, Dames, si i’ay aymé :\nSi i’ay senti mile torche"
+  },
+  "textOrigin": {
+    "kind": "frenchOriginal",
+    "originalLanguage": "fr"
+  },
+  "registeredOn": "2026-12-26",
+  "notes": [
+    "Sonnets II à XXIV ; le premier sonnet, en italien, est écarté (choix validé) ; titres et mention de fin exclus"
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

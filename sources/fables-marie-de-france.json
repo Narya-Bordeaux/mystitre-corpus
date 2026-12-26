@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "bookId": "fables-marie-de-france",
+  "title": "Fables",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Poésies de Marie de France, éd. Roquefort, tome II : Prologue aux Fables et Conclusion",
+  "pages": [
+    {
+      "title": "Poésies de Marie de France (Roquefort)/Prologue aux Fables",
+      "revisionId": 10163833
+    },
+    {
+      "title": "Poésies de Marie de France (Roquefort)/Conclusion",
+      "revisionId": 10163610
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "741685b0ab5bc5e3f0eed46dce7105c7fe1a4e260b39c319197059955af3e79b",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Cil ki seivent de Trovéure,\nDevreient bien mettre leur cure\n"
+  },
+  "bodyEnd": {
+    "id": "p00008",
+    "textPrefix": "E jeo l’ai rimé en Françeiz\nSi com gel’ truvai premièrement."
+  },
+  "textOrigin": {
+    "kind": "foreignOriginal",
+    "originalLanguage": "fro"
+  },
+  "registeredOn": "2026-12-26",
+  "notes": [
+    "Prologue et conclusion des Fables ; titres et variantes exclus"
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

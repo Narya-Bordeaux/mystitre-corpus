@@ -1,0 +1,1595 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-ditie-de-jehanne-darc",
+  "sha256": "0092e4e722ee0bdff352f32b1a471bcb316dc736189e1468eabd35e8a920f847",
+  "paragraphs": [
+    {
+      "id": "p00001",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "JEANNE D’ARC"
+      ]
+    },
+    {
+      "id": "p00002",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "CHRONIQUE RIMÉE"
+      ]
+    },
+    {
+      "id": "p00003",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "par"
+      ]
+    },
+    {
+      "id": "p00004",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "CHRISTINE DE PISAN"
+      ]
+    },
+    {
+      "id": "p00005",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "(XVe siècle)"
+      ]
+    },
+    {
+      "id": "p00006",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "ORLÉANS"
+      ]
+    },
+    {
+      "id": "p00007",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "H. HERLUISON, ÉDITEUR"
+      ]
+    },
+    {
+      "id": "p00008",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "Rue Jeanne-d’Arc"
+      ]
+    },
+    {
+      "id": "p00009",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "1865"
+      ]
+    },
+    {
+      "id": "p00010",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "AVERTISSEMENT"
+      ]
+    },
+    {
+      "id": "p00011",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "La chronique rimée de Christine de Pisan a déjà été publiée plusieurs fois, notamment en 1838, par M. Achille Jubinal, d’après un manuscrit de la bibliothèque de Berne, et ensuite par M. Jules Quicherat, dans le tome Ve de son remarquable travail publié par la Société de l’Histoire de France sous le titre de « Procès de condamnation et de réhabilitation de Jeanne-d’Arc, dite la Pucelle d’Orléans. » (Paris, Jules Renouard ; 1841-49, 5 vol. in-8.)"
+      ]
+    },
+    {
+      "id": "p00012",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Ce sont, au dire de M. Quicherat, les seuls vers français écrits du vivant de Jeanne d’Arc qui soient parvenus jusqu’à nous."
+      ]
+    },
+    {
+      "id": "p00013",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Christine de Pisan, née à Venise en 1363, termina son poème le 31 juillet 1429, dans l’intérieur d’un cloître ; elle nous le dit elle-même :"
+      ]
+    },
+    {
+      "id": "p00014",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "« Je, Christine, qui ay plouré",
+        "Unze ans en abbaye close",
+        "Où j’ay tousjours puis demouré. »"
+      ]
+    },
+    {
+      "id": "p00015",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "Et plus loin :"
+      ]
+    },
+    {
+      "id": "p00016",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "« Donné ce ditié par Christine",
+        "L’an dessusdit mil quatre cens",
+        "Et vingt et neuf, le jour où fine",
+        "Le mois de juillet....»"
+      ]
+    },
+    {
+      "id": "p00017",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "L’époque qui les vit paraître, le ton naïf et la tournure originale de ces vers nous ont engagé à les publier sous une forme nouvelle, c’est-à-dire dégagés de tout travail d’érudition ; nous avons pensé que la réimpression, à petit nombre d’exemplaires, de cette curieuse pièce retraçant les exploits de notre immortelle héroïne, serait favorablement accueillie des bibliophiles."
+      ]
+    },
+    {
+      "id": "p00018",
+      "page": 0,
+      "kind": "prose",
+      "lines": [
+        "H. H."
+      ]
+    },
+    {
+      "id": "p00019",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "JEANNE D’ARC"
+      ]
+    },
+    {
+      "id": "p00020",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "par"
+      ]
+    },
+    {
+      "id": "p00021",
+      "page": 0,
+      "kind": "prose",
+      "centered": true,
+      "lines": [
+        "CHRISTINE DE PISAN"
+      ]
+    },
+    {
+      "id": "p00022",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "p00023",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Je, Christine, qui ay plouré",
+        "Unze ans en abbaye close",
+        "Où j’ay toujours puis demouré",
+        "Que Charles (c’est estrange chose !),",
+        "Le filz du roy, se dire l’ose,",
+        "S’en fouy de Paris, de tire,",
+        "Par la traïson là enclose :",
+        "Ore à prime me prens à rire."
+      ]
+    },
+    {
+      "id": "p00024",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "p00025",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "A rire bonement de joie",
+        "Me prens pour le temps, por vernage",
+        "Qui se départ, où je souloie",
+        "Me tenir tristement en cage ;",
+        "Mais or changeray mon langage",
+        "De pleur en chant, quant recouvré",
+        "Ay bon temps. ......",
+        "Bien me part avoir enduré."
+      ]
+    },
+    {
+      "id": "p00026",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "p00027",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "L’an mil quatre cens vingt et neuf,",
+        "Reprint à luire li soleil ;",
+        "Il ramene le bon temps neuf",
+        "Que on [n’] avoit veu du droit œil",
+        "Puis longtemps ; dont plusieurs en deuil",
+        "Orent vesqui. J’en suis de ceulx ;",
+        "Mais plus de rien je ne me deuil,",
+        "Quant ores voy [ce] que je veulx."
+      ]
+    },
+    {
+      "id": "p00028",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "4"
+      ]
+    },
+    {
+      "id": "p00029",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Si est bien le vers retourné",
+        "De grant duel en joie nouvelle,",
+        "Depuis le temps qu’ay séjourné",
+        "Là où je suis ; et la très belle",
+        "Saison, que printemps on appelle,",
+        "La Dieu merci, qu’ay desirée,",
+        "Où toute rien se renouvelle",
+        "Et est du sec au vert temps née."
+      ]
+    },
+    {
+      "id": "p00030",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "5"
+      ]
+    },
+    {
+      "id": "p00031",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "C’est que le dégeté enfant",
+        "Du roy de France légitime,",
+        "Qui longtemps a esté souffrant",
+        "Mains grans ennuiz, qui or à prime",
+        "Se lieva ainsi que vous (?), prime",
+        "Venant comme roy coronné,",
+        "En puissance très grande et fine",
+        "Et d’esprons d’or esperonné."
+      ]
+    },
+    {
+      "id": "p00032",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "p00033",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Or fesons feste à nostre roy ;",
+        "Que très-bien soit-il revenu !",
+        "Resjoïz de son noble arroy",
+        "Alons trestous, grans et menu,",
+        "Au devant ; nul ne soit tenu,",
+        "Menant joie le saluer,",
+        "Louant Dieu, qui l’a maintenu,",
+        "Criant Noël en hault huer."
+      ]
+    },
+    {
+      "id": "p00034",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "7"
+      ]
+    },
+    {
+      "id": "p00035",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Mais or veuil raconter comment",
+        "Dieu a tout ce fait de sa grace,",
+        "A qui je pri qu’avisement",
+        "Me doint que rien je n’y trespasse.",
+        "Raconté soit en toute place,",
+        "Car ce est digne de mémoire",
+        "Et escript, à qui que desplace,",
+        "En mainte cronique et histoire."
+      ]
+    },
+    {
+      "id": "p00036",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "8"
+      ]
+    },
+    {
+      "id": "p00037",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Oyez par tout l’univers monde",
+        "Chose sur toute merveillable ;",
+        "Notez se Dieu, en qui habonde",
+        "Toute grace, est point secourable",
+        "Au droit enfin. C’est fait notable,",
+        "Considéré le présent cas ;",
+        "Si soit aux deceüs valable",
+        "Que fortune a flati à cas."
+      ]
+    },
+    {
+      "id": "p00038",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "9"
+      ]
+    },
+    {
+      "id": "p00039",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et note comment esbahir",
+        "Ne se doit nul pour infortune,",
+        "Se voiant à grant tort haïr,",
+        "Et com vint sus par voie comune.",
+        "Voiez comment toujours n’est une",
+        "Fortune, qui a nuit à maint ;",
+        "Car Dieu, qui aux torts fait rexune,",
+        "Ceulx relieve en qui espoir maint."
+      ]
+    },
+    {
+      "id": "p00040",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "10"
+      ]
+    },
+    {
+      "id": "p00041",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Qui vit doncques chose avenir",
+        "Plus hors de toute opinion,",
+        "Qui à noter et souvenir",
+        "Fait bien en toute region,",
+        "Que France, de qui mention",
+        "En faisoit que jus est ruée,",
+        "Soit, par divine mission,",
+        "Du mal en si grant bien muée."
+      ]
+    },
+    {
+      "id": "p00042",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "11"
+      ]
+    },
+    {
+      "id": "p00043",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Par tel miracle vrayement",
+        "Que, se la chose n’est notoire",
+        "Et évident quoy et comment,",
+        "Il n’est homs qui le peust croire ?",
+        "Chose est bien digne de mémoire",
+        "Que Dieu, par une vierge tendre,",
+        "Ait adès voulu (chose est voire)",
+        "Sur France si grant grace estendre."
+      ]
+    },
+    {
+      "id": "p00044",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "12"
+      ]
+    },
+    {
+      "id": "p00045",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "O ! quel honneur à la couronne",
+        "De France par divine preuve !",
+        "Car par les graces qu’il lui donne",
+        "Il appert comment il l’apreuve,",
+        "Et que plus foy qu’autre part treuve",
+        "En l’estat royal, dont je lix",
+        "Que oncques (ce n’est pas chose neuve)",
+        "En foy n’errèrent fleurs de lys."
+      ]
+    },
+    {
+      "id": "p00046",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "13"
+      ]
+    },
+    {
+      "id": "p00047",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et tu, Charles roy des François,",
+        "Septiesme d’icellui hault nom,",
+        "Qui si grant guerre as eue ainçois",
+        "Que bien t’en prensist, se peu non ;",
+        "Mais Dieu grace, or voiz ton renom ;",
+        "Hault eslevé par la Pucelle,",
+        "Que a soubzmis sous ton penon",
+        "Tes ennemis ; chose est nouvelle."
+      ]
+    },
+    {
+      "id": "p00048",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "14"
+      ]
+    },
+    {
+      "id": "p00049",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "En peu de temps, que l’en cuidoit",
+        "Que ce feust com chose impossible",
+        "Que ton pays, qui se perdoit,",
+        "Reusses jamais : or est visible",
+        "Menction, qui que nuisible",
+        "T’ait esté, tu l’as recouvré.",
+        "C’est par la Pucelle sensible,",
+        "Dieu mercy ! qui y a ouvré."
+      ]
+    },
+    {
+      "id": "p00050",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "15"
+      ]
+    },
+    {
+      "id": "p00051",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Si croy fermement que tel grace",
+        "Ne te soit de Dieu donnée,",
+        "Se à toy, en temps et espace,",
+        "Il n’estoit de lui ordonnée",
+        "Quelque grant chose solempnée",
+        "A terminer et mettre à chief ;",
+        "Et qu’il t’ait donné destinée",
+        "D’estre de très grans faiz le chief."
+      ]
+    },
+    {
+      "id": "p00052",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "16"
+      ]
+    },
+    {
+      "id": "p00053",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Car ung roi de France doit estre,",
+        "Charles fils de Charles nommé,",
+        "Qui sur tous rois sera grant maistre ;",
+        "Prophéciez l’ont surnommé",
+        "Le cerf-volant ; et consomé",
+        "Sera par cellui conquéreur",
+        "Maint fait ; Dieu l’a à ce somé,",
+        "Et enfin doit estre empereur."
+      ]
+    },
+    {
+      "id": "p00054",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "17"
+      ]
+    },
+    {
+      "id": "p00055",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Tout ce est le prouffit de l’âme.",
+        "Je prie à Dieu que cellui soies,",
+        "Et qu’il te doint, sans le grief d’âme,",
+        "Tant vivre qu’encoures tu voyes",
+        "Tes enfants grans ; et toutes joyes",
+        "Par toy et eulz soient en France ;",
+        "Mais en servant Dieu toutes voies,",
+        "Ne guerre n’y face oultreuance."
+      ]
+    },
+    {
+      "id": "p00056",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "18"
+      ]
+    },
+    {
+      "id": "p00057",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et j’ay espoir que bon seras,",
+        "Droiturier et amant justice",
+        "Et tous [les] autres passeras ;",
+        "Mais que orgueil ton fait ne honnisse ;",
+        "A ton peuple doulz et propice",
+        "Et craignant Dieu qui t’a esleu",
+        "Pour son servant, si com promisse",
+        "En as ; mais que faces ton deu."
+      ]
+    },
+    {
+      "id": "p00058",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "19"
+      ]
+    },
+    {
+      "id": "p00059",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et comment pourras-tu jamais",
+        "Dieu mercier à souffisance,",
+        "Servir, doubter en tous tes fais,",
+        "Que de si grant contrariance",
+        "T’a mis à paix, et toute France",
+        "Relevée de tel ruyne,",
+        "Quant sa très grant saint providence",
+        "T’a fait de si grant honneur digne ?"
+      ]
+    },
+    {
+      "id": "p00060",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "20"
+      ]
+    },
+    {
+      "id": "p00061",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Tu en soyes loué, hault Dieu !",
+        "A toy gracier tous tenus",
+        "Sommes, que donné temps et lieu",
+        "As, où ces biens sont avenus.",
+        "[A] jointes mains, grans et menus,",
+        "Graces te rendons, Dieu céleste,",
+        "Par qui nous sommes parvenus",
+        "A paix, et hors de grant tempeste."
+      ]
+    },
+    {
+      "id": "p00062",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "21"
+      ]
+    },
+    {
+      "id": "p00063",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et toy, Pucelle beneurée,",
+        "N’y dois-tu [mie] estre obliée,",
+        "Puisque Dieu t’a tant honnourée,",
+        "Qui as la corde desliée,",
+        "Qui tenoit France estroit liée.",
+        "Te pourroit-on assez louer",
+        "Quant, ceste terre humiliée",
+        "Par guerre, as fait de paix douer ?"
+      ]
+    },
+    {
+      "id": "p00064",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "22"
+      ]
+    },
+    {
+      "id": "p00065",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Tu, Johanne, de bonne heure née,",
+        "Benoist soit cil qui te créa !",
+        "Pucelle de Dieu ordonnée,",
+        "En qui le Saint-Esprit réa",
+        "Sa grant grace ; et qui ot et a",
+        "Toute largesse de hault don,",
+        "N’onc requeste ne te véa :",
+        "Que te rendront assez guerdon ?"
+      ]
+    },
+    {
+      "id": "p00066",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "23"
+      ]
+    },
+    {
+      "id": "p00067",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Que peut-il d’autre estre dit plus",
+        "Ne des grans faiz du temps passez ?",
+        "Moyses, en qui Dieu afflus",
+        "Mist graces et vertus assez,",
+        "Il tira sans estre lassez",
+        "Le peuple Israel hors d’Egipte.",
+        "Par miracle ainsi repassez",
+        "Nous a de mal, Pucelle eslite."
+      ]
+    },
+    {
+      "id": "p00068",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "24"
+      ]
+    },
+    {
+      "id": "p00069",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Considérée ta personne,",
+        "Qui est une joenne pucelle",
+        "A qui Dieu force et povoir donne",
+        "D’estre le champion, et celle",
+        "Qui donne à France la mamelle",
+        "De paix et doulce nourriture,",
+        "A ruer jus la gent rebelle :",
+        "Veci bien chose oultre nature."
+      ]
+    },
+    {
+      "id": "p00070",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "25"
+      ]
+    },
+    {
+      "id": "p00071",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Car se Dieu fist par Josué",
+        "Des miracles à si grant somme,",
+        "Conquerant lieux, et jus rué",
+        "Y furent maints : il estoit homme",
+        "Fort et puissant. Mais tout en somme",
+        "Veci femme, simple bergière,",
+        "Plus preux qu’onc homs ne fut à Romme.",
+        "Quant à Dieu, c’est chose légère ;"
+      ]
+    },
+    {
+      "id": "p00072",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "26"
+      ]
+    },
+    {
+      "id": "p00073",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Mais quant à nous, oncques parler",
+        "N’oymes de si grant merveille ;",
+        "Car tous les preux au long aler,",
+        "Qui ont esté, ne s’appareille",
+        "Leur proesse à ceste qui veille",
+        "A bouter horz noz ennemis.",
+        "Mais ce fait Dieu, qui la conseille,",
+        "En qui cuer plus que d’omme a mis."
+      ]
+    },
+    {
+      "id": "p00074",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "27"
+      ]
+    },
+    {
+      "id": "p00075",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "De Gédéon en fait grant compte,",
+        "Qui simple laboureur estoit,",
+        "Et Dieu le fist (se dit le conte),",
+        "Combattre, ne nul n’arresttoit",
+        "Contre lui, et tout conquestoit.",
+        "Mais onc miracle si appert",
+        "Ne fist, quoyqu’il ammonestoit,",
+        "Com pour ceste fait il appert."
+      ]
+    },
+    {
+      "id": "p00076",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "28"
+      ]
+    },
+    {
+      "id": "p00077",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Hester, Judith et Delbora,",
+        "Qui furent dames de grant pris,",
+        "Par lesqueles Dieu restaura",
+        "Son pueple qui fort estoit pris,",
+        "Et d’autres plusieurs qu’ay appris",
+        "Qui furent preuses, n’y ot celle ;",
+        "Mais miracles en a porpris [?]",
+        "Plus a fait par ceste Pucelle."
+      ]
+    },
+    {
+      "id": "p00078",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "29"
+      ]
+    },
+    {
+      "id": "p00079",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Par miracle fut envoiée",
+        "Et divine amonition",
+        "De l’ange de Dieu convoiée",
+        "Au roy, pour sa provision.",
+        "Son fait n’est pas illusion,",
+        "Car bien a esté esprouvée",
+        "Par conseil, en conclusion :",
+        "A l’effect la chose est prouvée ;"
+      ]
+    },
+    {
+      "id": "p00080",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "30"
+      ]
+    },
+    {
+      "id": "p00081",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et bien esté examinée.",
+        "Et ains que l’en l’ait voulu croire,",
+        "Devant clers et sages menée,",
+        "Pour ensercher se chose voire",
+        "Disoit, ainçois qu’il fust notoire",
+        "Que Dieu l’eust vers le roy tramise ;",
+        "Mais on a trouvé en histoire",
+        "Qu’à ce faire elle estoit commise."
+      ]
+    },
+    {
+      "id": "p00082",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "31"
+      ]
+    },
+    {
+      "id": "p00083",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Car Merlin, et Sebile et Bede,",
+        "Plus de cinq cens a la veïrent",
+        "En esperit, et pour remède",
+        "A France en leurs escriptz la mirent ;",
+        "Et leurs prophécies en firent,",
+        "Disans qu’el pourterait bannière",
+        "Es guerres françoises ; et dirent",
+        "De son fait toute la manière."
+      ]
+    },
+    {
+      "id": "p00084",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "32"
+      ]
+    },
+    {
+      "id": "p00085",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et sa belle vie, par foy !",
+        "Monstre qu’elle est de Dieu en grâce,",
+        "Par quoy on adjouste plus foy",
+        "A son fait ; car quoy qu’elle face,",
+        "Tousjours a Dieu devant la face,",
+        "Qu’elle appelle ; sert et deprye",
+        "En fait, en dit ; ne va en place",
+        "Où sa dévocion détrie."
+      ]
+    },
+    {
+      "id": "p00086",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "33"
+      ]
+    },
+    {
+      "id": "p00087",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "O ! comment lors bien y paru",
+        "Quant le siége iert à Orléans,",
+        "Où premier sa force apparu !",
+        "Onc miracle, si comme je tiens,",
+        "Ne fut plus cler ; car Dieu aux siens",
+        "Aida telement, qu’ennemis",
+        "Ne s’aidèrent plus que mors chiens.",
+        "Là furent prins ou à mort mis."
+      ]
+    },
+    {
+      "id": "p00088",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "34"
+      ]
+    },
+    {
+      "id": "p00089",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Hée ! quel honneur au féminin",
+        "Sexe ! Que [Dieu] l’ayme, il appert.",
+        "Quant tout ce grant peuple chenin",
+        "Par qui tout le règne ert désert,",
+        "Par femme est sours et recouvert,",
+        "Ce que pas hommes fait n’eüssent,",
+        "Et les traittres mis à désert ;",
+        "A peine devant ne le crussent."
+      ]
+    },
+    {
+      "id": "p00090",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "35"
+      ]
+    },
+    {
+      "id": "p00091",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Une fillete de seize ans",
+        "(N’est-ce pas chose fors nature ?)",
+        "A qui armes ne sont pesans,",
+        "Ains semble que sa norriture",
+        "Y soit, tant y est fort et dure ;",
+        "Et devant elle vont fuyant",
+        "Les ennemis, ne nul n’y dure.",
+        "Elle fait ce, mains yeulx voiant."
+      ]
+    },
+    {
+      "id": "p00092",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "36"
+      ]
+    },
+    {
+      "id": "p00093",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et d’eulx va France descombrant,",
+        "En recouvrant chasteaulx et villes,",
+        "Jamais force ne fu si grant,",
+        "Soient à cens, soient à miles.",
+        "Et de nos gens preuz et abiles",
+        "Elle est principal chevetaine.",
+        "Tel force n’ot Hector, ne Achilles ;",
+        "Mais tout ce fait Dieu qui la menne."
+      ]
+    },
+    {
+      "id": "p00094",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "37"
+      ]
+    },
+    {
+      "id": "p00095",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et vous, gens d’armes esprouvez,",
+        "Qui faites l’exécution,",
+        "Et bons et loyaulz vous prouvez :",
+        "Bien faire on en doit mention.",
+        "Louez en toute nation",
+        "Vous en serez, et sans faillance",
+        "Parle-en sur toute élection",
+        "De vous et de vostre vaillance."
+      ]
+    },
+    {
+      "id": "p00096",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "38"
+      ]
+    },
+    {
+      "id": "p00097",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Qui vos corps et vie exposez,",
+        "Pour le droit, en peine si dure,",
+        "Et contre tous périls osez",
+        "Vous aler mettre à l’avanture.",
+        "Soiés constans, car je vous jure",
+        "Qu’en aurés gloire ou ciel et los ;",
+        "Car qui se combat pour droitture,",
+        "Paradis gaingne, dire l’os."
+      ]
+    },
+    {
+      "id": "p00098",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "39"
+      ]
+    },
+    {
+      "id": "p00099",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Si rabaissez, Anglois, vos cornes,",
+        "Car jamais n’aurez beau gibier",
+        "En France, ne menez vos sornes ;",
+        "Matez estes en l’eschiquier ; ·",
+        "Vous ne pensiez pas l’autrier",
+        "Où tant vous monstriez perilleux ;",
+        "Mais n’estiez encour ou sentier",
+        "Où Dieu abat les orgueilleux."
+      ]
+    },
+    {
+      "id": "p00100",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "40"
+      ]
+    },
+    {
+      "id": "p00101",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Jà cuidiés France avoir gaingnée,",
+        "Et qu’elle vous deust demourer.",
+        "Autrement va, faulse mesgniée !",
+        "Vous irés ailleurs tabourer,",
+        "Se ne voulez assavourer",
+        "La mort, comme vos compaignons,",
+        "Que loups porroient bien devourer,",
+        "Car mors gisent par les sillons."
+      ]
+    },
+    {
+      "id": "p00102",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "41"
+      ]
+    },
+    {
+      "id": "p00103",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et sachez que, par elle, Anglois",
+        "Seront mis jus sans relever,",
+        "Car Dieu le veult, qui ot les voix",
+        "Des bons qu’ils ont voulu grever.",
+        "Le sanc des occis sans lever",
+        "Crie contre eulz. Dieu ne veult plus",
+        "Le souffrir ; ains les resprouver",
+        "Comme mauvais, il est conclus."
+      ]
+    },
+    {
+      "id": "p00104",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "42"
+      ]
+    },
+    {
+      "id": "p00105",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "En chrestienté et en l’Église",
+        "Sera par elle mis concorde.",
+        "Les mescréans dont on devise",
+        "Et les hérites de vie orde",
+        "Destruira car ainsi l’accorde",
+        "Prophétie qui l’a prédit ;",
+        "Ne point n’aura miséricorde",
+        "De li, qui la foy Dieu laidit."
+      ]
+    },
+    {
+      "id": "p00106",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "43"
+      ]
+    },
+    {
+      "id": "p00107",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Des Sarrasins fera essart",
+        "En conquérant la Sainte Terre ;",
+        "Là menra Charles, que Dieu gard !",
+        "Ains qu’il muire fera tel erre.",
+        "Cilz est cil qui la doit conquerre :",
+        "Là doit-elle finer sa vie",
+        "Et l’un et l’autre gloire acquerre :",
+        "Là sera la chose assovye."
+      ]
+    },
+    {
+      "id": "p00108",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "44"
+      ]
+    },
+    {
+      "id": "p00109",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Donc desur tous les preux passez,",
+        "Ceste doit porter la couronne,",
+        "Car ses faits jà monstrent assez",
+        "Que plus prouesse Dieu lui donne",
+        "Qu’à tous ceulz de qui l’en raisonne ;",
+        "Et n’a pas encor tout parfaict.",
+        "Si croy que Dieu çà jus leur donne (?)",
+        "Afin que paix soit par son faict."
+      ]
+    },
+    {
+      "id": "p00110",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "45"
+      ]
+    },
+    {
+      "id": "p00111",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Si est tout le mains qu’affaire ait",
+        "Que destruire l’Englescherie,",
+        "Car elle a ailleurs plus haut hait :",
+        "C’est que la foy ne soit périe.",
+        "Quant des Anglois, qui que s’en rye",
+        "Ou pleure, [or] il en est sué ;",
+        "Le temps advenir mocquerie",
+        "En sera faict : jus sont rué."
+      ]
+    },
+    {
+      "id": "p00112",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "46"
+      ]
+    },
+    {
+      "id": "p00113",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et vous, rebelles ruppieux",
+        "Qui à eulz vous estes adhers,",
+        "Ne voiez-vous qu’il vous fust mieulx",
+        "Estre alez droit que le revers",
+        "Pour devenir aux Anglois serfs ?",
+        "Gardez que plus ne vous aviengne,",
+        "Car trop avez esté souffers,",
+        "Et de la fin bien vous soviengne."
+      ]
+    },
+    {
+      "id": "p00114",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "47"
+      ]
+    },
+    {
+      "id": "p00115",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "N’appercevez-vous gent avugle,",
+        "Que Dieu a ici la main mise ?",
+        "Et qui ne le voit, est bien vugle ;",
+        "Car comment serait en tel guise",
+        "Ceste Pucelle ça tramise,",
+        "Qui tous mors vous fait jus abattre,",
+        "Ne force avez [mais] qui souffise ?",
+        "Voulez-vous contre Dieu combattre ?"
+      ]
+    },
+    {
+      "id": "p00116",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "48"
+      ]
+    },
+    {
+      "id": "p00117",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "N’a-elle mené le roy au sacre,",
+        "Que tenait adès par la main ?",
+        "Plus grant chose oncques devant Acre",
+        "Ne fut faite ; car pour certain",
+        "Des contrediz y ot tout plain ;",
+        "Mais maulgré tous, à grant noblesse,",
+        "Y fut receu et tout à plain",
+        "Sacré, et là ouy la messe."
+      ]
+    },
+    {
+      "id": "p00118",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "49"
+      ]
+    },
+    {
+      "id": "p00119",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "A très grant triumphe et puissance,",
+        "Fu Charles couronné à Rains,",
+        "L’an mil quatre cens, sans doubtance,",
+        "Et vingt et neuf, tout saulf et sains,",
+        "Avecques de ses barons mains,",
+        "Droit ou dix septiesme jour",
+        "De juillet, pour plus et pour mains.",
+        "Et là fu cinq jours à séjour."
+      ]
+    },
+    {
+      "id": "p00120",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "50"
+      ]
+    },
+    {
+      "id": "p00121",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Avecques lui la Pucellette,",
+        "En retournant par son païs,",
+        "Cité, ne chastel, ne villette",
+        "Ne remaint. Amez ou hays",
+        "Qu’il soi[en]t, ou soient esbaïs",
+        "Ou asseurez., les habitans",
+        "Se rendent ; pou sont envahys,",
+        "Tant sont sa puissance doubtans !"
+      ]
+    },
+    {
+      "id": "p00122",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "51"
+      ]
+    },
+    {
+      "id": "p00123",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Voir est qu’aucuns de leur folie",
+        "Cuident résister ; mais pou vault,",
+        "Car au derrain, qui que contralie,",
+        "A Dieu compere le deffault.",
+        "C’est pour nient ; rendre leur fault",
+        "Veuillent ou non ; n’y a si forte",
+        "Résistance, qui à l’assault",
+        "De la Pucelle ne soit morte ;"
+      ]
+    },
+    {
+      "id": "p00124",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "52"
+      ]
+    },
+    {
+      "id": "p00125",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Quoyqu’en ait fait grant assemblée",
+        "Cuidant son retour contredire",
+        "Et lui courir sus par emblée.",
+        "Mais plus ni fault confort de mire :",
+        "Car tous mors et pris tire à tire",
+        "Y ont estez les contrediz,",
+        "Et envoyés, comme j’oy dire,",
+        "En enfer ou en paradis."
+      ]
+    },
+    {
+      "id": "p00126",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "53"
+      ]
+    },
+    {
+      "id": "p00127",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Ne sçai se Paris se tendra,",
+        "Car encoures n’y sont-ilz mie,",
+        "Ne se la Pucelle attendra ;",
+        "Mais s’il en fait son ennemie,",
+        "Je me doubt que dure escremie",
+        "Lui rende, si qu’ailleurs a fait.",
+        "S’ilz résistent heure, ne demie,",
+        "Mal ira, je croiy, de son fait."
+      ]
+    },
+    {
+      "id": "p00128",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "54"
+      ]
+    },
+    {
+      "id": "p00129",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Car ens entrera, qui qu’en groingne :",
+        "La Pucelle lui a promis.",
+        "Paris, tu cuides que Bourgoigne",
+        "Defende qu’il ne soit ens mis ?",
+        "Non fera, car ses ennemis",
+        "Point ne se fait. Nul n’est puissance",
+        "Qui l’en gardast, et tu soubmis",
+        "Seras et ton oultrecuidance."
+      ]
+    },
+    {
+      "id": "p00130",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "55"
+      ]
+    },
+    {
+      "id": "p00131",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "O Paris, très mal conseillé !",
+        "Folz habitans sans confiance !",
+        "Ayme-tu mieulz estre essilié",
+        "Qu’à ton prince faire accordance ?",
+        "Certes, ta grant contrariance",
+        "Te destruira, se ne t’avises.",
+        "Trop mieulz te feust par suppliance",
+        "Requerir mercy : mal y vises."
+      ]
+    },
+    {
+      "id": "p00132",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "56"
+      ]
+    },
+    {
+      "id": "p00133",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Gens a dedans mauvais, car bons",
+        "Y a maint, je n’en fais pas doubte ;",
+        "Mais parler n’osent, j’en respons",
+        "A qui moult desplaist et sans doubte",
+        "Que leur prince ainsi on deboute.",
+        "Si n’auront pas ceulx deservie",
+        "La punition où se boute",
+        "Paris, où maint perdront la vie."
+      ]
+    },
+    {
+      "id": "p00134",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "57"
+      ]
+    },
+    {
+      "id": "p00135",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et vous toutes, villes rebelles,",
+        "Et gens qui avez regnié",
+        "Vostre seigneur, et ceulx et celles",
+        "Qui pour autre l’avez nié :",
+        "Or soit après aplanié",
+        "Par doulceur, requerant pardon ;",
+        "Car se vous êtes manié",
+        "A force, à tart vendrez ou don."
+      ]
+    },
+    {
+      "id": "p00136",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "58"
+      ]
+    },
+    {
+      "id": "p00137",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Et que ne soit occision,",
+        "Charles retarde tant qu’il peut,",
+        "Ne sur char d’omme incision ;",
+        "Car de sang espandre se deult.",
+        "Mais au fort, qui rendre ne veult",
+        "Par bel et doulceur ce qu’est sien,",
+        "Se par force en effusion",
+        "De sang le requerre, il fait bien."
+      ]
+    },
+    {
+      "id": "p00138",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "59"
+      ]
+    },
+    {
+      "id": "p00139",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Hélas ! il est si débonnaire",
+        "Qu’à chascun il veult pardonner ;",
+        "Et la Pucelle lui fait faire,",
+        "Qui ensuit Dieu. Or ordonner",
+        "Veuillez vos cueurs et vous donner",
+        "Comme loyaulz François à lui,",
+        "Et quand on l’orra sermonner",
+        "N’en serés reprins de nulluy."
+      ]
+    },
+    {
+      "id": "p00140",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "60"
+      ]
+    },
+    {
+      "id": "p00141",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Si pry Dieu qu’il mecte en courage",
+        "A vous tous qu’ainsi le fassiez,",
+        "Afin que le conseil o rage",
+        "De ces guerres soit effaciez,",
+        "Et que vostre vie passiez",
+        "En paix sous votre chief greigneur,",
+        "Si que jamais ne l’effaciez",
+        "Et que vers vous soit bien seigneur.",
+        "Amen."
+      ]
+    },
+    {
+      "id": "p00142",
+      "page": 0,
+      "kind": "heading",
+      "lines": [
+        "61"
+      ]
+    },
+    {
+      "id": "p00143",
+      "page": 0,
+      "kind": "verse",
+      "lines": [
+        "Donné ce ditié par Christine,",
+        "L’an dessusdit mil quatre cens",
+        "Et vingt et neuf, le jour où fine",
+        "Le mois de juillet. Mais j’entends",
+        "Qu’aucuns se tendront mal contens",
+        "De ce qu’il contient, car qui chière",
+        "A embrunche et les yeux pesans,",
+        "Ne peut regarder la lumière."
+      ]
+    }
+  ]
+}

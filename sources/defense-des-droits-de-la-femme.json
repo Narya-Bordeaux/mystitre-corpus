@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "bookId": "defense-des-droits-de-la-femme",
+  "title": "Défense des droits de la femme",
+  "host": "fr.wikisource.org",
+  "sourceLanguage": "fr",
+  "edition": "Défense des droits des femmes, traduction française de 1792, Paris, Buisson ; Lyon, Bruyset",
+  "pages": [
+    {
+      "title": "Défense des droits des femmes/00b",
+      "revisionId": 9865011
+    },
+    {
+      "title": "Défense des droits des femmes/13",
+      "revisionId": 10045084
+    }
+  ],
+  "cleanerVersion": 1,
+  "cleanTextSha256": "5c86405500fe371876ba953a9f09fc2ab23c6392ccd146464d0cd8b8be8fb798",
+  "bodyStart": {
+    "id": "p00002",
+    "textPrefix": "Je n’ai pu lire l’histoire du passé, et porter des yeux plei"
+  },
+  "bodyEnd": {
+    "id": "p00103",
+    "textPrefix": "Soyez donc justes, hommes qui vous piquez de lumières, et ne"
+  },
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "en",
+    "translator": "inconnu (non indiqué par Wikisource)",
+    "translationYear": 1792,
+    "translatorDeathYear": null,
+    "translatorDeathYearSource": null,
+    "publicDomainBasis": "translationAge"
+  },
+  "registeredOn": "2026-12-26",
+  "notes": [
+    "De l'introduction à la fin du chapitre XIII ; dédicace à Talleyrand et avertissement exclus comme paratexte"
+  ],
+  "titleMasks": [],
+  "readingOptions": []
+}

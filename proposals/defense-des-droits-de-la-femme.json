@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "bookId": "defense-des-droits-de-la-femme",
+  "title": "Défense des droits de la femme",
+  "textOrigin": {
+    "kind": "publicDomainTranslation",
+    "originalLanguage": "en",
+    "translator": "inconnu (non indiqué par Wikisource)",
+    "translationYear": 1792,
+    "translatorDeathYear": null,
+    "translatorDeathYearSource": null,
+    "publicDomainBasis": "translationAge",
+    "label": "Traduction libre de droits (inconnu (non indiqué par Wikisource), 1792)"
+  },
+  "translatedBy": null,
+  "source": {
+    "host": "fr.wikisource.org",
+    "edition": "Défense des droits des femmes, traduction française de 1792, Paris, Buisson ; Lyon, Bruyset",
+    "pages": [
+      {
+        "title": "Défense des droits des femmes/00b",
+        "revisionId": 9865011
+      },
+      {
+        "title": "Défense des droits des femmes/13",
+        "revisionId": 10045084
+      }
+    ],
+    "cleanerVersion": 1,
+    "cleanTextSha256": "5c86405500fe371876ba953a9f09fc2ab23c6392ccd146464d0cd8b8be8fb798"
+  },
+  "titleMasks": [],
+  "createdOn": "2026-12-26",
+  "opening": {
+    "sentenceIds": [
+      "p00002.s1",
+      "p00002.s2"
+    ],
+    "french": "Je n’ai pu lire l’histoire du passé, et porter des yeux pleins d’une sollicitude affectueuse sur le présent, sans que les mouvements les plus mélancoliques d’une indignation douloureuse aient abattu mes esprits. Oui, j’ai soupiré quand je me suis vu forcée de confesser de deux choses l’une, ou que la nature a mis une grande différence entre un homme et un homme, ou que la civilisation, du moins telle qu’elle a eu lieu jusques à présent, s’est montrée partiale à l’excès.",
+    "original": "Je n’ai pu lire l’histoire du passé, et porter des yeux pleins d’une sollicitude affectueuse sur le présent, sans que les mouvements les plus mélancoliques d’une indignation douloureuse aient abattu mes esprits. Oui, j’ai soupiré quand je me suis vu forcée de confesser de deux choses l’une, ou que la nature a mis une grande différence entre un homme et un homme, ou que la civilisation, du moins telle qu’elle a eu lieu jusques à présent, s’est montrée partiale à l’excès.",
+    "length": 474,
+    "truncated": false
+  },
+  "closing": {
+    "sentenceIds": [
+      "p00103.s1"
+    ],
+    "french": "Soyez donc justes, hommes qui vous piquez de lumières, et ne censurez pas plus sévèrement les fautes commises par les Femmes que les allures vicieuses du cheval ou de la bête de somme à la subsistance desquelles il vous faut pourvoir ; accordez les privilèges de l’ignorance à ceux à qui vous refusez les droits de la raison, ou vous serez pires que les maîtres Égyptiens, en exigeant la vertu où la nature n’a pas donné l’intelligence.",
+    "original": "Soyez donc justes, hommes qui vous piquez de lumières, et ne censurez pas plus sévèrement les fautes commises par les Femmes que les allures vicieuses du cheval ou de la bête de somme à la subsistance desquelles il vous faut pourvoir ; accordez les privilèges de l’ignorance à ceux à qui vous refusez les droits de la raison, ou vous serez pires que les maîtres Égyptiens, en exigeant la vertu où la nature n’a pas donné l’intelligence.",
+    "length": 436,
+    "truncated": false
+  }
+}
