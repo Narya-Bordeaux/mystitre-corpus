@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "bookId": "aladin",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "94008b2786505beecb83f73dcfdb7de7a6f29447662b1fb0c6f346d4d6e28e7a",
+  "translatedBy": "Claude (agent), orthographe de la traduction modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "Sire, dans la capitale d’un royaume de la Chine, très-riche et d’une vaste étendue, dont le nom ne me vient pas présentement à la mémoire, il y avoit un tailleur nommé Mustafa, sans autre distinction que celle que sa profession lui donnoit.",
+      "translation": "Sire, dans la capitale d’un royaume de la Chine, très riche et d’une vaste étendue, dont le nom ne me vient pas présentement à la mémoire, il y avait un tailleur nommé Mustafa, sans autre distinction que celle que sa profession lui donnait."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Mustafa le tailleur étoit fort pauvre, et son travail lui produisoit à peine de quoi le faire subsister lui et sa femme, et un fils que Dieu leur avoit donné.",
+      "translation": "Mustafa le tailleur était fort pauvre, et son travail lui produisait à peine de quoi le faire subsister lui et sa femme, et un fils que Dieu leur avait donné."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "Le fils qui se nommoit Aladdin, avoit été élevé d’une manière très-négligée, et qui lui avoit fait contracter des inclinations vicieuses.",
+      "translation": "Le fils qui se nommait Aladdin, avait été élevé d’une manière très négligée, et qui lui avait fait contracter des inclinations vicieuses."
+    },
+    {
+      "id": "p00005.s2",
+      "original": "Il étoit méchant, opiniâtre, désobéissant à son père et à sa mère.",
+      "translation": "Il était méchant, opiniâtre, désobéissant à son père et à sa mère."
+    },
+    {
+      "id": "p00005.s3",
+      "original": "Sitôt qu’il fut un peu grand, ses parens ne le purent retenir à la maison ; il sortoit dès le matin, et il passoit les journées à jouer dans les rues et dans les places publiques, avec de petits vagabonds qui étoient même au-dessous de son âge.",
+      "translation": "Sitôt qu’il fut un peu grand, ses parents ne le purent retenir à la maison ; il sortait dès le matin, et il passait les journées à jouer dans les rues et dans les places publiques, avec de petits vagabonds qui étaient même au-dessous de son âge."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00346.s4",
+      "original": "C’est ce méchant homme que vous voyez, ajouta-t-il en le dévoilant, qui a étranglé Fatime que vous avez cru regretter en m’accusant de sa mort, et qui s’étoit déguisé sous son habit pour me poignarder.",
+      "translation": "C’est ce méchant homme que vous voyez, ajouta-t-il en le dévoilant, qui a étranglé Fatime que vous avez cru regretter en m’accusant de sa mort, et qui s’était déguisé sous son habit pour me poignarder."
+    },
+    {
+      "id": "p00346.s5",
+      "original": "Et afin que vous le connoissiez mieux, il étoit frère du magicien africain votre ravisseur. »",
+      "translation": "Et afin que vous le connaissiez mieux, il était frère du magicien africain votre ravisseur. »"
+    },
+    {
+      "id": "p00346.s6",
+      "original": "Aladdin lui raconta ensuite par quelle voie il avoit appris ces particularités, après quoi il fit enlever le cadavre.",
+      "translation": "Aladdin lui raconta ensuite par quelle voie il avait appris ces particularités, après quoi il fit enlever le cadavre."
+    },
+    {
+      "id": "p00347.s1",
+      "original": "C’est ainsi qu’Aladdin fut délivré de la persécution des deux frères magiciens.",
+      "translation": "C’est ainsi qu’Aladdin fut délivré de la persécution des deux frères magiciens."
+    },
+    {
+      "id": "p00347.s2",
+      "original": "Peu d’années après le sultan mourut dans une grande vieillesse.",
+      "translation": "Peu d’années après le sultan mourut dans une grande vieillesse."
+    },
+    {
+      "id": "p00347.s3",
+      "original": "Comme il ne laissa pas d’enfans mâles, la princesse Badroulboudour en qualité de légitime héritière, lui succéda et communiqua la puissance suprême à Aladdin.",
+      "translation": "Comme il ne laissa pas d’enfants mâles, la princesse Badroulboudour en qualité de légitime héritière, lui succéda et communiqua la puissance suprême à Aladdin."
+    },
+    {
+      "id": "p00347.s4",
+      "original": "Ils régnèrent ensemble de longues années, et laissèrent une illustre postérité.",
+      "translation": "Ils régnèrent ensemble de longues années, et laissèrent une illustre postérité."
+    }
+  ]
+}

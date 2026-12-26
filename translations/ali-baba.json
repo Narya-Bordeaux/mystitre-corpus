@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "bookId": "ali-baba",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "0f1f901bdfc98dc144be4c048345c8cc51730ea0db4bc27f7b319a5aa2f53d21",
+  "translatedBy": "Claude (agent), orthographe de la traduction modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "Puissant sultan, dit-elle, dans une ville de Perse, aux confins des états de votre Majesté, il y avoit deux frères, dont l’un se nommoit Cassim, et l’autre Ali Baba.",
+      "translation": "Puissant sultan, dit-elle, dans une ville de Perse, aux confins des états de votre Majesté, il y avait deux frères, dont l’un se nommait Cassim, et l’autre Ali Baba."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Comme leur père ne leur avoit laissé que peu de biens, et qu’ils les avoient partagés également, il semble que leur fortune devoit être égale : le hasard néanmoins en disposa autrement.",
+      "translation": "Comme leur père ne leur avait laissé que peu de biens, et qu’ils les avaient partagés également, il semble que leur fortune devait être égale : le hasard néanmoins en disposa autrement."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "Cassim épousa une femme qui, peu de temps après leur mariage, devint héritière d’une boutique bien garnie, d’un magasin rempli de bonnes marchandises, et de biens en fonds de terre, qui le mirent tout-à-coup à son aise, et le rendirent un des marchands les plus riches de la ville.",
+      "translation": "Cassim épousa une femme qui, peu de temps après leur mariage, devint héritière d’une boutique bien garnie, d’un magasin rempli de bonnes marchandises, et de biens en fonds de terre, qui le mirent tout à coup à son aise, et le rendirent un des marchands les plus riches de la ville."
+    },
+    {
+      "id": "p00006.s1",
+      "original": "Ali Baba, au contraire, qui avoit épousé une femme aussi pauvre que lui, étoit logé fort pauvrement, et il n’avoit d’autre industrie pour gagner sa vie, et de quoi s’entretenir lui et ses enfans, que d’aller couper du bois dans une forêt voisine, et de venir le vendre à la ville, chargé sur trois ânes qui faisoient toute sa possession.",
+      "translation": "Ali Baba, au contraire, qui avait épousé une femme aussi pauvre que lui, était logé fort pauvrement, et il n’avait d’autre industrie pour gagner sa vie, et de quoi s’entretenir lui et ses enfants, que d’aller couper du bois dans une forêt voisine, et de venir le vendre à la ville, chargé sur trois ânes qui faisaient toute sa possession."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00212.s4",
+      "original": "La porte s’ouvrit ; il entra, et l’état où il trouva toutes choses dans la grotte, lui fit juger que personne n’y étoit entré depuis environ le temps que le faux Cogia Houssain étoit venu lever boutique dans la ville, et ainsi, que la troupe des quarante voleurs étoit entièrement dissipée et exterminée depuis ce temps-là.",
+      "translation": "La porte s’ouvrit ; il entra, et l’état où il trouva toutes choses dans la grotte, lui fit juger que personne n’y était entré depuis environ le temps que le faux Cogia Houssain était venu lever boutique dans la ville, et ainsi, que la troupe des quarante voleurs était entièrement dissipée et exterminée depuis ce temps-là."
+    },
+    {
+      "id": "p00212.s5",
+      "original": "Il ne douta plus qu’il ne fût le seul au monde qui eût le secret de faire ouvrir la grotte, et que le trésor qu’elle enfermoit étoit à sa disposition.",
+      "translation": "Il ne douta plus qu’il ne fût le seul au monde qui eût le secret de faire ouvrir la grotte, et que le trésor qu’elle enfermait était à sa disposition."
+    },
+    {
+      "id": "p00212.s6",
+      "original": "Il s’étoit muni d’une valise ; il la remplit d’autant d’or que son cheval en put porter, et il revint à la ville.",
+      "translation": "Il s’était muni d’une valise ; il la remplit d’autant d’or que son cheval en put porter, et il revint à la ville."
+    },
+    {
+      "id": "p00213.s1",
+      "original": "Depuis ce temps-là, Ali Baba, son fils qu’il mena à la grotte, et à qui il enseigna le secret pour y entrer, et après eux leur postérité à laquelle ils firent passer le même secret, en profitant de leur fortune avec modération, vécurent dans une grande splendeur, et honorés des premières dignités de la ville.",
+      "translation": "Depuis ce temps-là, Ali Baba, son fils qu’il mena à la grotte, et à qui il enseigna le secret pour y entrer, et après eux leur postérité à laquelle ils firent passer le même secret, en profitant de leur fortune avec modération, vécurent dans une grande splendeur, et honorés des premières dignités de la ville."
+    }
+  ]
+}

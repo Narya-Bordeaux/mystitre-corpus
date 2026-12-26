@@ -1,0 +1,151 @@
+{
+  "formatVersion": 1,
+  "bookId": "le-bourgeois-gentilhomme",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "a5a5b583c1619eb7b16960477e253d58e35d41dfa6417d2993457d2ba693e028",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {
+    "AUTRE MUSICIEN": "AUTRE MUSICIEN",
+    "LE MAÎTRE DE MUSIQUE": "LE MAÎTRE DE MUSIQUE",
+    "LE MAÎTRE À DANSER": "LE MAÎTRE À DANSER",
+    "L’ÉLÈVE": "L’ÉLÈVE",
+    "PREMIER MENUET": "PREMIER MENUET",
+    "TOUS": "TOUS",
+    "TOUS DEUX": "TOUS DEUX",
+    "TOUS DEUX ENSEMBLE": "TOUS DEUX ENSEMBLE"
+  },
+  "opening": [
+    {
+      "id": "p00006.s1",
+      "original": "Venez, entrez dans cette salle, et vous reposez là, en attendant qu’il vienne.",
+      "translation": "Venez, entrez dans cette salle, et vous reposez là, en attendant qu’il vienne."
+    },
+    {
+      "id": "p00008.s1",
+      "original": "Et vous aussi, de ce côté.",
+      "translation": "Et vous aussi, de ce côté."
+    },
+    {
+      "id": "p00010.s1",
+      "original": "Est-ce fait ?",
+      "translation": "Est-ce fait ?"
+    },
+    {
+      "id": "p00011.s1",
+      "original": "Oui.",
+      "translation": "Oui."
+    },
+    {
+      "id": "p00012.s1",
+      "original": "Voyons…",
+      "translation": "Voyons…"
+    },
+    {
+      "id": "p00012.s2",
+      "original": "Voilà qui est bien.",
+      "translation": "Voilà qui est bien."
+    },
+    {
+      "id": "p00013.s1",
+      "original": "Est-ce quelque chose de nouveau ?",
+      "translation": "Est-ce quelque chose de nouveau ?"
+    },
+    {
+      "id": "p00014.s1",
+      "original": "Oui, c’est un air pour une sérénade, que je lui ai fait composer ici, en attendant que notre homme fût éveillé.",
+      "translation": "Oui, c’est un air pour une sérénade, que je lui ai fait composer ici, en attendant que notre homme fût éveillé."
+    },
+    {
+      "id": "p00015.s1",
+      "original": "Peut-on voir ce que c’est ?",
+      "translation": "Peut-on voir ce que c’est ?"
+    },
+    {
+      "id": "p00016.s1",
+      "original": "Vous l’allez entendre avec le dialogue, quand il viendra.",
+      "translation": "Vous l’allez entendre avec le dialogue, quand il viendra."
+    },
+    {
+      "id": "p00016.s2",
+      "original": "Il ne tardera guère.",
+      "translation": "Il ne tardera guère."
+    },
+    {
+      "id": "p00017.s1",
+      "original": "Nos occupations, à vous et à moi, ne sont pas petites maintenant.",
+      "translation": "Nos occupations, à vous et à moi, ne sont pas petites maintenant."
+    },
+    {
+      "id": "p00018.s1",
+      "original": "Il est vrai.",
+      "translation": "Il est vrai."
+    },
+    {
+      "id": "p00018.s2",
+      "original": "Nous avons trouvé ici un homme comme il nous le faut à tous deux.",
+      "translation": "Nous avons trouvé ici un homme comme il nous le faut à tous deux."
+    },
+    {
+      "id": "p00018.s3",
+      "original": "Ce nous est une douce rente que ce monsieur Jourdain, avec les visions de noblesse et de galanterie qu’il est allé se mettre en tête, et votre danse et ma musique auroient à souhaiter que tout le monde lui ressemblât.",
+      "translation": "Ce nous est une douce rente que ce monsieur Jourdain, avec les visions de noblesse et de galanterie qu’il est allé se mettre en tête, et votre danse et ma musique auraient à souhaiter que tout le monde lui ressemblât."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00350.s1",
+      "original": "Après les dialogues italiens, les Scaramouches et Trivelins dansent une réjouissance.",
+      "translation": "Après les dialogues italiens, les Scaramouches et Trivelins dansent une réjouissance."
+    },
+    {
+      "id": "p00351.s1",
+      "original": "françois.",
+      "translation": "français."
+    },
+    {
+      "id": "p00353.s1",
+      "original": "Ah ! qu’il fait beau dans ces bocages !",
+      "translation": "Ah ! qu’il fait beau dans ces bocages !"
+    },
+    {
+      "id": "p00353.s2",
+      "original": "Ah ! que le ciel donne un beau jour !",
+      "translation": "Ah ! que le ciel donne un beau jour !"
+    },
+    {
+      "id": "p00354.s1",
+      "original": "Le rossignol, sous ces tendres feuillages.",
+      "translation": "Le rossignol, sous ces tendres feuillages."
+    },
+    {
+      "id": "p00354.s2",
+      "original": "Chante aux échos son doux retour ;\nCe beau séjour,\nCes doux ramages\nCe beau séjour\nNous invite à l’amour.",
+      "translation": "Chante aux échos son doux retour ;\nCe beau séjour,\nCes doux ramages\nCe beau séjour\nNous invite à l’amour."
+    },
+    {
+      "id": "p00355.s1",
+      "original": "Vois ma Climéne,\nVois, sous ce chêne.",
+      "translation": "Vois ma Climène,\nVois, sous ce chêne."
+    },
+    {
+      "id": "p00355.s2",
+      "original": "S’entre-baiser ces oiseaux amoureux :\nIls n’ont rien dans leurs vœux\nQui les gêne ;\nDe leurs doux feux\nLeur ame est pleine.",
+      "translation": "S’entre-baiser ces oiseaux amoureux :\nIls n’ont rien dans leurs vœux\nQui les gêne ;\nDe leurs doux feux\nLeur âme est pleine."
+    },
+    {
+      "id": "p00355.s3",
+      "original": "Qu’ils sont heureux !",
+      "translation": "Qu’ils sont heureux !"
+    },
+    {
+      "id": "p00355.s4",
+      "original": "Nous pouvons tous deux\nSi tu le veux,\nÊtre comme eux.",
+      "translation": "Nous pouvons tous deux\nSi tu le veux,\nÊtre comme eux."
+    },
+    {
+      "id": "p00360.s1",
+      "original": "Quels spectacles charmants ! quels plaisirs goûtons-nous ;\nLes dieux mêmes, les dieux n’en ont point de plus doux.",
+      "translation": "Quels spectacles charmants ! quels plaisirs goûtons-nous ;\nLes dieux mêmes, les dieux n’en ont point de plus doux."
+    }
+  ]
+}

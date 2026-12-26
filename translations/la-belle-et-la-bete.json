@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-belle-et-la-bete",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "441146a6395e0056c0bbab243884e40286b6f72431b721100f62c54089e28bc0",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Il y avait une fois un marchand qui était extrêmement riche.",
+      "translation": "Il y avait une fois un marchand qui était extrêmement riche."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "Il avait six enfans, trois garçons et trois filles ; et, comme ce marchand était un homme d’esprit, il n’épargna rien pour l’éducation de ses enfants, et leur donna toutes sortes de maîtres.",
+      "translation": "Il avait six enfants, trois garçons et trois filles ; et, comme ce marchand était un homme d’esprit, il n’épargna rien pour l’éducation de ses enfants, et leur donna toutes sortes de maîtres."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "Ses filles étaient très-belles ; mais la cadette, sur-tout, se faisait admirer, et on ne l’appelait, quand elle était petite, que La belle enfant ; en sorte que le nom lui en resta ; ce qui donna beaucoup de jalousie à ses sœurs.",
+      "translation": "Ses filles étaient très belles ; mais la cadette, surtout, se faisait admirer, et on ne l’appelait, quand elle était petite, que La belle enfant ; en sorte que le nom lui en resta ; ce qui donna beaucoup de jalousie à ses sœurs."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "Cette cadette, qui était plus belle que ses sœurs, était aussi meilleure qu’elles.",
+      "translation": "Cette cadette, qui était plus belle que ses sœurs, était aussi meilleure qu’elles."
+    },
+    {
+      "id": "p00003.s5",
+      "original": "Les deux aînées avaient beaucoup d’orgueil, parce qu’elles étaient riches ; elles faisaient les dames, et ne voulaient pas recevoir les visites des autres filles de marchands ; il leur fallait des gens de qualité pour leur compagnie.",
+      "translation": "Les deux aînées avaient beaucoup d’orgueil, parce qu’elles étaient riches ; elles faisaient les dames, et ne voulaient pas recevoir les visites des autres filles de marchands ; il leur fallait des gens de qualité pour leur compagnie."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00012.s35",
+      "original": "Vous demeurerez à la porte du palais de votre sœur, et je ne vous impose point d’autre peine que d’être témoins de son bonheur.",
+      "translation": "Vous demeurerez à la porte du palais de votre sœur, et je ne vous impose point d’autre peine que d’être témoins de son bonheur."
+    },
+    {
+      "id": "p00012.s36",
+      "original": "Vous ne pourrez revenir dans votre premier état qu’au moment où vous reconnaîtrez vos fautes ; mais j’ai bien peur que vous ne restiez toujours statues.",
+      "translation": "Vous ne pourrez revenir dans votre premier état qu’au moment où vous reconnaîtrez vos fautes ; mais j’ai bien peur que vous ne restiez toujours statues."
+    },
+    {
+      "id": "p00012.s37",
+      "original": "On se corrige de l’orgueil, de la colère, de la gourmandise et de la paresse : mais c’est une espèce de miracle que la conversion d’un cœur méchant et envieux.",
+      "translation": "On se corrige de l’orgueil, de la colère, de la gourmandise et de la paresse : mais c’est une espèce de miracle que la conversion d’un cœur méchant et envieux."
+    },
+    {
+      "id": "p00012.s38",
+      "original": "Dans le moment, la fée donna un coup de baguette qui transporta tous ceux qui étaient dans cette salle, dans le royaume du prince.",
+      "translation": "Dans le moment, la fée donna un coup de baguette qui transporta tous ceux qui étaient dans cette salle, dans le royaume du prince."
+    },
+    {
+      "id": "p00012.s39",
+      "original": "Ses sujets le virent avec joie, et il épousa la Belle qui vécut avec lui fort long-tems, et dans un bonheur parfait, parce qu’il était fondé sur la vertu.",
+      "translation": "Ses sujets le virent avec joie, et il épousa la Belle qui vécut avec lui fort longtemps, et dans un bonheur parfait, parce qu’il était fondé sur la vertu."
+    }
+  ]
+}

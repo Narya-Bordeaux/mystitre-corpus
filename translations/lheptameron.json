@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "bookId": "lheptameron",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "8468f8305e98bc3922a3b220e60d14da131d14fe88358902ef04e03d4d2e4ae7",
+  "translatedBy": "Claude (agent), traduction sur l’original, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00006.s1",
+      "original": "Le premier jour de septembre que les baings des Montz Pirénées commencent d’entrer en leur vertu, se trouvèrent à ceulx de Cauderès plusieurs personnes, tant de France que d’Espaigne, les ungs pour y boire de l’eaue, les autres pour se y baigner & les autres pour prendre de la fange, qui sont choses si merveilleuses que les malades habandonnez des Médecins s’en retournent tout guariz.",
+      "translation": "Le premier jour de septembre, quand les bains des monts Pyrénées commencent à faire leur effet, se trouvèrent à ceux de Cauterets plusieurs personnes, tant de France que d’Espagne, les unes pour y boire de l’eau, les autres pour s’y baigner, d’autres encore pour prendre des bains de boue, choses si merveilleuses que les malades abandonnés des médecins s’en retournent tout guéris."
+    },
+    {
+      "id": "p00006.s2",
+      "original": "Ma fin n’est de vous déclarer la scituation ne la vertu desdits baings, mais seullement de racompter ce qui sert à la matière que je veulx escripre.",
+      "translation": "Mon but n’est pas de vous exposer la situation ni la vertu de ces bains, mais seulement de raconter ce qui sert à la matière que je veux écrire."
+    },
+    {
+      "id": "p00007.s1",
+      "original": "En ces baings là demeurèrent plus de trois sepmaines tous les mallades jusques ad ce que, par leur amendement, ilz congnurent qu’ilz s’en pouvoient retourner ; mais sur le temps de ce retour vindrent les pluyes si merveilleuses & si grandes qu’il sembloyt que Dieu eut oblyé la promesse qu’il avoit faicte à Noë de ne destruire plus le Monde par eaue, car toutes les cabanes & logis du dit Cauderès furent si remplyes d’eaue qu’il fut impossible de y demourer.",
+      "translation": "En ces bains-là demeurèrent plus de trois semaines tous les malades, jusqu’à ce que, à leur mieux, ils reconnurent qu’ils pouvaient s’en retourner ; mais au moment de ce retour vinrent des pluies si extraordinaires et si grandes qu’il semblait que Dieu eût oublié la promesse qu’il avait faite à Noé de ne plus détruire le monde par l’eau, car toutes les cabanes et tous les logis dudit Cauterets furent si remplis d’eau qu’il fut impossible d’y demeurer."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00064.s1",
+      "original": "— Taisez vous », dist Hircan.",
+      "translation": "— Taisez-vous, dit Hircan."
+    },
+    {
+      "id": "p00064.s2",
+      "original": "« Encores n’est pas finée la tragédie qui a commencé par rire.",
+      "translation": "La tragédie qui a commencé par le rire n’est pas encore finie."
+    },
+    {
+      "id": "p00065.s1",
+      "original": "— Pour changer mon propos », dist Parlamente, « il me semble que Dagoucin est sailly dehors de nostre délibération, qui estoit de ne dire compte que pour rire, car le sien est trop piteux.",
+      "translation": "— Pour changer de propos, dit Parlamente, il me semble que Dagoucin s’est écarté de notre résolution, qui était de ne raconter que des histoires pour rire, car la sienne est trop pitoyable."
+    },
+    {
+      "id": "p00066.s1",
+      "original": "— Vous avez dict », dist Dagoucin, « que vous ne racompterez que de follyes, & il me semble que je n’y ay poinct failly ; mais pour en oyr ung plus plaisant je donne ma voix à Nomerfide, espérant qu’elle rabillera ma faulte.",
+      "translation": "— Vous aviez dit, reprit Dagoucin, que vous ne raconteriez que des folies, et il me semble que je n’y ai point manqué ; mais pour en entendre une plus plaisante, je donne ma voix à Nomerfide, en espérant qu’elle réparera ma faute."
+    },
+    {
+      "id": "p00067.s1",
+      "original": "— Aussy ay je ung compte tout prest », respondist elle, « digne de suyvre le vostre, car je parle de Religieux & de mort.",
+      "translation": "— J’ai justement un conte tout prêt, répondit-elle, digne de suivre le vôtre, car je parle de religieux et de mort."
+    },
+    {
+      "id": "p00067.s2",
+      "original": "Or escoutez le bien, s’il vous plaist :",
+      "translation": "Écoutez-le donc bien, s’il vous plaît :"
+    }
+  ]
+}

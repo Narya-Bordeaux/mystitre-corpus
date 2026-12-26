@@ -8,3 +8,8 @@
 - **Masque** : « Aladdin » (graphie de Galland, différente du titre « Aladin ») apparaît dans la clôture ; le test des fuites l'exigeait.
 - **Points douteux** : orthographe d'époque conservée. Découpage correct.
 - **Écart avec l'ancienne citation** : début résumé/abrégé remplacé par le vrai début (audit : D/F).
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traduction de Galland, orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 399 caractères, clôture 303 caractères.

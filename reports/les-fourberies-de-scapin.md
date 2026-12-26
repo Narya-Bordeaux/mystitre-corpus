@@ -6,3 +6,8 @@
 - **Extraits** : ouverture 309 caractères ; clôture 307 caractères (5 phrases, la première coupée en tête de réplique : « Voilà mes foiblesses qui me reprennent. »). Aucun masque ni correction.
 - **Points douteux** : aucun relevé ; découpage correct. Écart avec l'ancienne citation non examiné.
 - **Hésitation** : aucune.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traité comme une traduction du français classique : orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 309 caractères, clôture 307 caractères.

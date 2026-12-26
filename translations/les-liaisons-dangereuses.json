@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-liaisons-dangereuses",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "cc41b756c96e345f92b9ddc7717e3a006f48119e01c430997590b872eb8f7a31",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Tu vois, ma bonne amie, que je te tiens parole, & que les bonnets & les pompons ne prennent pas tout mon temps ; il m’en restera toujours pour toi.",
+      "translation": "Tu vois, ma bonne amie, que je te tiens parole, et que les bonnets et les pompons ne prennent pas tout mon temps ; il m’en restera toujours pour toi."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "J’ai pourtant vu plus de parures dans cette seule journée que dans les quatre ans que nous avons passés ensemble, & je crois que la superbe Tanville aura plus de chagrin à ma première visite, où je compte bien la demander, qu’elle n’a cru nous en faire toutes les fois qu’elle est venue nous voir in fiocchi.",
+      "translation": "J’ai pourtant vu plus de parures dans cette seule journée que dans les quatre ans que nous avons passés ensemble, et je crois que la superbe Tanville aura plus de chagrin à ma première visite, où je compte bien la demander, qu’elle n’a cru nous en faire toutes les fois qu’elle est venue nous voir in fiocchi."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "Maman m’a consultée sur tout, & elle me traite beaucoup moins en pensionnaire que par le passé.",
+      "translation": "Maman m’a consultée sur tout, et elle me traite beaucoup moins en pensionnaire que par le passé."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "J’ai une femme de chambre à moi ; j’ai une chambre & un cabinet dont je dispose, & je t’écris à un secrétaire très-joli, dont on m’a remis la clef, & où je peux renfermer tout ce que je veux.",
+      "translation": "J’ai une femme de chambre à moi ; j’ai une chambre et un cabinet dont je dispose, et je t’écris à un secrétaire très joli, dont on m’a remis la clef, et où je peux renfermer tout ce que je veux."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00020.s1",
+      "original": "Qui pourrait ne pas frémir en songeant aux malheurs que peut causer une seule liaison dangereuse !",
+      "translation": "Qui pourrait ne pas frémir en songeant aux malheurs que peut causer une seule liaison dangereuse !"
+    },
+    {
+      "id": "p00020.s2",
+      "original": "& quelles peines ne s’éviterait-on point en y réfléchissant davantage ?",
+      "translation": "Et quelles peines ne s’éviterait-on point en y réfléchissant davantage ?"
+    },
+    {
+      "id": "p00020.s3",
+      "original": "Quelle femme ne fuirait pas au premier propos d’un séducteur ?",
+      "translation": "Quelle femme ne fuirait pas au premier propos d’un séducteur ?"
+    },
+    {
+      "id": "p00020.s4",
+      "original": "Quelle mère pourrait, sans trembler, voir une autre personne qu’elle parler à sa fille ?",
+      "translation": "Quelle mère pourrait, sans trembler, voir une autre personne qu’elle parler à sa fille ?"
+    },
+    {
+      "id": "p00020.s5",
+      "original": "Mais ces réflexions tardives n’arrivent jamais qu’après l’événement, & l’une des plus importantes vérités, comme aussi peut-être des plus généralement reconnues, reste étouffée & sans usage dans le tourbillon de nos mœurs inconséquentes.",
+      "translation": "Mais ces réflexions tardives n’arrivent jamais qu’après l’événement, et l’une des plus importantes vérités, comme aussi peut-être des plus généralement reconnues, reste étouffée et sans usage dans le tourbillon de nos mœurs inconséquentes."
+    },
+    {
+      "id": "p00021.s1",
+      "original": "Adieu, ma chère & digne amie ; j’éprouve en ce moment que notre raison, déjà si insuffisante pour prévenir nos malheurs, l’est encore davantage pour nous en consoler.",
+      "translation": "Adieu, ma chère et digne amie ; j’éprouve en ce moment que notre raison, déjà si insuffisante pour prévenir nos malheurs, l’est encore davantage pour nous en consoler."
+    }
+  ]
+}

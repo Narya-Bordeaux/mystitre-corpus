@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "bookId": "sindbad",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "66e2ad3f4896e890a6d90188e666b3b53759141f77c62e7d9702be8294b807dc",
+  "translatedBy": "Claude (agent), orthographe de la traduction modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Sire, sous le règne de ce même calife Haroun Alraschid, dont je viens de parler, il y avoit à Bagdad un pauvre porteur qui se nommoit Hindbad.",
+      "translation": "Sire, sous le règne de ce même calife Haroun Alraschid, dont je viens de parler, il y avait à Bagdad un pauvre porteur qui se nommait Hindbad."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "Un jour qu’il faisoit une chaleur excessive, il portoit une charge très-pesante d’une extrémité de la ville à une autre.",
+      "translation": "Un jour qu’il faisait une chaleur excessive, il portait une charge très pesante d’une extrémité de la ville à une autre."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "Comme il étoit fort fatigué du chemin qu’il avoit déjà fait, et qu’il lui en restoit encore beaucoup à faire, il arriva dans une rue où régnoit un doux zéphir, et dont le pavé étoit arrosé d’eau de rose.",
+      "translation": "Comme il était fort fatigué du chemin qu’il avait déjà fait, et qu’il lui en restait encore beaucoup à faire, il arriva dans une rue où régnait un doux zéphyr, et dont le pavé était arrosé d’eau de rose."
+    },
+    {
+      "id": "p00003.s4",
+      "original": "Ne pouvant désirer un vent plus favorable pour se reposer et reprendre de nouvelles forces, il posa sa charge à terre et s’assit dessus auprès d’une grande maison.",
+      "translation": "Ne pouvant désirer un vent plus favorable pour se reposer et reprendre de nouvelles forces, il posa sa charge à terre et s’assit dessus auprès d’une grande maison."
+    },
+    {
+      "id": "p00004.s1",
+      "original": "Il se sut bientôt très-bon gré de s’être arrêté en cet endroit ; car son odorat fut agréablement frappé d’un parfum exquis de bois d’aloës et de pastilles, qui sortoit par les fenêtres de cet hôtel, et qui, se mêlant avec l’odeur de l’eau de rose, achevoit d’embaumer l’air.",
+      "translation": "Il se sut bientôt très bon gré de s’être arrêté en cet endroit ; car son odorat fut agréablement frappé d’un parfum exquis de bois d’aloès et de pastilles, qui sortait par les fenêtres de cet hôtel, et qui, se mêlant avec l’odeur de l’eau de rose, achevait d’embaumer l’air."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00047.s3",
+      "original": "Comme il achevoit ces mots, Hindbad s’approcha de lui, et dit, en lui baisant la main : « Il faut avouer, Seigneur, que vous avez essuyé d’effroyables périls ; mes peines ne sont pas comparables aux vôtres.",
+      "translation": "Comme il achevait ces mots, Hindbad s’approcha de lui, et dit, en lui baisant la main : « Il faut avouer, Seigneur, que vous avez essuyé d’effroyables périls ; mes peines ne sont pas comparables aux vôtres."
+    },
+    {
+      "id": "p00047.s4",
+      "original": "Si elles m’affligent dans le temps que je les souffre, je m’en console par le petit profit que j’en tire.",
+      "translation": "Si elles m’affligent dans le temps que je les souffre, je m’en console par le petit profit que j’en tire."
+    },
+    {
+      "id": "p00047.s5",
+      "original": "Vous méritez non-seulement une vie tranquille, vous êtes digne encore de tous les biens que vous possédez, puisque vous en faites un si bon usage, et que vous êtes si généreux.",
+      "translation": "Vous méritez non seulement une vie tranquille, vous êtes digne encore de tous les biens que vous possédez, puisque vous en faites un si bon usage, et que vous êtes si généreux."
+    },
+    {
+      "id": "p00047.s6",
+      "original": "Continuez donc de vivre dans la joie jusqu’à l’heure de votre mort. »",
+      "translation": "Continuez donc de vivre dans la joie jusqu’à l’heure de votre mort. »"
+    },
+    {
+      "id": "p00048.s1",
+      "original": "Sindbad lui fit donner encore cent sequins, le reçut au nombre de ses amis, lui dit de quitter sa profession de porteur, et de continuer à venir manger chez lui ; qu’il auroit lieu de se souvenir toute sa vie de Sindbad le Marin.",
+      "translation": "Sindbad lui fit donner encore cent sequins, le reçut au nombre de ses amis, lui dit de quitter sa profession de porteur, et de continuer à venir manger chez lui ; qu’il aurait lieu de se souvenir toute sa vie de Sindbad le Marin."
+    }
+  ]
+}

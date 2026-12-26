@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "bookId": "lettres-persanes",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "b17cb6adcec16bd0445befc866e57e4412fe6d2aee73a0d97e22e462e4c8ca98",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "Nous n’avons séjourné qu’un jour à Com.",
+      "translation": "Nous n’avons séjourné qu’un jour à Com."
+    },
+    {
+      "id": "p00004.s2",
+      "original": "Lorsque nous eûmes fait nos dévotions sur le tombeau de la vierge qui a mis au monde douze prophètes, nous nous remîmes en chemin, et hier, vingt-cinquième jour de notre départ d’Ispahan, nous arrivâmes à Tauris.",
+      "translation": "Lorsque nous eûmes fait nos dévotions sur le tombeau de la vierge qui a mis au monde douze prophètes, nous nous remîmes en chemin, et hier, vingt-cinquième jour de notre départ d’Ispahan, nous arrivâmes à Tauris."
+    },
+    {
+      "id": "p00005.s1",
+      "original": "Rica et moi sommes peut-être les premiers parmi les Persans que l’envie de savoir ait fait sortir de leur pays, et qui aient renoncé aux douceurs d’une vie tranquille pour aller chercher laborieusement la sagesse.",
+      "translation": "Rica et moi sommes peut-être les premiers parmi les Persans que l’envie de savoir ait fait sortir de leur pays, et qui aient renoncé aux douceurs d’une vie tranquille pour aller chercher laborieusement la sagesse."
+    },
+    {
+      "id": "p00006.s1",
+      "original": "Nous sommes nés dans un royaume florissant ; mais nous n’avons pas cru que ses bornes fussent celles de nos connoissances, et que la lumière orientale dût seule nous éclairer.",
+      "translation": "Nous sommes nés dans un royaume florissant ; mais nous n’avons pas cru que ses bornes fussent celles de nos connaissances, et que la lumière orientale dût seule nous éclairer."
+    },
+    {
+      "id": "p00007.s1",
+      "original": "Mande-moi ce que l’on dit de notre voyage ; ne me flatte point : je ne compte pas sur un grand nombre d’approbateurs.",
+      "translation": "Mande-moi ce que l’on dit de notre voyage ; ne me flatte point : je ne compte pas sur un grand nombre d’approbateurs."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00015.s1",
+      "original": "Tu devrois me rendre grâces encore du sacrifice que je t’ai fait ; de ce que je me suis abaissée jusqu’à te paraître fidèle ; de ce que j’ai lâchement gardé dans mon cœur ce que j’aurois dû faire paraître à toute la terre ; enfin de ce que j’ai profané la vertu en souffrant qu’on appelât de ce nom ma soumission à tes fantaisies.",
+      "translation": "Tu devrais me rendre grâces encore du sacrifice que je t’ai fait ; de ce que je me suis abaissée jusqu’à te paraître fidèle ; de ce que j’ai lâchement gardé dans mon cœur ce que j’aurais dû faire paraître à toute la terre ; enfin de ce que j’ai profané la vertu en souffrant qu’on appelât de ce nom ma soumission à tes fantaisies."
+    },
+    {
+      "id": "p00016.s1",
+      "original": "Tu étois étonné de ne point trouver en moi les transports de l’amour : si tu m’avois bien connue, tu y aurois trouvé toute la violence de la haine.",
+      "translation": "Tu étais étonné de ne point trouver en moi les transports de l’amour : si tu m’avais bien connue, tu y aurais trouvé toute la violence de la haine."
+    },
+    {
+      "id": "p00017.s1",
+      "original": "Mais tu as eu longtemps l’avantage de croire qu’un cœur comme le mien t’étoit soumis.",
+      "translation": "Mais tu as eu longtemps l’avantage de croire qu’un cœur comme le mien t’était soumis."
+    },
+    {
+      "id": "p00017.s2",
+      "original": "Nous étions tous deux heureux ; tu me croyois trompée, et je te trompais.",
+      "translation": "Nous étions tous deux heureux ; tu me croyais trompée, et je te trompais."
+    },
+    {
+      "id": "p00018.s1",
+      "original": "Ce langage, sans doute, te paroît nouveau.",
+      "translation": "Ce langage, sans doute, te paraît nouveau."
+    },
+    {
+      "id": "p00018.s2",
+      "original": "Seroit-il possible qu’après t’avoir accablé de douleurs, je te forçasse encore d’admirer mon courage ?",
+      "translation": "Serait-il possible qu’après t’avoir accablé de douleurs, je te forçasse encore d’admirer mon courage ?"
+    },
+    {
+      "id": "p00018.s3",
+      "original": "Mais c’en est fait, le poison me consume, ma force m’abandonne ; la plume me tombe des mains ; je sens affaiblir jusqu’à ma haine ; je me meurs.",
+      "translation": "Mais c’en est fait, le poison me consume, ma force m’abandonne ; la plume me tombe des mains ; je sens affaiblir jusqu’à ma haine ; je me meurs."
+    }
+  ]
+}

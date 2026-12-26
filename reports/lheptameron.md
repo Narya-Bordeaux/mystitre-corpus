@@ -8,3 +8,8 @@
 - **Extraits** : ouverture 387 caractères (1 phrase), clôture 386 caractères (3 phrases). La clôture commence par « — Vous avez dict », tiret et guillemet fermant d'un dialogue dont le début est dans le paragraphe précédent : lecture un peu abrupte.
 - **Écart avec l'ancienne citation** : l'ancienne ouverture (« Le premier jour de septembre, lorsque les bains des monts Pyrénées commencent à entrer dans leur vertu… ») était une modernisation de ce même passage ; elle est remplacée par la graphie de l'édition.
 - **Points douteux** : orthographe ancienne dans le jeu ; p00034 (« n une des meilleures villes… ») porte aussi une lettrine absente, non corrigée car hors extrait ; aucun masque de titre nécessaire.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traduit du moyen français en français d'aujourd'hui (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 382 caractères, clôture 386 caractères.

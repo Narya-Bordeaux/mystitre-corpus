@@ -1,0 +1,92 @@
+{
+  "formatVersion": 1,
+  "bookId": "lecole-des-femmes",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "ee2cc535acfcff0640b866c7a98bc4594be1254b54f8bbe306510a549220c965",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {
+    "ARNOLPHE": "ARNOLPHE",
+    "CHRYSALDE": "CHRYSALDE",
+    "ENRIQUE": "ENRIQUE",
+    "HORACE": "HORACE"
+  },
+  "opening": [
+    {
+      "id": "p00004.s1",
+      "original": "Vous venez, dites-vous, pour lui donner la main ?",
+      "translation": "Vous venez, dites-vous, pour lui donner la main ?"
+    },
+    {
+      "id": "p00005.s1",
+      "original": "Oui, je veux terminer la chose dans demain.",
+      "translation": "Oui, je veux terminer la chose dans demain."
+    },
+    {
+      "id": "p00006.s1",
+      "original": "Nous sommes ici seuls, et l’on peut, ce me semble,\nSans craindre d’être ouïs, y discourir ensemble.",
+      "translation": "Nous sommes ici seuls, et l’on peut, ce me semble,\nSans craindre d’être ouïs, y discourir ensemble."
+    },
+    {
+      "id": "p00007.s1",
+      "original": "Voulez-vous qu’en ami je vous ouvre mon cœur ?",
+      "translation": "Voulez-vous qu’en ami je vous ouvre mon cœur ?"
+    },
+    {
+      "id": "p00007.s2",
+      "original": "Votre dessein pour vous me fait trembler de peur ;\nEt de quelque façon que vous tourniez l’affaire,\nPrendre femme est à vous un coup bien téméraire.",
+      "translation": "Votre dessein pour vous me fait trembler de peur ;\nEt de quelque façon que vous tourniez l’affaire,\nPrendre femme est à vous un coup bien téméraire."
+    },
+    {
+      "id": "p00008.s1",
+      "original": "Il est vrai, notre ami.",
+      "translation": "Il est vrai, notre ami."
+    },
+    {
+      "id": "p00008.s2",
+      "original": "Peut-être que chez vous\nVous trouvez des sujets de craindre pour chez nous ;\nEt votre front, je crois, veut que du mariage\nLes cornes soient partout l’infaillible apanage.",
+      "translation": "Peut-être que chez vous\nVous trouvez des sujets de craindre pour chez nous ;\nEt votre front, je crois, veut que du mariage\nLes cornes soient partout l’infaillible apanage."
+    },
+    {
+      "id": "p00009.s1",
+      "original": "Ce sont coups du hasard, dont on n’est point garant,\nEt bien sot, ce me semble, est le soin qu’on en prend.",
+      "translation": "Ce sont coups du hasard, dont on n’est point garant,\nEt bien sot, ce me semble, est le soin qu’on en prend."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00220.s1",
+      "original": "Ah ! mon père,\nVous saurez pleinement ce surprenant mystère.",
+      "translation": "Ah ! mon père,\nVous saurez pleinement ce surprenant mystère."
+    },
+    {
+      "id": "p00220.s2",
+      "original": "Le hasard en ces lieux avait exécuté\nCe que votre sagesse avait prémédité.",
+      "translation": "Le hasard en ces lieux avait exécuté\nCe que votre sagesse avait prémédité."
+    },
+    {
+      "id": "p00220.s3",
+      "original": "J’étois, par les doux nœuds d’une amour mutuelle,\nEngagé de parole avecque cette belle ;\nEt c’est elle, en un mot, que vous venez chercher,\nEt pour qui mon refus a pensé vous fâcher.",
+      "translation": "J’étais, par les doux nœuds d’une amour mutuelle,\nEngagé de parole avecque cette belle ;\nEt c’est elle, en un mot, que vous venez chercher,\nEt pour qui mon refus a pensé vous fâcher."
+    },
+    {
+      "id": "p00221.s1",
+      "original": "Je n’en ai point douté d’abord que je l’ai vue,\nEt mon âme depuis n’a cessé d’être émue.",
+      "translation": "Je n’en ai point douté d’abord que je l’ai vue,\nEt mon âme depuis n’a cessé d’être émue."
+    },
+    {
+      "id": "p00221.s2",
+      "original": "Ah ! ma fille, je cède à des transports si doux.",
+      "translation": "Ah ! ma fille, je cède à des transports si doux."
+    },
+    {
+      "id": "p00222.s1",
+      "original": "J’en ferois de bon cœur, mon frère, autant que vous ;\nMais ces lieux et cela ne s’accommodent guères.",
+      "translation": "J’en ferais de bon cœur, mon frère, autant que vous ;\nMais ces lieux et cela ne s’accommodent guères."
+    },
+    {
+      "id": "p00222.s2",
+      "original": "Allons dans la maison débrouiller ces mystères,\nPayer à notre ami ces soins officieux,\nEt rendre grâce au Ciel qui fait tout pour le mieux.",
+      "translation": "Allons dans la maison débrouiller ces mystères,\nPayer à notre ami ces soins officieux,\nEt rendre grâce au Ciel qui fait tout pour le mieux."
+    }
+  ]
+}

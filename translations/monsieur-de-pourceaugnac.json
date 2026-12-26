@@ -1,0 +1,139 @@
+{
+  "formatVersion": 1,
+  "bookId": "monsieur-de-pourceaugnac",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "01ff5f1f65b9bc0f5f6cc69198b9f384ffdd66d9ada71147e0dee39be9fb3962",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {
+    "LE CHŒUR": "LE CHŒUR",
+    "L’EGYPTIENNE": "L’ÉGYPTIENNE",
+    "L’ÉGYPTIEN": "L’ÉGYPTIEN",
+    "L’ÉGYPTIENNE": "L’ÉGYPTIENNE",
+    "PREMIER MUSICIEN": "PREMIER MUSICIEN",
+    "SECOND MUSICIEN": "SECOND MUSICIEN",
+    "TOUS ENSEMBLE": "TOUS ENSEMBLE",
+    "TOUS LES DEUX ENSEMBLES": "TOUS LES DEUX ENSEMBLES",
+    "UN MASQUE": "UN MASQUE",
+    "UNE MUSICIENNE": "UNE MUSICIENNE",
+    "ÉRASTE": "ÉRASTE"
+  },
+  "opening": [
+    {
+      "id": "p00059.s1",
+      "original": "Suivez les ordres que je vous ai donnés pour la sérénade.",
+      "translation": "Suivez les ordres que je vous ai donnés pour la sérénade."
+    },
+    {
+      "id": "p00059.s2",
+      "original": "Pour moi, je me retire, et ne veux point paroître ici.",
+      "translation": "Pour moi, je me retire, et ne veux point paraître ici."
+    },
+    {
+      "id": "p00063.s1",
+      "original": "Répands, charmante nuit, répands sur tous les yeux\nDe tes pavots la douce violence ;\nEt ne laisse veiller en ces aimables lieux\nQue les cœurs que l’amour soumet à sa puissance.",
+      "translation": "Répands, charmante nuit, répands sur tous les yeux\nDe tes pavots la douce violence ;\nEt ne laisse veiller en ces aimables lieux\nQue les cœurs que l’amour soumet à sa puissance."
+    },
+    {
+      "id": "p00063.s2",
+      "original": "Tes ombres et ton silence,\nPlus beaux que le plus beau jour,\nOffrent de doux moments à soupirer d’amour.",
+      "translation": "Tes ombres et ton silence,\nPlus beaux que le plus beau jour,\nOffrent de doux moments à soupirer d’amour."
+    },
+    {
+      "id": "p00064.s1",
+      "original": "Que soupirer d’amour\nEst une douce chose,\nQuand rien à nos vœux ne s’oppose !",
+      "translation": "Que soupirer d’amour\nEst une douce chose,\nQuand rien à nos vœux ne s’oppose !"
+    },
+    {
+      "id": "p00064.s2",
+      "original": "À d’aimables penchants notre cœur nous dispose ;\nMais on a des tyrans à qui l’on doit le jour.",
+      "translation": "À d’aimables penchants notre cœur nous dispose ;\nMais on a des tyrans à qui l’on doit le jour."
+    },
+    {
+      "id": "p00064.s3",
+      "original": "Que soupirer d’amour\nEst une douce chose,\nQuand rien à nos vœux ne s’oppose !",
+      "translation": "Que soupirer d’amour\nEst une douce chose,\nQuand rien à nos vœux ne s’oppose !"
+    },
+    {
+      "id": "p00065.s1",
+      "original": "Tout ce qu’à nos vœux on oppose\nContre un parfait amour ne gagne jamais rien !",
+      "translation": "Tout ce qu’à nos vœux on oppose\nContre un parfait amour ne gagne jamais rien !"
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00878.s1",
+      "original": "À me suivre tous ici\nVotre ardeur est non commune\nEt vous êtes en souci\nDe votre bonne fortune :\nSoyez toujours amoureux,\nC’est le moyen d’être heureux.",
+      "translation": "À me suivre tous ici\nVotre ardeur est non commune\nEt vous êtes en souci\nDe votre bonne fortune :\nSoyez toujours amoureux,\nC’est le moyen d’être heureux."
+    },
+    {
+      "id": "p00879.s1",
+      "original": ", en Égyptien.",
+      "translation": ", en Égyptien."
+    },
+    {
+      "id": "p00880.s1",
+      "original": "Aimons jusques au trépas,\nLa raison nous y convie.",
+      "translation": "Aimons jusques au trépas,\nLa raison nous y convie."
+    },
+    {
+      "id": "p00880.s2",
+      "original": "Hélas ! si l’on n’aimoit pas,\nQue seroit-ce de la vie ?",
+      "translation": "Hélas ! si l’on n’aimait pas,\nQue serait-ce de la vie ?"
+    },
+    {
+      "id": "p00880.s3",
+      "original": "Ah ! perdons plutôt le jour,\nQue de perdre notre amour.",
+      "translation": "Ah ! perdons plutôt le jour,\nQue de perdre notre amour."
+    },
+    {
+      "id": "p00881.s1",
+      "original": "Les biens,",
+      "translation": "Les biens,"
+    },
+    {
+      "id": "p00882.s1",
+      "original": "La gloire,",
+      "translation": "La gloire,"
+    },
+    {
+      "id": "p00883.s1",
+      "original": "Les grandeurs,",
+      "translation": "Les grandeurs,"
+    },
+    {
+      "id": "p00884.s1",
+      "original": "Les sceptres qui font tant d’envie,",
+      "translation": "Les sceptres qui font tant d’envie,"
+    },
+    {
+      "id": "p00885.s1",
+      "original": "Tout n’est rien, si l’amour n’y mêle ses ardeurs.",
+      "translation": "Tout n’est rien, si l’amour n’y mêle ses ardeurs."
+    },
+    {
+      "id": "p00886.s1",
+      "original": "Il n’est point, sans l’amour, de plaisir dans la vie.",
+      "translation": "Il n’est point, sans l’amour, de plaisir dans la vie."
+    },
+    {
+      "id": "p00887.s1",
+      "original": "Soyons toujours amoureux,\nC’est le moyen d’être heureux.",
+      "translation": "Soyons toujours amoureux,\nC’est le moyen d’être heureux."
+    },
+    {
+      "id": "p00888.s1",
+      "original": "Sus, sus, chantons ensemble ;\nDansons, sautons, jouons-nous.",
+      "translation": "Sus, sus, chantons ensemble ;\nDansons, sautons, jouons-nous."
+    },
+    {
+      "id": "p00890.s1",
+      "original": "Lorsque pour rire on s’assemble,\nLes plus sages, ce me semble,\nSont ceux qui sont les plus fous.",
+      "translation": "Lorsque pour rire on s’assemble,\nLes plus sages, ce me semble,\nSont ceux qui sont les plus fous."
+    },
+    {
+      "id": "p00891.s1",
+      "original": "Ne songeons qu’à nous réjouir :\nLa grande affaire est le plaisir.",
+      "translation": "Ne songeons qu’à nous réjouir :\nLa grande affaire est le plaisir."
+    }
+  ]
+}

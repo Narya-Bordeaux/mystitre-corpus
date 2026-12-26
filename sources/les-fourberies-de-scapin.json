@@ -26,8 +26,8 @@
     "textPrefix": "Et moi, qu’on me porte au bout de la table, en attendant que"
   },
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc"
   },
   "registeredOn": "2026-11-17",
   "notes": [

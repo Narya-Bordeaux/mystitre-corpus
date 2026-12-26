@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "bookId": "les-mille-et-une-nuits",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "b5a31aa7d66441c88a5fd66981d080e594b4fe8d85efcc5f3e07e77d486fc725",
+  "translatedBy": "Claude (agent), orthographe de la traduction modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00002.s1",
+      "original": "Les chroniques des Sassaniens, anciens rois de Perse, qui avoient étendu leur empire dans les Indes, dans les grandes et petites isles qui en dépendent, et bien loin au-delà du Gange, jusqu’à la Chine, rapportent qu’il y avoit autrefois un roi de cette puissante maison, qui étoit le plus excellent prince de son temps.",
+      "translation": "Les chroniques des Sassaniens, anciens rois de Perse, qui avaient étendu leur empire dans les Indes, dans les grandes et petites îles qui en dépendent, et bien loin au-delà du Gange, jusqu’à la Chine, rapportent qu’il y avait autrefois un roi de cette puissante maison, qui était le plus excellent prince de son temps."
+    },
+    {
+      "id": "p00002.s2",
+      "original": "Il se faisoit autant aimer de ses sujets, par sa sagesse et sa prudence, qu’il s’étoit rendu redoutable à ses voisins par le bruit de sa valeur et par la réputation de ses troupes belliqueuses et bien disciplinées.",
+      "translation": "Il se faisait autant aimer de ses sujets, par sa sagesse et sa prudence, qu’il s’était rendu redoutable à ses voisins par le bruit de sa valeur et par la réputation de ses troupes belliqueuses et bien disciplinées."
+    },
+    {
+      "id": "p00002.s3",
+      "original": "Il avoit deux fils : l’aîné, appelé Schahriar, digne héritier de son père, en possédoit toutes les vertus ; et le cadet, nommé Schahzenan, n’avoit pas moins de mérite que son frère.",
+      "translation": "Il avait deux fils : l’aîné, appelé Schahriar, digne héritier de son père, en possédait toutes les vertus ; et le cadet, nommé Schahzenan, n’avait pas moins de mérite que son frère."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00163.s2",
+      "original": "Je vois bien, lui dit-il, aimable Scheherazade, que vous êtes inépuisable dans vos petits contes, il y a assez longtemps que vous m’en divertissez ; vous avez apaisé ma colère ; et je renonce volontiers en votre faveur à la loi cruelle que je m’étois imposée : je vous remets entièrement dans mes bonnes grâces, et je veux que vous soyez regardée comme la libératrice de toutes les filles qui devoient être immolées à mon juste ressentiment. »",
+      "translation": "Je vois bien, lui dit-il, aimable Scheherazade, que vous êtes inépuisable dans vos petits contes, il y a assez longtemps que vous m’en divertissez ; vous avez apaisé ma colère ; et je renonce volontiers en votre faveur à la loi cruelle que je m’étais imposée : je vous remets entièrement dans mes bonnes grâces, et je veux que vous soyez regardée comme la libératrice de toutes les filles qui devaient être immolées à mon juste ressentiment. »"
+    },
+    {
+      "id": "p00164.s1",
+      "original": "La princesse se jeta à ses pieds, les embrassa tendrement, en lui donnant toutes les marques de la reconnoissance la plus vive et la plus parfaite.",
+      "translation": "La princesse se jeta à ses pieds, les embrassa tendrement, en lui donnant toutes les marques de la reconnaissance la plus vive et la plus parfaite."
+    },
+    {
+      "id": "p00165.s1",
+      "original": "Le grand visir apprit le premier cette agréable nouvelle de la bouche même du sultan.",
+      "translation": "Le grand vizir apprit le premier cette agréable nouvelle de la bouche même du sultan."
+    },
+    {
+      "id": "p00165.s2",
+      "original": "Elle se répandit bientôt dans la ville et dans les provinces : ce qui attira au sultan et à l’aimable Scheherazade son épouse, mille louanges et mille bénédictions de tous les peuples de l’empire des Indes.",
+      "translation": "Elle se répandit bientôt dans la ville et dans les provinces : ce qui attira au sultan et à l’aimable Scheherazade son épouse, mille louanges et mille bénédictions de tous les peuples de l’empire des Indes."
+    }
+  ]
+}

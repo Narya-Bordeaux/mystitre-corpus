@@ -6,3 +6,8 @@
 - **Corps du texte** : du premier vers d'Armande (« Quoi ! le beau nom de fille… ») au dernier distique de Chrysale (« Et faites le contrat ainsi que je l'ai dit. ») ; « fin des femmes savantes » exclu.
 - **Corrections déclarées** : trois indications de jeu restées après le nom (« , à Clitandre. », « , à Philaminte. », « , au notaire. »).
 - **Extraits** : ouverture de 316 caractères, clôture de 415 caractères. Texte original français.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traité comme une traduction du français classique : orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 316 caractères, clôture 415 caractères.

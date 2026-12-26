@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "bookId": "la-princesse-de-montpensier",
+  "sourceLanguage": "fr",
+  "cleanTextSha256": "932cbbdd696cb276359367d2edee5e429f8bbf6389c4be05768d8290852057c0",
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
+  "speakers": {},
+  "opening": [
+    {
+      "id": "p00003.s1",
+      "original": "Pendant que la guerre civile déchirait la France sous le règne de Charles IX, l’amour ne laissait pas de trouver sa place parmi tant de désordres, et d’en causer beaucoup dans son empire.",
+      "translation": "Pendant que la guerre civile déchirait la France sous le règne de Charles IX, l’amour ne laissait pas de trouver sa place parmi tant de désordres, et d’en causer beaucoup dans son empire."
+    },
+    {
+      "id": "p00003.s2",
+      "original": "La fille unique du marquis de Mézière, héritière très-considérable, et par ses grands biens, et par l’illustre maison d’Anjou, dont elle était descendue, était promise au duc du Maine, cadet du duc de Guise, que l’on a depuis appelé le Balafré.",
+      "translation": "La fille unique du marquis de Mézière, héritière très considérable, et par ses grands biens, et par l’illustre maison d’Anjou, dont elle était descendue, était promise au duc du Maine, cadet du duc de Guise, que l’on a depuis appelé le Balafré."
+    },
+    {
+      "id": "p00003.s3",
+      "original": "L’extrême jeunesse de cette grande héritière retardait son mariage, et cependant le duc de Guise, qui la voyait souvent, et qui voyait en elle les commencements d’une grande beauté, en devint amoureux, et en fut aimé.",
+      "translation": "L’extrême jeunesse de cette grande héritière retardait son mariage, et cependant le duc de Guise, qui la voyait souvent, et qui voyait en elle les commencements d’une grande beauté, en devint amoureux, et en fut aimé."
+    }
+  ],
+  "closing": [
+    {
+      "id": "p00005.s215",
+      "original": "Tant de déplaisirs si pressants la remirent bientôt dans un état aussi dangereux que celui dont elle était sortie : et, comme madame de Noirmoutier était une personne qui prenait autant de soin de faire éclater ses galanteries que les autres en prennent de les cacher, celles du duc de Guise et d’elle étaient si publiques, que, toute éloignée et toute malade qu’était la princesse de Montpensier, elle les apprit de tant de côtés, qu’elle n’en put douter.",
+      "translation": "Tant de déplaisirs si pressants la remirent bientôt dans un état aussi dangereux que celui dont elle était sortie : et, comme madame de Noirmoutier était une personne qui prenait autant de soin de faire éclater ses galanteries que les autres en prennent de les cacher, celles du duc de Guise et d’elle étaient si publiques, que, toute éloignée et toute malade qu’était la princesse de Montpensier, elle les apprit de tant de côtés, qu’elle n’en put douter."
+    },
+    {
+      "id": "p00005.s216",
+      "original": "Ce fut le coup mortel pour sa vie : elle ne put résister à la douleur d’avoir perdu l’estime de son mari, le cœur de son amant, et le plus parfait ami qui fut jamais.",
+      "translation": "Ce fut le coup mortel pour sa vie : elle ne put résister à la douleur d’avoir perdu l’estime de son mari, le cœur de son amant, et le plus parfait ami qui fut jamais."
+    },
+    {
+      "id": "p00005.s217",
+      "original": "Elle mourut en peu de jours, dans la fleur de son âge, une des plus belles princesses du monde, et qui aurait été sans doute la plus heureuse, si la vertu et la prudence eussent conduit toutes ses actions.",
+      "translation": "Elle mourut en peu de jours, dans la fleur de son âge, une des plus belles princesses du monde, et qui aurait été sans doute la plus heureuse, si la vertu et la prudence eussent conduit toutes ses actions."
+    }
+  ]
+}

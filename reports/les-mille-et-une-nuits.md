@@ -7,3 +7,8 @@
 - **Points douteux** : orthographe d'époque conservée (« avoient », « isles »). L'ouverture est une phrase unique de 319 caractères.
 - **Écart** : l'ancienne ouverture (« Les chroniques des Sassaniens… ») est confirmée ; l'ancienne clôture (« Il régna heureux de longues années… ») ne se trouve pas dans l'édition : la vraie fin est la grâce accordée à Scheherazade.
 - **Hésitation** : l'œuvre est un recueil ; j'ai pris l'ouverture du cadre et la clôture du cadre (placée à la fin du dernier conte du tome IX). Le dernier conte n'a pas été lu en entier, seulement sa fin.
+
+
+## Reprise du 26/12/2026 (règle des textes anciens, §9 bis)
+
+Ce qui suit remplace, sur la graphie, les remarques ci-dessus. Texte traduction de Galland, orthographe seule modernisée (à relire). Mêmes phrases retenues qu'auparavant. Extraits : ouverture 318 caractères, clôture 440 caractères.

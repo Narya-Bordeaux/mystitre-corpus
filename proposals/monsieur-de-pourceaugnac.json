@@ -3,11 +3,11 @@
   "bookId": "monsieur-de-pourceaugnac",
   "title": "Monsieur de Pourceaugnac",
   "textOrigin": {
-    "kind": "frenchOriginal",
-    "originalLanguage": "fr",
-    "label": "Texte original libre de droits"
+    "kind": "foreignOriginal",
+    "originalLanguage": "frc",
+    "label": "Traduction par nos soins à partir de l'original (frc)"
   },
-  "translatedBy": null,
+  "translatedBy": "Claude (agent), orthographe classique modernisée, à relire",
   "source": {
     "host": "fr.wikisource.org",
     "edition": "Monsieur de Pourceaugnac, Œuvres complètes de Molière, édition Louandre, 1910 (fr.wikisource)",
@@ -37,14 +37,14 @@
     "p00062 exclu, SANS doublon ailleurs dans l'œuvre : « (Cette sérénade est composée de chant, d’instruments et de danse. Les paroles qui s’y chantent ont rapport à la situatio… »",
     "p00889 exclu, SANS doublon ailleurs dans l'œuvre : « , en pantalon. »"
   ],
-  "createdOn": "2026-11-17",
+  "createdOn": "2026-12-26",
   "opening": {
     "sentenceIds": [
       "p00059.s1",
       "p00059.s2",
       "p00063.s1"
     ],
-    "french": "ÉRASTE. — Suivez les ordres que je vous ai donnés pour la sérénade. Pour moi, je me retire, et ne veux point paroître ici.\nUNE MUSICIENNE. — Répands, charmante nuit, répands sur tous les yeux\nDe tes pavots la douce violence ;\nEt ne laisse veiller en ces aimables lieux\nQue les cœurs que l’amour soumet à sa puissance.",
+    "french": "ÉRASTE. — Suivez les ordres que je vous ai donnés pour la sérénade. Pour moi, je me retire, et ne veux point paraître ici.\nUNE MUSICIENNE. — Répands, charmante nuit, répands sur tous les yeux\nDe tes pavots la douce violence ;\nEt ne laisse veiller en ces aimables lieux\nQue les cœurs que l’amour soumet à sa puissance.",
     "original": "ÉRASTE. — Suivez les ordres que je vous ai donnés pour la sérénade. Pour moi, je me retire, et ne veux point paroître ici.\nUNE MUSICIENNE. — Répands, charmante nuit, répands sur tous les yeux\nDe tes pavots la douce violence ;\nEt ne laisse veiller en ces aimables lieux\nQue les cœurs que l’amour soumet à sa puissance.",
     "length": 317,
     "truncated": false
