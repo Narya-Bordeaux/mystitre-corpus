@@ -1,0 +1,62 @@
+{
+ "formatVersion": 1,
+ "bookId": "sonnets-louise-labe",
+ "sourceLanguage": "fr",
+ "cleanTextSha256": "75c73d02564088044abdf94ac472ff9c32b45efc30880e076616b1097515fd0b",
+ "translatedBy": "Claude (agent), modernisation sur l'original, à relire",
+ "speakers": {},
+ "opening": [
+  {
+   "id": "p00002.s1",
+   "original": "Ô beaus yeus bruns, ô regards destournez,\nÔ chaus soupirs, ô larmes espandues,\nÔ noires nuits vainement attendues,\nÔ jours luisans vainement retournez :\nÔ tristes pleins, ô desirs obstinez,\nÔ tems perdu, ô peines despendues,\nÔ mile morts en mile rets tendues,\nÔ pires maus contre moi destinez.",
+   "translation": "Ô beaux yeux bruns, ô regards détournés,\nÔ chauds soupirs, ô larmes répandues,\nÔ noires nuits vainement attendues,\nÔ jours luisants vainement revenus :\nÔ tristes plaintes, ô désirs obstinés,\nÔ temps perdu, ô peines dépensées,\nÔ mille morts en mille rets tendues,\nÔ pires maux contre moi destinés."
+  },
+  {
+   "id": "p00002.s2",
+   "original": "Ô ris, ô front, cheueus, bras, mains et doits :\nÔ lut pleintif, viole, archet et vois :\nTant de flambeaus pour ardre une femelle !",
+   "translation": "Ô rire, ô front, cheveux, bras, mains et doigts :\nÔ luth plaintif, viole, archet et voix :\nTant de flambeaux pour embraser une femme !"
+  },
+  {
+   "id": "p00002.s3",
+   "original": "De toy me plein, que tant de feus portant,\nEn tant d’endrois d’iceus mon cœur tatant,\nN’en est sur toy volé quelque estincelle.",
+   "translation": "C’est de toi que je me plains : portant tant de feux,\ndont tu tâtais mon cœur en tant d’endroits,\ntu n’en as pas reçu la moindre étincelle."
+  },
+  {
+   "id": "p00004.s1",
+   "original": "Ne reprenez, Dames, si i’ay aymé :\nSi i’ay senti mile torches ardantes,\nMile trauaus, mile douleurs mordantes :\nSi en pleurant i’ay mon temps consumé,\nLas que mon nom n’en soit par vous blamé.",
+   "translation": "Ne me blâmez pas, Dames, si j’ai aimé,\nsi j’ai senti mille torches ardentes,\nmille tourments, mille douleurs mordantes,\nsi j’ai consumé mon temps à pleurer :\nhélas, que mon nom n’en soit pas blâmé par vous."
+  }
+ ],
+ "closing": [
+  {
+   "id": "p00002.s3",
+   "original": "De toy me plein, que tant de feus portant,\nEn tant d’endrois d’iceus mon cœur tatant,\nN’en est sur toy volé quelque estincelle.",
+   "translation": "C’est de toi que je me plains : portant tant de feux,\ndont tu tâtais mon cœur en tant d’endroits,\ntu n’en as pas reçu la moindre étincelle."
+  },
+  {
+   "id": "p00004.s1",
+   "original": "Ne reprenez, Dames, si i’ay aymé :\nSi i’ay senti mile torches ardantes,\nMile trauaus, mile douleurs mordantes :\nSi en pleurant i’ay mon temps consumé,\nLas que mon nom n’en soit par vous blamé.",
+   "translation": "Ne me blâmez pas, Dames, si j’ai aimé,\nsi j’ai senti mille torches ardentes,\nmille tourments, mille douleurs mordantes,\nsi j’ai consumé mon temps à pleurer :\nhélas, que mon nom n’en soit pas blâmé par vous."
+  },
+  {
+   "id": "p00004.s2",
+   "original": "Si i’ai failli, les peines sont presentes.",
+   "translation": "Si j’ai failli, les peines sont présentes."
+  },
+  {
+   "id": "p00004.s3",
+   "original": "N’aigrissez point leurs pointes violentes :\nMais estimez qu’Amour, à point nommé,\nSans votre ardeur d’un Vulcan excuser,\nSans la beauté d’Adonis acuser,\nPourra, s’il veut, plus vous rendre amoureuses.",
+   "translation": "N’envenimez pas leurs pointes violentes,\nmais songez qu’Amour, à point nommé,\nsans que votre ardeur ait un Vulcain pour excuse,\nsans qu’on puisse accuser la beauté d’un Adonis,\npourra, s’il veut, vous rendre plus amoureuses,"
+  },
+  {
+   "id": "p00004.s4",
+   "original": "En ayant moins que moy d’ocasion,\nEt plus d’estrange et forte passion.",
+   "translation": "avec moins d’occasions que je n’en eus,\net une passion plus étrange et plus forte."
+  },
+  {
+   "id": "p00004.s5",
+   "original": "Et gardez vous d’estre plus malheureuses.",
+   "translation": "Et gardez-vous d’être plus malheureuses."
+  }
+ ]
+}
